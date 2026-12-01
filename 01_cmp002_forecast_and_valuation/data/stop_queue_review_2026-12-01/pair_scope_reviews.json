@@ -1,0 +1,66 @@
+[
+  {
+    "scope_review_id": "SCOPE_PADSEVONIL_HEPATIC",
+    "candidate_pair_id": "EV-5780-eee61550c67a",
+    "registry_nct_ids": [
+      "NCT04136444"
+    ],
+    "finding": "The observed hepatic-impairment trial is a pharmacokinetic study, not development of padsevonil to treat liver disease.",
+    "action": "Reject this trial as therapeutic-indication support; do not delete the vendor pair or claim no other evidence exists.",
+    "automatic_candidate_deletion": false
+  },
+  {
+    "scope_review_id": "SCOPE_INZ701_CAD",
+    "candidate_pair_id": "EV-60768-99d9c6497543",
+    "registry_nct_ids": [
+      "NCT06046820"
+    ],
+    "finding": "Genetic ectopic/arterial calcification in ENPP1 deficiency does not establish treatment of common coronary artery disease.",
+    "action": "Quarantine CAD mapping; requires direct therapeutic indication evidence.",
+    "automatic_candidate_deletion": false
+  },
+  {
+    "scope_review_id": "SCOPE_INZ701_WETAMD",
+    "candidate_pair_id": "EV-60768-f51f1430ccdd",
+    "registry_nct_ids": [],
+    "finding": "All-indication molecule cessation does not establish that the wet-AMD candidate ever entered human trials.",
+    "action": "Preserve candidate; clinical-entry evidence absent in this review.",
+    "automatic_candidate_deletion": false
+  },
+  {
+    "scope_review_id": "SCOPE_INZ701_METABOLIC",
+    "candidate_pair_id": "EV-60768-f7d94cc886c9",
+    "registry_nct_ids": [
+      "NCT06462547"
+    ],
+    "finding": "Other metabolic indications is broader than ENPP1 and ABCC6 deficiency.",
+    "action": "Retain separate potential indication children; require indication-specific exposure; never count parent plus children.",
+    "automatic_candidate_deletion": false
+  },
+  {
+    "scope_review_id": "SCOPE_NIRO_DESMOID_PARENT",
+    "candidate_pair_id": "EV-33940-1b02ea5b4388",
+    "registry_nct_ids": [],
+    "finding": "FDA approval covers desmoid tumors, not all soft tissue sarcomas.",
+    "action": "Scoped approval child only; leave parent outcome unresolved.",
+    "automatic_candidate_deletion": false
+  },
+  {
+    "scope_review_id": "SCOPE_INFIG_BREAST_PREVENTION",
+    "candidate_pair_id": "EV-5183-c15cd1205f71",
+    "registry_nct_ids": [
+      "NCT04504331"
+    ],
+    "finding": "Advanced-breast-cancer treatment programme records cannot establish a breast-cancer risk-reduction/prevention programme.",
+    "action": "Different therapeutic intent; require explicit prevention-trial evidence. Stop wording in G333 is oncology-scoped.",
+    "automatic_candidate_deletion": false
+  },
+  {
+    "scope_review_id": "SCOPE_DANUGLIPRON_NASH",
+    "candidate_pair_id": "EV-60292-0281bc88a517",
+    "registry_nct_ids": [],
+    "finding": "Company evidence establishes obesity and T2DM clinical development, not NASH-specific entry.",
+    "action": "Do not turn all-molecule termination into an observed clinical failure for unproven NASH entry.",
+    "automatic_candidate_deletion": false
+  }
+]

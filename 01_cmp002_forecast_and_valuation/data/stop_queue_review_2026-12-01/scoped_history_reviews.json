@@ -1,0 +1,529 @@
+[
+  {
+    "evidence_id": "SR_BIRTAMIMAB_AL",
+    "vendor_product_id": "1445",
+    "molecule": "birtamimab / NEOD001",
+    "therapeutic_indication": "AL amyloidosis",
+    "vendor_pair_links": [
+      {
+        "candidate_pair_id": "EV-1445-eea77a7c3ee2",
+        "relationship": "narrower_than_vendor_bucket"
+      }
+    ],
+    "registry_nct_ids": [
+      "NCT03154047",
+      "NCT02613182"
+    ],
+    "document_source_ids": [
+      "prothena_birtamimab_20250523",
+      "prothena_10q_20250804"
+    ],
+    "finding": "Old NEOD001 stop records belong to the same molecule later tested as birtamimab. AFFIRM-AL failed and Prothena announced another development stop in May 2025. Do not count the old and new stop as two molecule failures.",
+    "event_type": "announced_development_discontinuation",
+    "event_date_or_known_by": "2025-05-23",
+    "date_semantics": "public announcement date",
+    "event_cause": "efficacy",
+    "clinical_entry_evidence": "clinical_exposure_supported_but_earliest_entry_unresolved",
+    "first_clinical_entry_date": null,
+    "phase_transition_ready": false,
+    "entry_estimator_ready": false,
+    "cutoff": "2026-11-16",
+    "final_current_status": null,
+    "status_limit": "Observed historical event / last confirmed development position. A full all-sponsor restart history and endpoint audit have not been completed. Do not interpret this row as a completed PoS observation.",
+    "limitations": "Vendor Amyloidosis bucket is broader than AL; 2025 10-Q explicitly links NEOD001 and birtamimab. The intermediate restart date is not reconstructed."
+  },
+  {
+    "evidence_id": "SR_INZ701_ENPP1",
+    "vendor_product_id": "60768",
+    "molecule": "INZ-701 / BMN 401",
+    "therapeutic_indication": "ENPP1 deficiency",
+    "vendor_pair_links": [
+      {
+        "candidate_pair_id": "EV-60768-29eae0fe34cd",
+        "relationship": "narrower_than_vendor_bucket"
+      },
+      {
+        "candidate_pair_id": "EV-60768-f7d94cc886c9",
+        "relationship": "narrower_than_vendor_bucket"
+      }
+    ],
+    "registry_nct_ids": [
+      "NCT07473973",
+      "NCT06046820",
+      "NCT06462547"
+    ],
+    "document_source_ids": [
+      "biomarin_inz701_20260806",
+      "biomarin_bmn401_alias_202604",
+      "biomarin_10q_2026q3"
+    ],
+    "finding": "BioMarin announced development cessation across all indications following ENERGY 3 missing one of two co-primary endpoints. The ENERGY study card explicitly states BMN 401 was formerly INZ-701.",
+    "event_type": "announced_development_discontinuation",
+    "event_date_or_known_by": "2026-08-06",
+    "date_semantics": "public announcement date",
+    "event_cause": "efficacy_and_programme_review",
+    "clinical_entry_evidence": "clinical_exposure_supported_but_earliest_entry_unresolved",
+    "first_clinical_entry_date": null,
+    "phase_transition_ready": false,
+    "entry_estimator_ready": false,
+    "cutoff": "2026-11-16",
+    "final_current_status": null,
+    "status_limit": "Observed historical event / last confirmed development position. A full all-sponsor restart history and endpoint audit have not been completed. Do not interpret this row as a completed PoS observation.",
+    "limitations": "Retain ENPP1 as one indication; infant/child cohorts and hypophosphataemic-rickets/GACI manifestations are not extra independent programmes. Do not assign this clinical failure to every vendor indication label."
+  },
+  {
+    "evidence_id": "SR_INZ701_ABCC6",
+    "vendor_product_id": "60768",
+    "molecule": "INZ-701 / BMN 401",
+    "therapeutic_indication": "ABCC6 deficiency",
+    "vendor_pair_links": [
+      {
+        "candidate_pair_id": "EV-60768-f7d94cc886c9",
+        "relationship": "narrower_than_vendor_bucket"
+      }
+    ],
+    "registry_nct_ids": [
+      "NCT06462547"
+    ],
+    "document_source_ids": [
+      "biomarin_inz701_20260806",
+      "biomarin_bmn401_alias_202604"
+    ],
+    "finding": "All-indication cessation includes the ABCC6 development scope, but the mixed ENPP1/ABCC6 extension does not establish ABCC6-specific enrollment or first entry on its own.",
+    "event_type": "announced_development_discontinuation",
+    "event_date_or_known_by": "2026-08-06",
+    "date_semantics": "public announcement date",
+    "event_cause": "portfolio_stop_following_ENPP1_results",
+    "clinical_entry_evidence": "indication_specific_exposure_not_established_in_this_slice",
+    "first_clinical_entry_date": null,
+    "phase_transition_ready": false,
+    "entry_estimator_ready": false,
+    "cutoff": "2026-11-16",
+    "final_current_status": null,
+    "status_limit": "Observed historical event / last confirmed development position. A full all-sponsor restart history and endpoint audit have not been completed. Do not interpret this row as a completed PoS observation.",
+    "limitations": "Requires separate ABCC6 original-study enrollment before admission to the clinical-entry denominator. ENPP1 and ABCC6 share the molecule; cluster dependence."
+  },
+  {
+    "evidence_id": "SR_INFIGRATINIB_ACH",
+    "vendor_product_id": "5183",
+    "molecule": "infigratinib",
+    "therapeutic_indication": "Achondroplasia",
+    "vendor_pair_links": [
+      {
+        "candidate_pair_id": "EV-5183-43fbbb13b604",
+        "relationship": "same_therapeutic_indication"
+      }
+    ],
+    "registry_nct_ids": [],
+    "document_source_ids": [
+      "bridgebio_infigratinib_20261006_web"
+    ],
+    "finding": "The achondroplasia programme was active with an FDA-accepted NDA in October 2026 despite historical oncology development stops.",
+    "event_type": "NDA_acceptance_announced",
+    "event_date_or_known_by": "2026-10-06",
+    "date_semantics": "public filing milestone announcement date",
+    "event_cause": "not_a_failure",
+    "clinical_entry_evidence": "clinical_exposure_supported_but_earliest_entry_unresolved",
+    "first_clinical_entry_date": null,
+    "phase_transition_ready": false,
+    "entry_estimator_ready": false,
+    "cutoff": "2026-11-16",
+    "final_current_status": null,
+    "status_limit": "Observed historical event / last confirmed development position. A full all-sponsor restart history and endpoint audit have not been completed. Do not interpret this row as a completed PoS observation.",
+    "limitations": "Do not apply oncology cessation to achondroplasia; NDA acceptance is not FDA approval. Direct download failed; official company page was read through the web tool. Earliest clinical entry not reconstructed."
+  },
+  {
+    "evidence_id": "SR_NIROGACESTAT_DESMOID",
+    "vendor_product_id": "33940",
+    "molecule": "nirogacestat / PF-03084014",
+    "therapeutic_indication": "Progressing desmoid tumors requiring systemic treatment in adults",
+    "vendor_pair_links": [
+      {
+        "candidate_pair_id": "EV-33940-1b02ea5b4388",
+        "relationship": "narrower_than_vendor_bucket"
+      }
+    ],
+    "registry_nct_ids": [],
+    "document_source_ids": [
+      "fda_nirogacestat_20231127"
+    ],
+    "finding": "FDA approved nirogacestat for the specified desmoid-tumor population. Older Pfizer sponsor-exit or breast-cancer stop records cannot make the entire molecule a terminal failure.",
+    "event_type": "FDA_approval",
+    "event_date_or_known_by": "2023-11-27",
+    "date_semantics": "approval date",
+    "event_cause": "not_a_failure",
+    "clinical_entry_evidence": "clinical_exposure_supported_but_earliest_entry_unresolved",
+    "first_clinical_entry_date": null,
+    "phase_transition_ready": false,
+    "entry_estimator_ready": false,
+    "cutoff": "2026-11-16",
+    "final_current_status": null,
+    "status_limit": "Observed historical event / last confirmed development position. A full all-sponsor restart history and endpoint audit have not been completed. Do not interpret this row as a completed PoS observation.",
+    "limitations": "Soft tissue sarcoma is an overbroad vendor parent; desmoid approval cannot be assigned to all soft tissue sarcomas. Maintain a scoped child programme without counting both parent and child."
+  },
+  {
+    "evidence_id": "SR_DANUGLIPRON_OBESITY",
+    "vendor_product_id": "60292",
+    "molecule": "danuglipron",
+    "therapeutic_indication": "Obesity",
+    "vendor_pair_links": [
+      {
+        "candidate_pair_id": "EV-60292-035d6962b3c7",
+        "relationship": "same_therapeutic_indication"
+      }
+    ],
+    "registry_nct_ids": [],
+    "document_source_ids": [
+      "pfizer_danuglipron_20250414",
+      "pfizer_lotiglipron_20230626"
+    ],
+    "finding": "Pfizer ended danuglipron molecule development after potential drug-induced liver injury. Its 2023 disclosure documents clinical development in obesity and T2DM.",
+    "event_type": "announced_development_discontinuation",
+    "event_date_or_known_by": "2025-04-14",
+    "date_semantics": "public announcement date",
+    "event_cause": "safety",
+    "clinical_entry_evidence": "clinical_exposure_supported_but_earliest_entry_unresolved",
+    "first_clinical_entry_date": null,
+    "phase_transition_ready": false,
+    "entry_estimator_ready": false,
+    "cutoff": "2026-11-16",
+    "final_current_status": null,
+    "status_limit": "Observed historical event / last confirmed development position. A full all-sponsor restart history and endpoint audit have not been completed. Do not interpret this row as a completed PoS observation.",
+    "limitations": "Do not infer exposure from NCT06910839: it enrolled participants but explicitly stopped before danuglipron administration. NASH is not established by these disclosures."
+  },
+  {
+    "evidence_id": "SR_DANUGLIPRON_T2DM",
+    "vendor_product_id": "60292",
+    "molecule": "danuglipron",
+    "therapeutic_indication": "Type 2 diabetes mellitus",
+    "vendor_pair_links": [
+      {
+        "candidate_pair_id": "EV-60292-51fb019d7178",
+        "relationship": "same_therapeutic_indication"
+      }
+    ],
+    "registry_nct_ids": [],
+    "document_source_ids": [
+      "pfizer_danuglipron_20250414",
+      "pfizer_lotiglipron_20230626"
+    ],
+    "finding": "Pfizer ended danuglipron molecule development after potential drug-induced liver injury. Its 2023 disclosure documents clinical development in obesity and T2DM.",
+    "event_type": "announced_development_discontinuation",
+    "event_date_or_known_by": "2025-04-14",
+    "date_semantics": "public announcement date",
+    "event_cause": "safety",
+    "clinical_entry_evidence": "clinical_exposure_supported_but_earliest_entry_unresolved",
+    "first_clinical_entry_date": null,
+    "phase_transition_ready": false,
+    "entry_estimator_ready": false,
+    "cutoff": "2026-11-16",
+    "final_current_status": null,
+    "status_limit": "Observed historical event / last confirmed development position. A full all-sponsor restart history and endpoint audit have not been completed. Do not interpret this row as a completed PoS observation.",
+    "limitations": "Do not infer exposure from NCT06910839: it enrolled participants but explicitly stopped before danuglipron administration. NASH is not established by these disclosures."
+  },
+  {
+    "evidence_id": "SR_LOTIGLIPRON_OBESITY",
+    "vendor_product_id": "68613",
+    "molecule": "lotiglipron",
+    "therapeutic_indication": "Obesity",
+    "vendor_pair_links": [
+      {
+        "candidate_pair_id": "EV-68613-035d6962b3c7",
+        "relationship": "same_therapeutic_indication"
+      }
+    ],
+    "registry_nct_ids": [
+      "NCT05579977"
+    ],
+    "document_source_ids": [
+      "pfizer_lotiglipron_20230626"
+    ],
+    "finding": "Pfizer stopped clinical development of lotiglipron following PK findings and elevated transaminases; the Phase II trial included separate obesity and T2DM arms.",
+    "event_type": "announced_development_discontinuation",
+    "event_date_or_known_by": "2023-06-26",
+    "date_semantics": "public announcement date",
+    "event_cause": "safety",
+    "clinical_entry_evidence": "clinical_exposure_supported_but_earliest_entry_unresolved",
+    "first_clinical_entry_date": null,
+    "phase_transition_ready": false,
+    "entry_estimator_ready": false,
+    "cutoff": "2026-11-16",
+    "final_current_status": null,
+    "status_limit": "Observed historical event / last confirmed development position. A full all-sponsor restart history and endpoint audit have not been completed. Do not interpret this row as a completed PoS observation.",
+    "limitations": "Partner Sosei initially said it would explore next steps; a future same-molecule restart is not ruled out by a Pfizer exit alone. Exact first-entry dates and indication-specific counts remain unresolved."
+  },
+  {
+    "evidence_id": "SR_LOTIGLIPRON_T2DM",
+    "vendor_product_id": "68613",
+    "molecule": "lotiglipron",
+    "therapeutic_indication": "Type 2 diabetes mellitus",
+    "vendor_pair_links": [
+      {
+        "candidate_pair_id": "EV-68613-51fb019d7178",
+        "relationship": "same_therapeutic_indication"
+      }
+    ],
+    "registry_nct_ids": [
+      "NCT05579977"
+    ],
+    "document_source_ids": [
+      "pfizer_lotiglipron_20230626"
+    ],
+    "finding": "Pfizer stopped clinical development of lotiglipron following PK findings and elevated transaminases; the Phase II trial included separate obesity and T2DM arms.",
+    "event_type": "announced_development_discontinuation",
+    "event_date_or_known_by": "2023-06-26",
+    "date_semantics": "public announcement date",
+    "event_cause": "safety",
+    "clinical_entry_evidence": "clinical_exposure_supported_but_earliest_entry_unresolved",
+    "first_clinical_entry_date": null,
+    "phase_transition_ready": false,
+    "entry_estimator_ready": false,
+    "cutoff": "2026-11-16",
+    "final_current_status": null,
+    "status_limit": "Observed historical event / last confirmed development position. A full all-sponsor restart history and endpoint audit have not been completed. Do not interpret this row as a completed PoS observation.",
+    "limitations": "Partner Sosei initially said it would explore next steps; a future same-molecule restart is not ruled out by a Pfizer exit alone. Exact first-entry dates and indication-specific counts remain unresolved."
+  },
+  {
+    "evidence_id": "SR_MINZASOLMIN_PD",
+    "vendor_product_id": "48737",
+    "molecule": "minzasolmin / UCB0599",
+    "therapeutic_indication": "Parkinson's disease",
+    "vendor_pair_links": [
+      {
+        "candidate_pair_id": "EV-48737-6e0335a7015a",
+        "relationship": "same_therapeutic_indication"
+      }
+    ],
+    "registry_nct_ids": [
+      "NCT05543252"
+    ],
+    "document_source_ids": [
+      "ucb_minzasolmin_20241216"
+    ],
+    "finding": "UCB reported failure of the ORCHESTRA primary and secondary endpoints in December 2024 and began ending the extension. The April 2026 registry update explicitly states cessation of minzasolmin development for Parkinson disease.",
+    "event_type": "documented_development_stop",
+    "event_date_or_known_by": "2026-04-02",
+    "date_semantics": "latest source date; exact discontinuation decision date unknown",
+    "event_cause": "efficacy",
+    "clinical_entry_evidence": "clinical_exposure_supported_but_earliest_entry_unresolved",
+    "first_clinical_entry_date": null,
+    "phase_transition_ready": false,
+    "entry_estimator_ready": false,
+    "cutoff": "2026-11-16",
+    "final_current_status": null,
+    "status_limit": "Observed historical event / last confirmed development position. A full all-sponsor restart history and endpoint audit have not been completed. Do not interpret this row as a completed PoS observation.",
+    "limitations": "December 2024 extension termination alone does not date an entire programme stop; use later explicit registry wording without manufacturing an exact decision date."
+  },
+  {
+    "evidence_id": "SR_PADSEVONIL_FOCAL",
+    "vendor_product_id": "5780",
+    "molecule": "padsevonil",
+    "therapeutic_indication": "Adjunctive treatment of focal-onset seizures",
+    "vendor_pair_links": [
+      {
+        "candidate_pair_id": "EV-5780-090df441d982",
+        "relationship": "narrower_than_vendor_bucket"
+      }
+    ],
+    "registry_nct_ids": [
+      "NCT03739840",
+      "NCT03370120",
+      "NCT02625090"
+    ],
+    "document_source_ids": [],
+    "finding": "UCB registry statements explicitly describe stopping padsevonil development in focal-onset seizures.",
+    "event_type": "documented_development_stop",
+    "event_date_or_known_by": "2021-12-29",
+    "date_semantics": "latest source date; exact discontinuation decision date unknown",
+    "event_cause": "available_data_unspecified_in_statement",
+    "clinical_entry_evidence": "clinical_exposure_supported_but_earliest_entry_unresolved",
+    "first_clinical_entry_date": null,
+    "phase_transition_ready": false,
+    "entry_estimator_ready": false,
+    "cutoff": "2026-11-16",
+    "final_current_status": null,
+    "status_limit": "Observed historical event / last confirmed development position. A full all-sponsor restart history and endpoint audit have not been completed. Do not interpret this row as a completed PoS observation.",
+    "limitations": "No company filing independently corroborated in this pass. Trial current phase labels do not establish transition dates; broad epilepsy label requires focal-onset child scope."
+  },
+  {
+    "evidence_id": "SR_CINPANEMAB_PD",
+    "vendor_product_id": "40713",
+    "molecule": "cinpanemab / BIIB054",
+    "therapeutic_indication": "Parkinson's disease",
+    "vendor_pair_links": [
+      {
+        "candidate_pair_id": "EV-40713-6e0335a7015a",
+        "relationship": "same_therapeutic_indication"
+      }
+    ],
+    "registry_nct_ids": [
+      "NCT03318523"
+    ],
+    "document_source_ids": [],
+    "finding": "The SPARK registry explicitly says missed primary and secondary outcomes resulted in discontinuing cinpanemab development for Parkinson disease.",
+    "event_type": "documented_development_stop",
+    "event_date_or_known_by": "2022-02-28",
+    "date_semantics": "latest source date; exact discontinuation decision date unknown",
+    "event_cause": "efficacy",
+    "clinical_entry_evidence": "clinical_exposure_supported_but_earliest_entry_unresolved",
+    "first_clinical_entry_date": null,
+    "phase_transition_ready": false,
+    "entry_estimator_ready": false,
+    "cutoff": "2026-11-16",
+    "final_current_status": null,
+    "status_limit": "Observed historical event / last confirmed development position. A full all-sponsor restart history and endpoint audit have not been completed. Do not interpret this row as a completed PoS observation.",
+    "limitations": "Primary sponsor-authored registry evidence only in this pass; exact decision date and subsequent transfer history not established."
+  },
+  {
+    "evidence_id": "SR_AXOLENTIPD_PD",
+    "vendor_product_id": "11738",
+    "molecule": "OXB-102 / AXO-Lenti-PD",
+    "therapeutic_indication": "Parkinson's disease",
+    "vendor_pair_links": [
+      {
+        "candidate_pair_id": "EV-11738-6e0335a7015a",
+        "relationship": "same_therapeutic_indication"
+      }
+    ],
+    "registry_nct_ids": [
+      "NCT03720418"
+    ],
+    "document_source_ids": [],
+    "finding": "Sponsor registry states OXB-102-01 development ended and related trials could no longer commence or continue.",
+    "event_type": "documented_development_stop",
+    "event_date_or_known_by": "2022-05-03",
+    "date_semantics": "latest source date; exact discontinuation decision date unknown",
+    "event_cause": "unspecified",
+    "clinical_entry_evidence": "clinical_exposure_supported_but_earliest_entry_unresolved",
+    "first_clinical_entry_date": null,
+    "phase_transition_ready": false,
+    "entry_estimator_ready": false,
+    "cutoff": "2026-11-16",
+    "final_current_status": null,
+    "status_limit": "Observed historical event / last confirmed development position. A full all-sponsor restart history and endpoint audit have not been completed. Do not interpret this row as a completed PoS observation.",
+    "limitations": "OXB-102 is distinct from predecessor ProSavin/OXB-101. Combined Phase I/II label and six enrollees do not prove both phases started."
+  },
+  {
+    "evidence_id": "SR_BELCESIRAN_AATLD",
+    "vendor_product_id": "65600",
+    "molecule": "belcesiran",
+    "therapeutic_indication": "Alpha-1-antitrypsin-deficiency-associated liver disease",
+    "vendor_pair_links": [
+      {
+        "candidate_pair_id": "EV-65600-de8282b91ef5",
+        "relationship": "narrower_than_vendor_bucket"
+      }
+    ],
+    "registry_nct_ids": [
+      "NCT04764448"
+    ],
+    "document_source_ids": [],
+    "finding": "The belcesiran AATLD trial explicitly states the development project was discontinued.",
+    "event_type": "documented_development_stop",
+    "event_date_or_known_by": "2026-04-07",
+    "date_semantics": "latest source date; exact discontinuation decision date unknown",
+    "event_cause": "unspecified",
+    "clinical_entry_evidence": "clinical_exposure_supported_but_earliest_entry_unresolved",
+    "first_clinical_entry_date": null,
+    "phase_transition_ready": false,
+    "entry_estimator_ready": false,
+    "cutoff": "2026-11-16",
+    "final_current_status": null,
+    "status_limit": "Observed historical event / last confirmed development position. A full all-sponsor restart history and endpoint audit have not been completed. Do not interpret this row as a completed PoS observation.",
+    "limitations": "The vendor AAT congenital deficiency parent includes more than the liver manifestation. Exact decision date and later licensing not verified."
+  },
+  {
+    "evidence_id": "SR_AVP786_AD_AGITATION",
+    "vendor_product_id": "2941",
+    "molecule": "AVP-786",
+    "therapeutic_indication": "Agitation associated with dementia due to Alzheimer's disease",
+    "vendor_pair_links": [
+      {
+        "candidate_pair_id": "EV-2941-a457a99c8d18",
+        "relationship": "narrower_than_vendor_bucket"
+      }
+    ],
+    "registry_nct_ids": [
+      "NCT04408755",
+      "NCT04464564",
+      "NCT02446132"
+    ],
+    "document_source_ids": [
+      "otsuka_avp786_20240522",
+      "otsuka_avp786_fy2024"
+    ],
+    "finding": "Otsuka announced AVP-786 development termination on May 22, 2024 after the Phase III 305 trial failed its primary endpoint. Later registry stops and the financial impairment disclosure corroborate cessation.",
+    "event_type": "announced_development_discontinuation",
+    "event_date_or_known_by": "2024-05-22",
+    "date_semantics": "public announcement date",
+    "event_cause": "efficacy",
+    "clinical_entry_evidence": "clinical_exposure_supported_but_earliest_entry_unresolved",
+    "first_clinical_entry_date": null,
+    "phase_transition_ready": false,
+    "entry_estimator_ready": false,
+    "cutoff": "2026-11-16",
+    "final_current_status": null,
+    "status_limit": "Observed historical event / last confirmed development position. A full all-sponsor restart history and endpoint audit have not been completed. Do not interpret this row as a completed PoS observation.",
+    "limitations": "Agitation is broader than AD-associated agitation; do not assign failure to every neuropsychiatric vendor indication. Distinguish AD-symptom treatment from disease-modifying AD therapies in any Alzheimer exclusion sensitivity."
+  },
+  {
+    "evidence_id": "SR_ACASUNLIMAB_NSCLC",
+    "vendor_product_id": "66586",
+    "molecule": "acasunlimab / GEN1046",
+    "therapeutic_indication": "Non-small-cell lung cancer",
+    "vendor_pair_links": [
+      {
+        "candidate_pair_id": "EV-66586-fbc82faaff50",
+        "relationship": "same_therapeutic_indication"
+      }
+    ],
+    "registry_nct_ids": [
+      "NCT05117242"
+    ],
+    "document_source_ids": [
+      "genmab_acasunlimab_20251229_web"
+    ],
+    "finding": "Genmab stopped further clinical development after portfolio prioritization and review of competition. The NSCLC trial enrolled patients; pembrolizumab is not the discontinued molecule.",
+    "event_type": "announced_development_discontinuation",
+    "event_date_or_known_by": "2025-12-29",
+    "date_semantics": "public announcement date",
+    "event_cause": "strategic_portfolio",
+    "clinical_entry_evidence": "clinical_exposure_supported_but_earliest_entry_unresolved",
+    "first_clinical_entry_date": null,
+    "phase_transition_ready": false,
+    "entry_estimator_ready": false,
+    "cutoff": "2026-11-16",
+    "final_current_status": null,
+    "status_limit": "Observed historical event / last confirmed development position. A full all-sponsor restart history and endpoint audit have not been completed. Do not interpret this row as a completed PoS observation.",
+    "limitations": "Direct company-file download blocked; official company-hosted 6-K read through web tool. Do not convert stated encouraging clinical data into efficacy failure; does not stop every comparator or independently establish every basket indication."
+  },
+  {
+    "evidence_id": "SR_BALOVAPTAN_ASD",
+    "vendor_product_id": "5772",
+    "molecule": "balovaptan",
+    "therapeutic_indication": "Autism spectrum disorder",
+    "vendor_pair_links": [
+      {
+        "candidate_pair_id": "EV-5772-75afc9f05493",
+        "relationship": "same_therapeutic_indication"
+      }
+    ],
+    "registry_nct_ids": [
+      "NCT03912350"
+    ],
+    "document_source_ids": [],
+    "finding": "The hepatic-impairment PK trial says it was put on hold because the balovaptan ASD programme was stopping.",
+    "event_type": "documented_development_stop",
+    "event_date_or_known_by": "2022-02-08",
+    "date_semantics": "latest source date; exact discontinuation decision date unknown",
+    "event_cause": "unspecified",
+    "clinical_entry_evidence": "not_established_by_this_zero_enrollment_trial",
+    "first_clinical_entry_date": null,
+    "phase_transition_ready": false,
+    "entry_estimator_ready": false,
+    "cutoff": "2026-11-16",
+    "final_current_status": null,
+    "status_limit": "Observed historical event / last confirmed development position. A full all-sponsor restart history and endpoint audit have not been completed. Do not interpret this row as a completed PoS observation.",
+    "limitations": "This supporting trial has zero enrollment and an estimated future start. It supports historical stop wording, not clinical entry or a hepatic-disease treatment indication. Original ASD trials and later status require follow-up."
+  }
+]

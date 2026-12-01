@@ -1,0 +1,161 @@
+PROJECT 1 — Remaining 644 stop records: wording review complete; full histories still in progress
+1 December 2026 | Historical evidence cutoff: 16 November 2026
+
+What is complete
+
+Read and classified all 516 distinct stop statements covering the 644 previously
+unreviewed trial records. Rechecked the wording of the 70 prior reviews against
+the newly acquired registry versions. All 714 records in this queue now have a
+wording disposition. These are trial records, not 714 molecules or programmes.
+
+Disposition of the 644 new records:
+  309  explicit programme/development-stop language
+  128  narrower stop: indication, formulation, territory, component or other scope
+  146  study-only closure or wording insufficient to establish programme cessation
+   18  rights/collaboration/sponsor exit
+   18  device, diagnostic or other non-originator-drug development context
+   13  investigator/research-programme context
+    7  deprioritization without unambiguous permanent cessation
+    3  access or drug-supply changes
+    2  temporary/undecided development
+  644  total
+
+309 + 128 = 437 stop-language records, NOT 437 failed drug–indication pairs.
+Multiple records can describe the same event, and a historical stop can precede
+a same-molecule restart. Conversely, identical wording can describe unrelated
+molecules. Neither trial IDs nor wording groups are independent PoS observations.
+
+How the review was performed
+
+Used the already archived ClinicalTrials.gov priority pull; no repeat bulk pull.
+Grouped only whitespace-identical stop passages to avoid rereading boilerplate.
+Read each distinct passage and the displayed trial titles, assigning a human
+wording/scope classification and specific notes for difficult cases. This was
+not a full independent protocol/history review for every repeated group member.
+The saved ledger preserves all 714 individual trial records, intervention
+candidates, classification notes, source-page pointers and decoded hashes.
+Older reviews were retained only after matching their stop wording.
+
+At company level, used dated press releases and company-hosted SEC filings,
+plus one FDA approval notice. Fourteen targeted documents were attempted: 11
+archived successfully, two returned 403, and one was skipped after the host
+block. The two blocked primary documents were readable through the web tool;
+saved observations are explicitly marked web-only, without a raw-file claim.
+PDFs used embedded-text extraction; no OCR, paid services or parallel agents.
+Direct SEC was not queried in this pass.
+
+Material findings
+
+* INZ-701 / BMN 401: BioMarin announced all-indication development cessation on
+  6 August 2026 after ENERGY 3 missed one of two co-primary endpoints. A company
+  study card verifies the molecule-name change. ENPP1 and ABCC6 are separate
+  potential indication units; the mixed extension does not itself prove ABCC6
+  enrollment. Do not count ENPP1 age cohorts or manifestations as new programmes.
+  Primary: https://www.biomarin.com/news/press-releases/biomarin-reports-second-quarter-2026-financial-and-operating-results/
+
+* Birtamimab / NEOD001: earlier stop records and the later AFFIRM-AL programme
+  belong to one molecule. Prothena's May 2025 release/8-K and 10-Q confirm a new
+  stop after AFFIRM-AL failed. Preserve the restart history rather than count
+  two independent failed molecules. Restrict the indication to AL amyloidosis.
+
+* Infigratinib: oncology stop language cannot make achondroplasia a failed
+  programme. BridgeBio announced FDA acceptance of its achondroplasia NDA on
+  6 October 2026. This is an active filing, not approval at our cutoff.
+  Primary: https://investor.bridgebio.com/news/news-details/2026/BridgeBio-Announces-FDA-Acceptance-and-Priority-Review-of-NDA-for-Oral-Infigratinib-for-Children-with-Achondroplasia/default.aspx
+
+* Nirogacestat / PF-03084014: FDA approved the specified desmoid-tumor indication
+  on 27 November 2023. Older sponsor exits do not erase this approval. The vendor
+  soft-tissue-sarcoma parent is too broad to receive an unconditional success.
+  Primary: https://www.fda.gov/drugs/cancer-approvals/fda-approves-nirogacestat-desmoid-tumors
+
+* Danuglipron and lotiglipron: separate molecules with separate discontinuation
+  decisions. Pfizer disclosures support obesity/T2DM clinical histories. Do not
+  infer NASH clinical entry from an all-molecule stop. One danuglipron trial had
+  21 participants but explicitly stopped before danuglipron administration.
+
+* AVP-786: Otsuka's 22 May 2024 announcement dates cessation after a failed Phase
+  III study; the company financial report corroborates it. The scope is agitation
+  associated with Alzheimer dementia, not every agitation or psychiatric disorder.
+  For the proposed Alzheimer sensitivity, distinguish symptom treatment from AD
+  disease modification rather than lumping both together without a stated rule.
+  Primary: https://www.otsuka-us.com/news/otsuka-terminate-development-avp-786
+
+* Acasunlimab: Genmab's 29 December 2025 announcement describes a portfolio and
+  competition-driven stop, with encouraging clinical data. It is a development
+  stop, not evidence of efficacy failure. Do not assign it to pembrolizumab.
+
+Additional scoped records cover minzasolmin/Parkinson disease, padsevonil/focal
+seizures, cinpanemab/Parkinson disease, AXO-Lenti-PD/Parkinson disease,
+belcesiran/AAT-deficiency liver disease and balovaptan/ASD. Some have only primary
+sponsor-authored registry evidence in this pass. Exact decision dates and later
+transfer/restart histories remain unresolved where explicitly marked.
+
+In total: 17 scoped evidence records across 14 molecules. Twelve scoped records
+have company/regulator corroboration; five are registry-only. These are selected
+follow-ups to a failure-enriched acquisition, not a representative success-rate
+sample and not 17 newly admitted, fully adjudicated PoS observations.
+
+Full-inventory effect and protections
+
+All 199,342 candidate pairs and 350,769 original rows remain. Reviewed product-
+level candidate evidence touches 8,619 pairs; those are discovery links, not
+accepted therapeutic-indication links. Ten vendor pairs receive exact-indication
+history links; seven receive narrower/ambiguous-scope links. Seven specific
+scope warnings include hepatic PK mistaken for liver-disease treatment, genetic
+arterial calcification mistaken for common CAD, treatment versus cancer prevention,
+and desmoid approval assigned to the entire soft-tissue-sarcoma category.
+
+No original candidate was silently deleted, no parent and child were both added
+to a denominator, and the previous three adjudicated status fields remain intact.
+New findings are saved as scoped event evidence rather than automatically
+overwriting every indication under a vendor product.
+
+Seven new registry records have post-cutoff versions and are held out of frozen
+historical evidence. The 120 new records without vendor-product matches remain
+visible; lack of a name match is not grounds to discard them as failures or
+non-drugs. Combined phase labels do not establish both phases were entered.
+Biosimilar studies no longer required for approval are not classified as failures.
+
+What remains / effect on PoS
+
+The stop-wording review is finished. Complete histories for the full inventory
+are not. The follow-up queue retains 467 trial records needing focal-agent,
+indication and restart review; 18 with new scoped history evidence still need
+entry/date completion; seven need earlier versions; 222 have other scope or
+non-failure follow-up if relevant. These are workload categories, not mutually
+independent drugs or final outcome counts. Multiple records can collapse into
+one correctly identified molecule–indication history.
+
+The next useful batch is to consolidate named stop records into explicit
+molecule–indication event groups, retaining all unmatched cases; recover dated
+entry and later transfers from company documents; then integrate active and
+completed trials so the denominator is not selected on stopping. The full
+inventory still needs therapeutic-intent and rarity/CNS classification. Do not
+launch one search for every one of the 200k candidates or discard unresolved
+records merely because they have weak public trails.
+
+No new PoS or Needham-25% conclusion is calculated. The prior selected 319-molecule
+analysis is unchanged. These findings can enter the source/event ledger now;
+they cannot yet supply an unbiased expanded funnel denominator.
+
+Files and reproduction (relative to Project 1)
+
+data/stop_queue_review_2026-12-01/summary.json — counts and completion limits
+data/stop_queue_review_2026-12-01/reviewed_trial_passages.json — every record
+data/stop_queue_review_2026-12-01/scoped_history_evidence.json — source-linked cases
+data/stop_queue_review_2026-12-01/pair_scope_reviews.json — specific mapping cautions
+data/stop_queue_review_2026-12-01/adjudicated_full_inventory_queue.jsonl.gz — all pairs
+data/stop_queue_review_2026-12-01/remaining_history_queue.json — next work, every record
+sources/stop_queue_review_2026-12-01/ — originals, metadata and web-only observations
+
+Run scripts/compile_stop_queue_review.py, then scripts/verify_stop_queue_review.py
+from any working directory with Python 3 and pypdf installed. Both operate locally;
+the compile reads prior archives without modifying them. Human judgments live in
+the five manual batches, scoped_history_reviews.json, document_evidence_index.json,
+manual_guardrails.json and pair_scope_reviews.json. Fetching new sources is a
+separate action via fetch_company_history.py and the saved acquisition plan.
+
+Validation: 58 checks passed, including source/row conservation, timestamp gates,
+document integrity, scope restrictions, non-dosing and non-entry counterexamples.
+These are integrity and regression checks, not a second independent human review
+or statistical validation of an approval estimator.
