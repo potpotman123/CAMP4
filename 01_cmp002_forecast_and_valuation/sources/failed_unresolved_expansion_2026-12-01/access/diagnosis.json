@@ -1,0 +1,87 @@
+[
+  {
+    "name": "sec_submissions",
+    "url": "https://data.sec.gov/submissions/CIK0000875045.json",
+    "status": 403,
+    "headers": {
+      "Content-Type": "text/html",
+      "Server": "AkamaiGHost",
+      "Retry-After": null,
+      "Content-Length": "4819"
+    },
+    "retrieved_at": "2026-12-01T19:42:44.345970+00:00",
+    "seconds": 0.102,
+    "sha256": "5e12d6d9049519b5e361495944d633589d2ad97e5d8a9d52808fd288f6fae6de",
+    "bytes_saved": 4819,
+    "request_user_agent": "CAMP4Research/1.0 (research project; contact: https://github.com/potpotman123/CAMP4)",
+    "body_preview": "<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Transitional//EN\" \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd\">\n<html xmlns=\"http://www.w3.org/1999/xhtml\">\n<head>\n<meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\" />\n<title>SEC.gov | Your Request Originates from an Undeclared Automated Tool</title>\n<style>\nhtml {height: 100%}\nbody {height: 100%; margin:0; padding:0;}\n#header {background-color:#003968; color:#fff; padding:15px 20px 10px 20px;font-family:Arial, Helvetica, sans-serif; font-size:20px; border-bottom:solid 5px #000;}\n#footer {background-color:#003968; color:#fff; padding:15px 20px;font-family:Arial, Helvet"
+  },
+  {
+    "name": "sec_documentation",
+    "url": "https://www.sec.gov/search-filings/edgar-application-programming-interfaces",
+    "status": 403,
+    "headers": {
+      "Content-Type": "text/html",
+      "Server": "AkamaiGHost",
+      "Retry-After": null,
+      "Content-Length": "1925"
+    },
+    "retrieved_at": "2026-12-01T19:42:45.483094+00:00",
+    "seconds": 0.134,
+    "sha256": "7728f4cd051aed3faf1aec04b2bdf6582e61f8dd25bbe962deb598e0a93ab36b",
+    "bytes_saved": 1925,
+    "request_user_agent": "CAMP4Research/1.0 (research project; contact: https://github.com/potpotman123/CAMP4)",
+    "body_preview": "<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Transitional//EN\" \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd\">\n<html xmlns=\"http://www.w3.org/1999/xhtml\">\n<head>\n<meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\" />\n<title>SEC.gov | Request Rate Threshold Exceeded</title>\n<style>\nhtml {height: 100%}\nbody {height: 100%; margin:0; padding:0;}\n#header {background-color:#003968; color:#fff; padding:15px 20px 10px 20px;font-family:Arial, Helvetica, sans-serif; font-size:20px; border-bottom:solid 5px #000;}\n#footer {background-color:#003968; color:#fff; padding:15px 20px;font-family:Arial, Helvetica, sans-serif; font-size"
+  },
+  {
+    "name": "sec_archive_index",
+    "url": "https://www.sec.gov/Archives/edgar/full-index/2023/QTR1/index.json",
+    "status": 403,
+    "headers": {
+      "Content-Type": "text/html",
+      "Server": "AkamaiGHost",
+      "Retry-After": null,
+      "Content-Length": "4819"
+    },
+    "retrieved_at": "2026-12-01T19:42:46.590991+00:00",
+    "seconds": 0.102,
+    "sha256": "45286cae0d737f028e3128ff53665462729d0315dd3be288b896f672a5f3ab47",
+    "bytes_saved": 4819,
+    "request_user_agent": "CAMP4Research/1.0 (research project; contact: https://github.com/potpotman123/CAMP4)",
+    "body_preview": "<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Transitional//EN\" \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd\">\n<html xmlns=\"http://www.w3.org/1999/xhtml\">\n<head>\n<meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\" />\n<title>SEC.gov | Your Request Originates from an Undeclared Automated Tool</title>\n<style>\nhtml {height: 100%}\nbody {height: 100%; margin:0; padding:0;}\n#header {background-color:#003968; color:#fff; padding:15px 20px 10px 20px;font-family:Arial, Helvetica, sans-serif; font-size:20px; border-bottom:solid 5px #000;}\n#footer {background-color:#003968; color:#fff; padding:15px 20px;font-family:Arial, Helvet"
+  },
+  {
+    "name": "ctg_control",
+    "url": "https://clinicaltrials.gov/api/v2/version",
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/json",
+      "Server": "istio-envoy",
+      "Retry-After": null,
+      "Content-Length": null
+    },
+    "retrieved_at": "2026-12-01T19:42:47.727176+00:00",
+    "seconds": 0.131,
+    "sha256": "554a26e451e6644e721b78f3d5215d1165d805ac75cf5d0cda928a4568b5ad81",
+    "bytes_saved": 71,
+    "request_user_agent": "CAMP4Research/1.0 (research project; contact: https://github.com/potpotman123/CAMP4)",
+    "body_preview": "{\n  \"apiVersion\" : \"2.0.5\",\n  \"dataTimestamp\" : \"2026-12-01T10:00:04\"\n}"
+  },
+  {
+    "name": "ctg_failure_count",
+    "url": "https://clinicaltrials.gov/api/v2/studies?filter.overallStatus=TERMINATED,WITHDRAWN,SUSPENDED,UNKNOWN&pageSize=1&countTotal=true&format=json&fields=NCTId,BriefTitle,OverallStatus",
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/json",
+      "Server": "istio-envoy",
+      "Retry-After": null,
+      "Content-Length": null
+    },
+    "retrieved_at": "2026-12-01T19:42:48.855558+00:00",
+    "seconds": 0.123,
+    "sha256": "7748facb229567b2e955c6250bf394a01fad98625d54c460fb7a4dcb5c83a605",
+    "bytes_saved": 303,
+    "request_user_agent": "CAMP4Research/1.0 (research project; contact: https://github.com/potpotman123/CAMP4)",
+    "body_preview": "{\"totalCount\":153330,\"studies\":[\n{\"protocolSection\":{\"identificationModule\":{\"nctId\":\"NCT03573596\",\"briefTitle\":\"Persistence of MR3 in Chronic Myeloid Leukemia (CML) After a 2nd Stop of TKI Treatment\"},\"statusModule\":{\"overallStatus\":\"UNKNOWN\"}}}\n],\"nextPageToken\":\"ZVNj7o2Elu8o3lp9CNCxqbWtmpOQJJxtZP0\"}"
+  }
+]

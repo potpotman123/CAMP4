@@ -1,0 +1,21 @@
+{
+  "parameters": {
+    "filter.overallStatus": "TERMINATED,WITHDRAWN,SUSPENDED,UNKNOWN",
+    "filter.advanced": "AREA[StudyType]INTERVENTIONAL",
+    "pageSize": 1000,
+    "countTotal": "true",
+    "format": "json",
+    "fields": "IdentificationModule,StatusModule,SponsorCollaboratorsModule,DesignModule,ArmsInterventionsModule,ConditionsModule,OversightModule"
+  },
+  "limits": {
+    "max_pages": 200,
+    "max_decoded_bytes": 500000000,
+    "min_seconds_between_requests": 0.6,
+    "requests_per_page_max": 2,
+    "no_disease_or_modality_or_geography_filter": true
+  },
+  "prepared_before_fetch": true,
+  "cutoff_for_later_adjudication": "2026-11-16",
+  "coverage": "current registered interventional trials in four priority statuses",
+  "limitations": "Includes devices/behavioural/other interventions for later eligibility review. Completed trials of failed drugs are not necessarily captured. Unknown status is not programme failure. This outcome-enriched acquisition cannot be used alone as a PoS denominator."
+}

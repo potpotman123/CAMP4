@@ -1,0 +1,152 @@
+{
+  "passed": true,
+  "checks": 160,
+  "source_pages_verified": 115,
+  "disclosures_verified": 10,
+  "candidate_pairs_preserved": 199342,
+  "source_rows_preserved": 350769,
+  "new_pos_estimates": 0,
+  "limitations": "Internal validation of conservation/provenance and known failure modes; not independent confirmation of population coverage or all programme histories.",
+  "named_checks": [
+    {
+      "check": "All candidates retained once, including no-hit cases",
+      "passed": true
+    },
+    {
+      "check": "Every source-row attribution unchanged",
+      "passed": true
+    },
+    {
+      "check": "All 350769 source rows occur once",
+      "passed": true
+    },
+    {
+      "check": "No new denominator or phase history is inferred",
+      "passed": true
+    },
+    {
+      "check": "Only three sourced, explicitly scoped status updates",
+      "passed": true
+    },
+    {
+      "check": "No-hit cases remain in cohort",
+      "passed": true
+    },
+    {
+      "check": "All 114509 records acquired without duplicate IDs",
+      "passed": true
+    },
+    {
+      "check": "Status extract restricted to declared priority statuses",
+      "passed": true
+    },
+    {
+      "check": "Screen retains every acquired trial exactly once",
+      "passed": true
+    },
+    {
+      "check": "Every post-cutoff/undated record flagged",
+      "passed": true
+    },
+    {
+      "check": "Trial status never auto-converted to programme failure",
+      "passed": true
+    },
+    {
+      "check": "All 32 reviewed stop passages reproduce raw source",
+      "passed": true
+    },
+    {
+      "check": "Stop update dates are not invented decision dates",
+      "passed": true
+    },
+    {
+      "check": "Co-interventions not blamed for zandelisib stop",
+      "passed": true
+    },
+    {
+      "check": "RA-specific cabiralizumab stop not whole-molecule adjudication",
+      "passed": true
+    },
+    {
+      "check": "SC withdrawal is zero enrollment, not IV failure",
+      "passed": true
+    },
+    {
+      "check": "Phase I/II label does not establish Phase II entry",
+      "passed": true
+    },
+    {
+      "check": "Postmarketing telaprevir not development failure",
+      "passed": true
+    },
+    {
+      "check": "Repeated otilimab trials one historical group",
+      "passed": true
+    },
+    {
+      "check": "Unique-looking wrong alias is quarantined",
+      "passed": true
+    },
+    {
+      "check": "Cross-product GS9411 alias is quarantined",
+      "passed": true
+    },
+    {
+      "check": "Biomarker mentioned in description is not administered-drug proof",
+      "passed": true
+    },
+    {
+      "check": "Shared generic aliases cannot pass unique-alias gate",
+      "passed": true
+    },
+    {
+      "check": "Comparator is flagged, not erased",
+      "passed": true
+    },
+    {
+      "check": "Unambiguous alias can reach review, still not acceptance",
+      "passed": true
+    },
+    {
+      "check": "Nov17 approval excluded from Nov16 frozen outcomes",
+      "passed": true
+    },
+    {
+      "check": "Adrabetadex active before cutoff, not approved by leakage",
+      "passed": true
+    },
+    {
+      "check": "ALXN1840 active restart applies only to Wilson disease",
+      "passed": true
+    },
+    {
+      "check": "GS9411 actual exposure recovered without inventing first dose date",
+      "passed": true
+    },
+    {
+      "check": "HTTP200 NCI shell not accepted as target content",
+      "passed": true
+    },
+    {
+      "check": "Narrative extraction drops scripts and hidden XBRL",
+      "passed": true
+    },
+    {
+      "check": "SEC metadata preserves historical partitions and cutoff",
+      "passed": true
+    },
+    {
+      "check": "SEC archive and submissions share block circuit",
+      "passed": true
+    },
+    {
+      "check": "HTTP403 stops further SEC calls, without retries",
+      "passed": true
+    },
+    {
+      "check": "Contact address not written to metadata",
+      "passed": true
+    }
+  ]
+}

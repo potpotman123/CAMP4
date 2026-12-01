@@ -1,0 +1,133 @@
+Failed and unresolved programmes: full-inventory expansion, 1 December 2026
+
+This pass expands evidence retrieval across the full inventory; it does not finish
+adjudicating 199,342 drug–indication candidates. All 350,769 original rows remain
+traceable. No new PoS rate is calculated, and the prior 319-molecule panel is unchanged.
+The frozen outcome cutoff remains 16 November 2026.
+
+WHAT WAS EXECUTED
+
+Downloaded all 114,509 interventional ClinicalTrials.gov studies currently marked
+terminated, withdrawn, suspended or unknown: 115 pages, 347.5 MB before compression,
+zero duplicate trial IDs. There was no disease, modality, geography or date restriction.
+This includes non-drug studies for subsequent screening. Of these records, 112,384
+were absent from our earlier cache. Raw responses, parameters, pagination and hashes
+are preserved. This is a complete pull of the declared priority query, NOT all trials
+and NOT a representative PoS denominator.
+
+Matched intervention names/codes to all 116,650 vendor products. Broad candidate
+matches reach 22,466 products and 60,151 candidate pairs; 14,599 products had no prior
+product–trial link. These are discovery links, not established programme histories.
+After flagging shared aliases, description-only matches, comparator roles, formulation
+changes and specific identity conflicts, 28,419 unambiguous exact-alias review edges
+remain across 7,933 products, touching 30,006 pairs. Even a unique alias needs review.
+
+Coverage by review category (these are vendor claims, not adjudicated outcomes):
+Category                                  Pairs    Any trial lead    Unique alias lead
+Abandoned with clinical/market claim      41,014        22,317              15,290
+Abandoned; clinical entry unverified      53,686         6,017               2,205
+Other unresolved programme histories    102,982        30,740              11,675
+Conflicting abandoned/active claims        1,660         1,077                 836
+
+Pairs with no leads remain in the inventory. No clearer-paper-trail-only denominator
+was created. Product-level trial leads do not establish exposure in each indication.
+
+REVIEWED HISTORY AND CLEANING RESULTS
+
+The wording screen identified 714 possible programme-stop passages. A deterministic
+32-record sample of newly acquired pre-cutoff records was individually reviewed:
+20 explicit historical programme stops (19 groups after combining two otilimab trials),
+9 study-only stops, 2 deprioritizations and 1 postmarketing stop. Thus only 20/32 describe
+an explicit programme stop; even these require sponsor, territory, indication, timing
+and restart checks before entering a failure count. The sample measures wording-screen
+performance, not the prevalence of failure. Across prior/new reviews, 70 of the 714
+have a review record; 644 remain, and older reviews still need version reconciliation.
+
+Three source-backed pair histories were updated:
+
+1. ALXN1840 / Wilson disease: Alexion's historical exit was followed by Monopar's
+   October 2024 licence and July 2026 rolling NDA submission. The November 12 filing
+   confirms submission was still in progress. Status: active; not approved and not
+   yet a completed/accepted NDA. Do not apply this to the vendor product's oncology
+   or ALS indication rows.
+   https://ir.monopartx.com/all-sec-filings/content/0001437749-26-036384/mnpr20260930_10q.htm
+
+2. Adrabetadex / NPC: Mandos acquired the programme in 2021 and announced its NDA
+   submission in December 2025. Status at the frozen cutoff: active, NDA submitted,
+   specifically infantile-onset NPC, not all Niemann-Pick disease. FDA subsequently
+   approved Lembaz on November 17, 2026. That later approval is saved separately and
+   is excluded from the November 16 approval count.
+   https://mandoshealth.com/news/press-release-121925
+   https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/220996Orig1s000ltr.pdf
+
+3. GS-9411 / CF-intended development: a primary Phase I publication confirms human
+   dosing and discontinuation after hyperkalemia. The earlier withdrawn CF patient
+   study did not mean the molecule had never reached humans: healthy-volunteer work
+   preceded it. Last verified development state: discontinued. The exact first-dose
+   and stop dates remain unknown; a later restart was not established in this bounded
+   search. The GS-9411 / P-1037 alias overlap is quarantined, not automatically merged.
+   https://pubmed.ncbi.nlm.nih.gov/23905576/
+
+Additional concrete corrections:
+- IMCnyeso is a soluble TCR/anti-CD3 molecule; lete-cel is an engineered T-cell therapy.
+  The vendor incorrectly pools an IMCnyeso alias into lete-cel. The trial link is
+  quarantined; the IMCnyeso failure evidence is retained for a distinct molecule.
+- The IMCnyeso trial carries a Phase I/II label but its arm description states Phase II
+  never began. It cannot generate a Phase I-to-II success observation.
+- An IL-12 mention in TQ-A3334's description is not evidence that an IL-12 therapeutic
+  was administered. Likewise, co-interventions in a stopped trial are not all failures.
+- A 2018 SEC excerpt calls QRX002 preclinical despite its later vendor Phase I claim.
+  This challenges an unverified entry date; it does not prove no subsequent development.
+  The full SEC document was not retrieved. CYT001-DerQb, Osoprol-TD and manufacturer-
+  specific aprepitant remain unresolved after bounded searches, with reasons saved.
+
+SEC ACCESS AND AUTOMATION
+
+Direct SEC submissions and archive requests return HTTP 403. The saved responses
+identify an undeclared automated tool or a rate-threshold block. Requests were slow;
+this is not evidence the company has no filings, nor proof that our own request rate
+caused the block. SEC's documented API does not need a purchased API key. A truthful
+identifying header with an authorized contact email is the next compliant test; that
+email has been requested and remains pending. It may not resolve a network/IP block.
+No browser impersonation, IP rotation, paid access or outreach was used.
+
+First-party company-hosted filings WORK: Monopar's 10-Q and Immunocore's filing exhibit
+were directly downloaded and converted to searchable text. The batch also saved
+company announcements, two registry records, a primary abstract and an FDA letter.
+Ten targeted responses were archived; the NCI response was only a page shell despite
+HTTP 200 and was rejected as usable content. Identity corroboration instead uses the
+primary registry record. One born-digital FDA PDF was text-extracted; no OCR was used.
+
+The reusable client has caching, hashes, response-size limits, serial pacing, no retry
+after 403/429 and a block circuit shared across SEC hosts. Contact emails are not
+persisted. The metadata parser preserves older submission partitions and the cutoff;
+metadata itself does not establish programme events. An 18,173-name company discovery
+queue is saved, but CIK/legal-entity/ownership-period mapping is not yet done. It includes
+former sponsors and licensees, so it must not be treated as 18,173 verified SEC issuers.
+
+SEC guidance:
+https://www.sec.gov/search-filings/edgar-search-assistance/accessing-edgar-data
+https://www.sec.gov/search-filings/edgar-application-programming-interfaces
+
+MODEL READINESS AND NEXT WORK
+
+160 internal checks passed: source hashes, pagination, full-row conservation, date
+cutoffs, no automatic failures, known wrong aliases, indication scope, phase-label traps
+and the SEC block circuit. These checks do not validate population completeness.
+
+This release can enter the evidence ledger and cleaning rules. It cannot yet calibrate
+CMP-002's PoS. Remaining work includes the stop queue, entity/indication adjudication,
+dated phase exits, sponsor restarts, and comparable retrieval for successful and active
+programmes. A four-status priority extract alone would bias any approval estimator.
+
+Start with data/failed_unresolved_expansion_2026-12-01/milestone_status.json,
+primary_history_evidence.json, stop_passage_adjudications.json and verification.json.
+The full retained queue is adjudicated_full_inventory_queue.jsonl.gz. All raw sources
+are in sources/failed_unresolved_expansion_2026-12-01/.
+
+Reproduce sequentially with scripts/fetch_registry_failure_priority.py (cached pages),
+build_failure_priority_inventory.py, adjudicate_failure_priority.py,
+record_failure_priority_evidence.py, verify_failure_priority.py. Public disclosure
+fetching uses fetch_company_history.py with the saved acquisition plan. To retest SEC
+after an authorized email arrives, supply SEC_RESEARCH_CONTACT and the separate
+sec_contact_probe_plan.json; use a distinct output folder and stop if blocked.

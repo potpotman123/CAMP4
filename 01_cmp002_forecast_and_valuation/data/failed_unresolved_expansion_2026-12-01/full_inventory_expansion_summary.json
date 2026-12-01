@@ -1,0 +1,52 @@
+{
+  "priority_registry_trials": 114509,
+  "api_reported_total": 114509,
+  "trial_status_counts": {
+    "UNKNOWN": 68763,
+    "TERMINATED": 30259,
+    "WITHDRAWN": 14052,
+    "SUSPENDED": 1435
+  },
+  "quality_flag_counts": {
+    "study_start_not_explicitly_actual": 59740,
+    "no_drug_biologic_genetic_type_label": 56625,
+    "combined_phase_no_internal_transition_date": 7919,
+    "actual_zero_enrollment": 13891,
+    "withdrawn_before_enrollment": 14052,
+    "postmarketing_study": 10524,
+    "unusable_start_date": 948,
+    "current_record_posted_after_cutoff_or_undated": 278,
+    "start_after_or_overlapping_cutoff": 159,
+    "explicit_no_dosing": 5
+  },
+  "previously_uncached_trials": 112384,
+  "vendor_products_preserved": 116650,
+  "candidate_pairs_preserved": 199342,
+  "original_source_rows_preserved": 350769,
+  "priority_lane_counts": {
+    "abandoned_clinical_claim": 41014,
+    "abandoned_nonclinical_or_unverified_claim": 53686,
+    "unresolved_programme_history": 102982,
+    "status_disagreement": 1660
+  },
+  "products_with_priority_trial_candidates": 22466,
+  "products_with_candidates_and_no_prior_product_link": 14599,
+  "candidate_pairs_with_priority_trial_candidates": 60151,
+  "clinical_abandoned_or_conflicted_pairs_with_priority_trial_candidates": 23394,
+  "programme_stop_text_candidates": 714,
+  "stop_text_candidates_previously_uncached": 673,
+  "new_stop_sample_size": 32,
+  "class_alias_keys_suppressed": [
+    "antibiotics",
+    "celltherapy",
+    "genetherapy",
+    "immunotherapy",
+    "insulin",
+    "interferon",
+    "monoclonalantibody",
+    "stemcelltherapy"
+  ],
+  "new_pos_estimates": 0,
+  "automatically_inferred_programme_failures": 0,
+  "limitation": "Priority-status extract is outcome-enriched, not a PoS denominator. Trial candidates do not establish indication enrollment, drug identity, current failure or exact phase-transition dates."
+}

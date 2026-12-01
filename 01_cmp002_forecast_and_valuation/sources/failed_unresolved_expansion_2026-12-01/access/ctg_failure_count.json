@@ -1,0 +1,17 @@
+{
+  "name": "ctg_failure_count",
+  "url": "https://clinicaltrials.gov/api/v2/studies?filter.overallStatus=TERMINATED,WITHDRAWN,SUSPENDED,UNKNOWN&pageSize=1&countTotal=true&format=json&fields=NCTId,BriefTitle,OverallStatus",
+  "status": 200,
+  "headers": {
+    "Content-Type": "application/json",
+    "Server": "istio-envoy",
+    "Retry-After": null,
+    "Content-Length": null
+  },
+  "retrieved_at": "2026-12-01T19:42:48.855558+00:00",
+  "seconds": 0.123,
+  "sha256": "7748facb229567b2e955c6250bf394a01fad98625d54c460fb7a4dcb5c83a605",
+  "bytes_saved": 303,
+  "request_user_agent": "CAMP4Research/1.0 (research project; contact: https://github.com/potpotman123/CAMP4)",
+  "body_preview": "{\"totalCount\":153330,\"studies\":[\n{\"protocolSection\":{\"identificationModule\":{\"nctId\":\"NCT03573596\",\"briefTitle\":\"Persistence of MR3 in Chronic Myeloid Leukemia (CML) After a 2nd Stop of TKI Treatment\"},\"statusModule\":{\"overallStatus\":\"UNKNOWN\"}}}\n],\"nextPageToken\":\"ZVNj7o2Elu8o3lp9CNCxqbWtmpOQJJxtZP0\"}"
+}

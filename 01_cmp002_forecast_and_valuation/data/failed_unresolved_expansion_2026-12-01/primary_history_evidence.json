@@ -1,0 +1,184 @@
+[
+  {
+    "evidence_id": "ALXN1840_RESTART",
+    "candidate_pair_ids": [
+      "EV-34071-71c6f9f41d0c"
+    ],
+    "finding": "Alexion historical exit does not establish final molecule failure. Monopar licensed ALXN1840 in October 2024, initiated a rolling NDA in July 2026 and was continuing submission at its November filing.",
+    "events": [
+      {
+        "event": "rights_transfer_and_resumed_development",
+        "date_lower": "2024-10-01",
+        "date_upper": "2024-10-31"
+      },
+      {
+        "event": "rolling_nda_submission_announced",
+        "date_lower": "2026-07-22",
+        "date_upper": "2026-07-22"
+      },
+      {
+        "event": "rolling_nda_still_in_progress",
+        "date_lower": "2026-11-12",
+        "date_upper": "2026-11-12"
+      }
+    ],
+    "status_at_2026_11_16": "active_rolling_nda_submission",
+    "status_is_approval": false,
+    "sources": [
+      {
+        "id": "monopar_10q_20261112",
+        "url": "https://ir.monopartx.com/all-sec-filings/content/0001437749-26-036384/mnpr20260930_10q.htm",
+        "raw_file": "sources/failed_unresolved_expansion_2026-12-01/disclosures/monopar_10q_20261112.body.gz",
+        "sha256": "62f584c0768be8d2b356749571f0c74874ac9c7f60779e892cbc5c932fdd731a",
+        "locator": "text lines 366, 949-950, 1038",
+        "retrieved_at": "2026-12-01T19:51:39.756485+00:00"
+      },
+      {
+        "id": "monopar_nda_20260722",
+        "url": "https://ir.monopartx.com/press-releases/detail/136/monopar-initiates-rolling-nda-submission-for-alxn1840-in",
+        "raw_file": "sources/failed_unresolved_expansion_2026-12-01/disclosures/monopar_nda_20260722.body.gz",
+        "sha256": "3e5fd7588c1e91821575a8ab5e89ec906dde8bdda74bdce54f7491ccba69418e",
+        "locator": "dated announcement",
+        "retrieved_at": "2026-12-01T19:51:41.571283+00:00"
+      }
+    ],
+    "scope": "Wilson disease only; do not apply to other indications under vendor ID 34071. Rolling submission is not a completed/accepted NDA."
+  },
+  {
+    "evidence_id": "ADRABETADEX_RESTART",
+    "candidate_pair_ids": [
+      "EV-1543-aa070c7e6186"
+    ],
+    "finding": "Mandos acquired the same adrabetadex programme in 2021 and publicly announced an NDA submission in December 2025. Earlier Mallinckrodt exit is not permanent molecule failure.",
+    "events": [
+      {
+        "event": "rights_transfer",
+        "date_lower": "2021-01-01",
+        "date_upper": "2021-12-31"
+      },
+      {
+        "event": "nda_submission_publicly_announced",
+        "date_lower": "2025-12-19",
+        "date_upper": "2025-12-19"
+      }
+    ],
+    "status_at_2026_11_16": "active_nda_submitted",
+    "status_is_approval": false,
+    "sources": [
+      {
+        "id": "mandos_btd_20251209",
+        "url": "https://mandoshealth.com/news/press-release-120925",
+        "raw_file": "sources/failed_unresolved_expansion_2026-12-01/disclosures/mandos_btd_20251209.body.gz",
+        "sha256": "74e90313c8fc323aacc2aa67e6560f9701a532a244280a8e70103b0eb379f7e4",
+        "locator": "acquisition and continued-development paragraphs",
+        "retrieved_at": "2026-12-01T19:51:42.846096+00:00"
+      },
+      {
+        "id": "mandos_nda_20251219",
+        "url": "https://mandoshealth.com/news/press-release-121925",
+        "raw_file": "sources/failed_unresolved_expansion_2026-12-01/disclosures/mandos_nda_20251219.body.gz",
+        "sha256": "b7c435823c3121d551f2e11f6011903c1d9cfd4bdda0a287262b5a17b3135477",
+        "locator": "dated headline and first body paragraph",
+        "retrieved_at": "2026-12-01T19:52:19.187790+00:00"
+      }
+    ],
+    "scope": "Infantile-onset Niemann-Pick C subset; generic vendor Niemann-Pick label is broader."
+  },
+  {
+    "evidence_id": "ADRABETADEX_POST_CUTOFF_APPROVAL",
+    "candidate_pair_ids": [
+      "EV-1543-aa070c7e6186"
+    ],
+    "finding": "FDA approval is dated November 17, 2026, one day AFTER the frozen outcome cutoff.",
+    "event": "fda_approval",
+    "event_date": "2026-11-17",
+    "available_by_frozen_cutoff": false,
+    "eligible_for_frozen_approval_count": false,
+    "sources": [
+      {
+        "id": "adrabetadex_approval_20261117",
+        "url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/220996Orig1s000ltr.pdf",
+        "raw_file": "sources/failed_unresolved_expansion_2026-12-01/disclosures/adrabetadex_approval_20261117.body.gz",
+        "sha256": "16312ab37e27ede3f5b90b68ca3b34269f3b7cbb81b486fcab75fcccd43eb5c0",
+        "locator": "page 1 indication; page 7 electronic signature",
+        "retrieved_at": "2026-12-01T19:51:44.518183+00:00"
+      }
+    ],
+    "scope": "Lembaz: reduce mortality risk in NPC, weight at least 7 kg, neurological onset before age 6. Save as later follow-up only; not all NPC."
+  },
+  {
+    "evidence_id": "GS9411_EXPOSURE_AND_STOP",
+    "candidate_pair_ids": [
+      "EV-60713-f51ba81a03b9"
+    ],
+    "finding": "Primary Phase I report documents human dosing and discontinuation after clinically significant hyperkalemia. A zero-enrollment CF trial did not mean this molecule never entered humans.",
+    "clinical_exposure_verified": true,
+    "exact_first_clinical_entry_date": null,
+    "stop_known_by": "2013-08-01",
+    "exact_stop_date": null,
+    "status_at_2026_11_16": "clinical_development_discontinued_last_verified",
+    "sources": [
+      {
+        "id": "gs9411_pubmed_23905576",
+        "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=23905576&retmode=xml",
+        "raw_file": "sources/failed_unresolved_expansion_2026-12-01/disclosures/gs9411_pubmed_23905576.body.gz",
+        "sha256": "7ddd85e875966a5a3b824055e3dcab28696b396e95b4af9e2cac73a6cf7a1429",
+        "locator": "PubmedArticle/MedlineCitation/Article/Abstract and electronic ArticleDate",
+        "retrieved_at": "2026-12-01T19:54:12.195634+00:00"
+      },
+      {
+        "id": "gs9411_NCT00999531",
+        "url": "https://clinicaltrials.gov/api/v2/studies/NCT00999531",
+        "raw_file": "sources/failed_unresolved_expansion_2026-12-01/disclosures/gs9411_NCT00999531.body.gz",
+        "sha256": "8db38021e933a15fd44725417d9692e803a33b9747ff5daaab5afff899845a3a",
+        "locator": "protocolSection: identification, status, design, interventions",
+        "retrieved_at": "2026-12-01T19:51:46.037815+00:00"
+      }
+    ],
+    "scope": "CF-intended development studied in healthy volunteers. Registry start 2009-10 lacks ACTUAL type; paper does not prove earliest dose date. P-1037 vendor alias overlap is quarantined; no inferred same-molecule merge."
+  },
+  {
+    "evidence_id": "IMCNYESO_IDENTITY_AND_PHASE",
+    "candidate_pair_ids": [],
+    "finding": "IMCnyeso trial describes a soluble TCR/anti-CD3 molecule; letetresgene study describes engineered autologous T cells. Vendor alias is not sufficient to merge them. IMCnyeso Phase 2 arm explicitly never initiated.",
+    "vendor_product_id_quarantined": "5829",
+    "alias_key": "imcnyeso",
+    "phase_2_entry_supported": false,
+    "sources": [
+      {
+        "url": "https://clinicaltrials.gov/study/NCT03515551",
+        "locator": "officialTitle; armsInterventionsModule.armGroups Phase 2 description",
+        "source_pointer_record": "stop_passage_adjudications.json:NCT03515551"
+      },
+      {
+        "id": "letecel_NCT02588612",
+        "url": "https://clinicaltrials.gov/api/v2/studies/NCT02588612",
+        "raw_file": "sources/failed_unresolved_expansion_2026-12-01/disclosures/letecel_NCT02588612.body.gz",
+        "sha256": "3f67c87f54361e7ceabba971dc2eeceaa3e519303fd412e6935a9eeff81cf464",
+        "locator": "protocolSection.identificationModule.officialTitle",
+        "retrieved_at": "2026-12-01T19:54:10.941884+00:00"
+      }
+    ],
+    "scope": "Do not remove the IMCnyeso failure evidence. Retain it as a distinct unresolved identity needing a separate molecule entity."
+  },
+  {
+    "evidence_id": "QRX002_EARLY_PRECLINICAL",
+    "candidate_pair_ids": [
+      "EV-59986-5e2603613769"
+    ],
+    "finding": "2018 SEC filing excerpts describe QRX002 as preclinical and not yet formally clinically tested, despite the later vendor Phase I claim. This challenges unverified entry, not proof it never entered subsequently.",
+    "current_status": "unresolved",
+    "clinical_entry_verified": false,
+    "sources": [
+      {
+        "url": "https://www.sec.gov/Archives/edgar/data/1085277/000166357718000396/mainbody.htm",
+        "retrieval": "official-domain search excerpt; full raw text not retrieved"
+      },
+      {
+        "url": "https://www.sec.gov/Archives/edgar/data/1085277/000000000018019038/filename2.txt",
+        "retrieval": "SEC staff-letter search excerpt; full raw text not retrieved"
+      }
+    ],
+    "scope": "2018 observation only; cannot classify 2019-2026 history or assign failure."
+  }
+]
