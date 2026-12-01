@@ -1,0 +1,359 @@
+
+
+
+
+
+
+  
+
+
+
+
+
+
+
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+<meta name="title" property="og:title" content="ClinicalTrials.gov API Version 2.0 Now Available. NLM Technical Bulletin. 2024 Mar&#8211;Apr">
+<meta name="description" property="og:description" content="The ClinicalTrials.gov API version 2.0 is now available on the modernized ClinicalTrials.gov website. The API, or application programming interface, is a tool to help researchers and developers access the data in ClinicalTrials.gov study records. This new version differs from the legacy API on the classic ClinicalTrials.gov website in important ways, some of which we highlight below.The ClinicalTrials.gov API version 2.0 is a REST API and uses the OpenAPI Specification 3.0 to describe its meta information. This approach has the following benefits:Allows the support of third-party OpenAPI 3.0 libraries and applications that rely on the ClinicalTrials.gov API to build customized interfaces and workflows.Aligns with standard expectations for publicly accessible modern APIs.Specific differences in how data are handled by the new ClinicalTrials.gov API include:Standardizing and changing the data type of certain fields (e.g., Intervention Type) from text to enumurated values, meaning users can choose from a set of values.Standardizing number fields.Using the...">
+<meta name="type" property="og:type" content="website">
+<meta name="image" property="og:image" content="https://www.nlm.nih.gov/pubs/techbull/images/nlm_tech_bulletin_graphic_facebook.jpg">
+<meta name="image:alt" property="og:image:alt" content="National Library of Medicine (NLM)">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@NLM_NIH">
+<meta name="twitter:title" content="ClinicalTrials.gov API Version 2.0 Now Available. NLM Technical Bulletin. 2024 Mar&#8211;Apr">
+<meta name="twitter:description" content="The ClinicalTrials.gov API version 2.0 is now available on the modernized ClinicalTrials.gov website. The API, or application programming interface, is a tool to help researchers and developers access the data in ClinicalTrials.gov study records. This new version differs from the legacy API on the classic ClinicalTrials.gov website in important ways, some of which we highlight below.The ClinicalTrials.gov API version 2.0 is a REST API and uses the OpenAPI Specification 3.0 to describe its meta information. This approach has the following benefits:Allows the support of third-party OpenAPI 3.0 libraries and applications that rely on the ClinicalTrials.gov API to build customized interfaces and workflows.Aligns with standard expectations for publicly accessible modern APIs.Specific differences in how data are handled by the new ClinicalTrials.gov API include:Standardizing and changing the data type of certain fields (e.g., Intervention Type) from text to enumurated values, meaning users can choose from a set of values.Standardizing number fields.Using the...">
+<meta name="twitter:image" content="https://www.nlm.nih.gov/pubs/techbull/images/nlm_tech_bulletin_graphic_facebook.jpg">
+<meta name="twitter:image:alt" content="National Library of Medicine (NLM)">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@100;300;400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="//assets.nlm.nih.gov/fontawesome/latest/css/all.css">
+<link rel="schema.DC" href="http://purl.org/dc/elements/1.1/" title="The Dublin Core metadata Element Set" />
+<meta name="DC.Title" content="TECHNICAL BULLETIN-ABOUT" />
+<meta name="DC.Publisher" content="U.S. National Library of Medicine" />
+<meta name="DC.Subject.IssueNum" content="457" />
+<meta name="DC.Subject.IssueCover" content="/pubs/techbull/ma24/ma24_issue_cover.html" />
+<meta name="DC.Subject.Description" content="The ClinicalTrials.gov API version 2.0 is now available on the modernized ClinicalTrials.gov website. The API, or application programming interface, is a tool to help researchers and developers access the data in ClinicalTrials.gov study records. This new version differs from the legacy API on the classic ClinicalTrials.gov website in important ways, some of which we highlight below.The ClinicalTrials.gov API version 2.0 is a REST API and uses the OpenAPI Specification 3.0 to describe its meta information. This approach has the following benefits:Allows the support of third-party OpenAPI 3.0 libraries and applications that rely on the ClinicalTrials.gov API to build customized interfaces and workflows.Aligns with standard expectations for publicly accessible modern APIs.Specific differences in how data are handled by the new ClinicalTrials.gov API include:Standardizing and changing the data type of certain fields (e.g., Intervention Type) from text to enumurated values, meaning users can choose from a set of values.Standardizing number fields.Using the..." />
+<script src="https://assets.nlm.nih.gov/uswds/js/uswds-init.min.js"></script>
+<link rel="stylesheet" href="/home_assets/uswds/css/styles.css">
+<link rel="stylesheet" href="/pubs/techbull/styles/styles.css">
+  <title>ClinicalTrials.gov API Version 2.0 Now Available. NLM Technical Bulletin. 2024 Mar&#8211;Apr</title>
+  <link rel="schema.DC" href="http://purl.org/dc/elements/1.1/" title="The Dublin Core metadata Element Set" />
+  <meta name="DC.Title" content="ClinicalTrials.gov API Version 2.0 Now Available" />
+
+  <meta name="DC.Publisher" content="U.S. National Library of Medicine" />
+  <meta name="DC.Date.Issued" content="2024-03-14" />
+  <meta name="DC.Date.Modified" content="2024-03-19" />
+  <meta name="NLMDC.Date.LastReviewed" content="2024-03-19" />
+  <meta name="NLM.Contact.Email" content="nlmtechbull@mail.nlm.nih.gov" />
+  <meta name="DC.Type" content="Newsletters" />
+  <meta name="NLM.Permanence.Level" content="Permanent: Stable Content" />
+  <meta name="DC.Rights" content="Public Domain" />
+  <meta name="DC.Language" content="eng" />
+
+
+<meta name="DC.Subject.Keyword" content="Application Programming Interface" />
+<meta name="DC.Subject.Keyword" content="Update" />
+<meta name="DC.Subject.Keyword" content="ClinicalTrials.gov" />
+
+<!-- Google Tag Manager -->
+<script src="/scripts/gtm.js"></script>
+<!-- End Google Tag Manager -->
+</head>
+<body>
+<!-- Google Tag Manager -->
+<noscript>
+<iframe src="//www.googletagmanager.com/ns.html?id=GTM-MT6MLL" height="0" width="0" class="gtmNoscript" title="googletagmanager"></iframe>
+</noscript>
+<!-- End Google Tag Manager -->
+
+<!-- TOP NAV -->
+<a class="usa-skipnav" href="#main">Skip to main content</a>
+
+<section class="usa-banner site-banner" aria-label="Official government website">
+  <div class="usa-accordion">
+    <header class="usa-banner__header">
+      <div class="usa-banner__inner">
+        <div class="grid-col-auto"> <img
+            class="usa-banner__header-flag"
+            src="https://assets.nlm.nih.gov/uswds/img/us_flag_small.png"
+            alt="U.S. flag"
+          /> </div>
+        <div class="grid-col-fill tablet:grid-col-auto">
+          <p class="usa-banner__header-text"> An official website of the United States government </p>
+          <p class="usa-banner__header-action"> Here’s how you know </p>
+        </div>
+        <button
+          class="usa-accordion__button usa-banner__button"
+          aria-expanded="false"
+          aria-controls="gov-banner"
+        > <span class="usa-banner__button-text">Here’s how you know</span> </button>
+      </div>
+    </header>
+    <div class="usa-banner__content usa-accordion__content" id="gov-banner">
+      <div class="grid-row grid-gap-lg">
+        <div class="usa-banner__guidance tablet:grid-col-6"> <img
+            class="usa-banner__icon usa-media-block__img"
+            src="https://assets.nlm.nih.gov/uswds/img/icon-dot-gov.svg"
+            alt=""
+            aria-hidden="true"
+          />
+          <div class="usa-media-block__body">
+            <p> <strong> Official websites use .gov </strong> <br />
+              A <strong>.gov</strong> website belongs to an official government
+              organization in the United States. </p>
+          </div>
+        </div>
+        <div class="usa-banner__guidance tablet:grid-col-6"> <img
+            class="usa-banner__icon usa-media-block__img"
+            src="https://assets.nlm.nih.gov/uswds/img/icon-https.svg"
+            alt=""
+            aria-hidden="true"
+          />
+          <div class="usa-media-block__body">
+            <p> <strong> Secure .gov websites use HTTPS </strong> <br />
+              A <strong>lock</strong> ( <span class="icon-lock"
+                >
+              <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="52"
+                  height="64"
+                  viewBox="0 0 52 64"
+                  class="usa-banner__lock-image"
+                  role="img"
+                  aria-labelledby="banner-lock-title-default banner-lock-description-default"
+                  focusable="false"
+                >
+                <title id="banner-lock-title-default">Lock</title>
+                <desc id="banner-lock-description-default">A locked padlock</desc>
+                <path
+                    fill="#000000"
+                    fill-rule="evenodd"
+                    d="M26 0c10.493 0 19 8.507 19 19v9h3a4 4 0 0 1 4 4v28a4 4 0 0 1-4 4H4a4 4 0 0 1-4-4V32a4 4 0 0 1 4-4h3v-9C7 8.507 15.507 0 26 0zm0 8c-5.979 0-10.843 4.77-10.996 10.712L15 19v9h22v-9c0-6.075-4.925-11-11-11z"
+                  />
+              </svg
+              >
+              </span> ) or <strong>https://</strong> means you’ve safely connected to
+              the .gov website. Share sensitive information only on official,
+              secure websites. </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- HEADER -->
+<div class="usa-overlay"></div>
+<header id="siteheader">
+  <div class="grid-row branding-strip bg-primary">
+    <div class="grid-col">
+      <div class="grid-container">
+        <a href="/index.html"><img src="https://assets.nlm.nih.gov/uswds/img/NLM_White.png" alt="NLM logo"></a>
+      </div>
+    </div>
+  </div>
+  <div class="grid-container tablet:padding-x-4 mobile-lg:padding-x-2 desktop:padding-y-1">
+    <div class="grid-row padding-y-0">
+      <div class="desktop:grid-col-4 tablet-lg:grid-col-5 tablet:grid-col-5 mobile:grid-col-12">
+        <a href="https://techbull.nlm.nih.gov"><img src="/pubs/techbull/images/logo-uswds.png" alt="TB logo" class="logo desktop-lg:margin-top-2 desktop:margin-top-3 tablet:margin-top-3 mobile:margin-top-2"></a>
+      </div>
+      <div class="desktop:grid-col-5 desktop:grid-offset-3 tablet-lg:grid-col-7 tablet:grid-col-7 mobile:grid-col-12 mobile:padding-bottom-1">
+        <form class="usa-search desktop:margin-top-3 tablet:margin-top-2 mobile:margin-top-1" role="search" method="get" action="https://techbull.nlm.nih.gov/vivisimo/cgi-bin/query-meta" target="_self" name="searchForm" id="searchForm2">
+          <input type="hidden" name="v:project" value="technical-bulletin-date">
+          <input type="hidden" name="sortby" value="Date-decending">
+          <input class="usa-input ui-autocomplete-input" aria-label="Search" type="search" name="query" id="search2" autocomplete="off" placeholder="Search Technical Bulletin">
+          <button class="usa-button border border-top border-bottom border-right border-white" aria-label="Search" type="submit">
+            <span class="usa-search__submit-text"><i class="fas fa-search"></i></span>
+          </button>
+        </form>
+        <a href="https://archive-it.org/collections/8676" class="underline-primary text-underline font-body-3xs float-right">Search archive</a>
+      </div>
+    </div>
+  </div>
+</header>
+
+<div class="bg-secondary">
+  <div class="usa-nav-container desktop:padding-top-1">
+    <div class="usa-navbar">
+      <button class="usa-menu-btn margin-left-2">Menu</button>
+    </div>
+    <nav aria-label="Primary navigation" class="usa-nav">
+      <button class="usa-nav__close"><img src="https://assets.nlm.nih.gov/uswds/img/close.svg" alt="close"></button>
+      <ul class="usa-nav__primary usa-accordion">
+        <li class="usa-nav__primary-item">
+          <a id="homepageLink" href="https://techbull.nlm.nih.gov" class="usa-nav-link"><span>Home</span></a>
+        </li>
+        <li class="usa-nav__primary-item desktop:margin-left-3 tablet:margin-left-0">
+          <a id="currentissue" href="/pubs/techbull/current_issue.html" class="usa-nav-link"><span>Current Issue</span></a>
+        </li>
+        <li class="usa-nav__primary-item desktop:margin-left-3 tablet:margin-left-0">
+          <a href="/pubs/techbull/back_issues.html" class="usa-nav-link"><span>Past Issues</span></a>
+        </li>
+        <li class="usa-nav__primary-item desktop:margin-left-3 tablet:margin-left-0">
+          <a href="/pubs/techbull/about.html" class="usa-nav-link"><span>About</span></a>
+        </li>
+        <li class="usa-nav__primary-item desktop:margin-left-3 tablet:margin-left-0">
+          <a id="contactLink" href="//support.nlm.nih.gov/support/create-case/" class="usa-nav-link"><span>Contact Us</span></a>
+        </li>
+      </ul>
+    </nav>
+    <aside title="subs">
+      <a href="https://list.nih.gov/cgi-bin/wa.exe?SUBED1=NLM-TECH-BULL&A=1" class="usa-button desktop:margin-top-0 tablet:margin-top-05 mobile:margin-top-05 subscription float-right margin-right-3">Subscribe &nbsp; <i class="fas fa-envelope"></i></a>
+    </aside>
+  </div>
+</div>
+<!-- End of TOP NAV -->
+
+<main id="main" class="padding-bottom-5 insertCOOP">
+  <div class="grid-container margin-top-5">
+
+
+
+    <div class="usa-alert usa-alert--info margin-y-4 grid-col-10 grid-offset-1 margin-bottom-3">
+      <div class="usa-alert__body bg-base-dark">
+        <h4 class="usa-alert__heading text-white">This is archived content.</h4>
+        <p class="usa-alert__text text-white">
+          Links may have become inactive over time. Visit
+          <a class="usa-link text-white usa-link--external" href="https://archive-it.org/collections/8676" title="External link: please review our privacy policy." rel="noreferrer">Archive-It</a>
+          &nbsp; to find the original published layout.
+        </p>
+      </div>
+    </div>
+
+
+
+    <div class="grid-row">
+      <div class="grid-col article-title desktop:padding-left-9 tablet:padding-left-2">
+        <h1>ClinicalTrials.gov API Version 2.0 Now Available</h1>
+
+<a href="https://techbull.nlm.nih.gov/vivisimo/cgi-bin/query-meta?v%3Aproject=technical-bulletin-date&sortby=Date-decending&query=&binning-state=product==ClinicalTrials.gov" class="usa-tag padding-y-05 padding-x-1">ClinicalTrials.gov</a> 
+
+        <p class="text-base">ClinicalTrials.gov API Version 2.0 Now Available. 2024 Mar-Apr;(<a href="/pubs/techbull/ma24/ma24_issue_cover.html">457</a>):e2.</p>
+        <p class="border-bottom-1px border-primary grid-col-6 padding-bottom-3 margin-bottom-0">March 19, 2024 [posted]
+
+
+
+        </p>
+      </div>
+    </div>
+    <div class="grid-row grid-gap">
+
+
+
+      <div class="tablet:grid-col-10 tablet:grid-offset-1 mobile:grid-col-12">
+
+
+
+        <p>The ClinicalTrials.gov <a href="https://www.clinicaltrials.gov/data-api/api">API version 2.0</a> is now available on the modernized <a href="https://clinicaltrials.gov/">ClinicalTrials.gov</a> website. The API, or application programming interface, is a tool to help researchers and developers access the data in ClinicalTrials.gov study records. This new version differs from the legacy API on the classic ClinicalTrials.gov website in important ways, some of which we highlight below.</p>
+<p>The ClinicalTrials.gov API version 2.0 is a REST API and uses the <a href="https://spec.openapis.org/oas/v3.0.3">OpenAPI Specification 3.0</a> to describe its meta information. This approach has the following benefits:
+<ul>
+<li>Allows the support of third-party OpenAPI 3.0 libraries and applications that rely on the ClinicalTrials.gov API to build customized interfaces and workflows.</li>
+<li>Aligns with standard expectations for publicly accessible modern APIs.</li></ul></p>
+<p>Specific differences in how data are handled by the new ClinicalTrials.gov API include:
+<ul>
+<li>Standardizing and changing the data type of certain fields (e.g., Intervention Type) from text to enumurated values, meaning users can choose from a set of values.</li>
+<li>Standardizing number fields.</li>
+<li>Using the ISO 8601 format for dates.</li>
+<li>Using the <a href="https://commonmark.org">CommonMark Markdown</a> format for rich-text data.</li>
+<li>Using JSON as the primary response data.</li></ul></p>
+<p>The benefits of these changes for ClinicalTrials.gov API users include:
+<ul>
+<li>Reducing the data transformation burden.</li>
+<li>Reducing the validation burden.</li>
+<li>Allowing users to more readily predict, consume, and use rich-text data.</li>
+<li>Meeting users' expectations for data from publicly accessible, modern APIs.</li></ul></p>
+<p>To support users as they transition to the modernized API, we have provided support documentation such as a <a href="https://clinicaltrials.gov/data-api/about-api/api-migration">Migration Guide</a>, which discusses the differences between the classic ClinicalTrials.gov API and the ClinicalTrials.gov API version 2.0. It also covers how legacy endpoints are supported through the modernized API. Additional documentation includes: 
+<ul>
+<li>Study Data Structure.</li>
+<li>Search Areas.</li>
+<li>CSV Download.</li></ul></p>
+<p>Beginning in April, users may experience brief disruptions in legacy API services during a series of planned outages. Users are strongly encouraged to migrate to the new API as soon as possible. The classic ClinicalTrials.gov API will be retired in June 2024. For more information on the new ClinicalTrials.gov API, please see <a href="https://clinicaltrials.gov/data-api/about-api">About the API</a> on the modernized ClinicalTrials.gov website.</p>
+<p><a name="fig1"></a> 
+<div class="figure"><br /> 
+<img src="/pubs/techbull/ma24/graphics/ctg_fig1.png" alt="screenshot of API Migration Guide including left-hand navigation menu listing Introduction, Info API Endpoints, Qurey API Endpoints, Other Endpoints, and Study Data Model."  /><br /> 
+<strong>Figure 1: An API Migration Guide is available on the ClinicalTrials.gov website for additional support.</strong></div></p>
+<p><a name="fig2"></a> 
+<div class="figure"><br /> 
+<img src="/pubs/techbull/ma24/graphics/ctg_fig2.png" alt="screenshot of the About the API webpage, including the link to the API Migration Guide at the top of the page."  /><br /> 
+<strong>Figure 2: Additional information about the new ClinicalTrials.gov API is available on the modernized ClinicalTrials.gov website.</strong></div></p>
+        <!-- IMAGE MODAL WITH CAPTION -->
+      </div>
+
+
+
+    </div>
+  </div>
+</main>
+
+<!-- FOOTER -->
+<aside class="tbfooter bg-secondary border-top-1px border-primary padding-y-3">
+  <div class="grid-container">
+    <div class="grid-row">
+      <div class="tablet:grid-col-8 mobile:grid-col-12">
+        <p><span class="text-bold">ISSN 2161-2986 (Online)</span></p>
+      </div>
+      <div class="tablet:grid-col-4 mobile:grid-col-12">
+        <p>Last updated on <span class="text-bold">19 March 2024</span></p>
+      </div>
+    </div>
+  </div>
+</aside>
+<footer class="usa-footer__primary-section padding-top-5 padding-bottom-3 insertfooter">
+
+ <div class="grid-container">
+  <div class="grid-row">
+    <div class="desktop:grid-col-3 grid-col-6"> <a href="https://www.nlm.nih.gov/socialmedia/index.html">
+        <p class="text-white margin-bottom-1">Connect with NLM</p>
+      </a>
+<ul class="social_media add-list-reset">
+<li class="margin-right-05"><a href="https://www.facebook.com/nih.gov"><img class="bg-secondary" src="https://www.nlm.nih.gov/images/facebook.svg" alt="Facebook"></a></li>
+<li class="margin-right-05"><a title="External link: please review our privacy policy." href="https://www.linkedin.com/company/national-institutes-of-health"><img class="bg-secondary" src="//www.nlm.nih.gov/images/linkedin.svg" alt="LinkedIn"></a></li>
+<li class="margin-right-05"><a title="External link: please review our privacy policy." href="https://x.com/nih"><img src="https://www.nlm.nih.gov/images/twitter.svg" class="padding-1 bg-secondary" alt="X"></a></li>
+<li class="margin-right-05"><a title="External link: please review our privacy policy." href="https://www.youtube.com/user/NLMNIH"><img src="//www.nlm.nih.gov/images/youtube.svg" class="bg-secondary" alt="YouTube"></a></li>
+</ul>
+    </div>
+    <div class="desktop:grid-col-3 grid-col-6">
+      <p class="address_footer text-white"> National Library of Medicine <br>
+        <a href="https://www.google.com/maps/place/8600+Rockville+Pike,+Bethesda,+MD+20894/@38.9959508,-77.101021,17z/data=!3m1!4b1!4m5!3m4!1s0x89b7c95e25765ddb:0x19156f88b27635b8!8m2!3d38.9959508!4d-77.0988323"
+          class="text-white"> 8600 Rockville Pike <br>
+          Bethesda, MD 20894 </a>
+      </p>
+    </div>
+    <div class="desktop:grid-col-3 grid-col-6">
+      <p><a href="//www.nlm.nih.gov/web_policies.html" class="text-white"> Web Policies </a><br>
+        <a href="https://www.nih.gov/institutes-nih/nih-office-director/office-communications-public-liaison/freedom-information-act-office"
+          class="text-white"> FOIA </a><br>
+        <a href="https://www.hhs.gov/vulnerability-disclosure-policy/index.html" class="text-white">HHS Vulnerability
+          Disclosure</a>
+      </p>
+    </div>
+    <div class="desktop:grid-col-3 grid-col-6">
+      <p><a class="supportLink text-white" href="//support.nlm.nih.gov?from="> NLM Support Center </a> <br>
+        <a href="//www.nlm.nih.gov/accessibility.html" class="text-white"> Accessibility </a><br>
+        <a href="//www.nlm.nih.gov/careers/careers.html" class="text-white"> Careers </a>
+      </p>
+    </div>
+  </div>
+  <div class="grid-row">
+    <div class="grid-col-12">
+      <p class="text-center text-white"> <a class="text-white" href="//www.nlm.nih.gov/">NLM</a> | <a class="text-white"
+          href="https://www.nih.gov/">NIH</a> | <a class="text-white" href="https://www.hhs.gov/">HHS</a> | <a
+          class="text-white" href="https://www.usa.gov/">USA.gov</a></p>
+    </div>
+  </div>
+</div>
+
+</footer>
+<script src="https://assets.nlm.nih.gov/uswds/js/uswds.min.js"></script>
+<script src="/scripts/nlm_autocomplete.js"></script>
+<script src="/pubs/techbull/scripts/technicalbulletin.js"></script>
+</body>
+</html>
+
+
+    

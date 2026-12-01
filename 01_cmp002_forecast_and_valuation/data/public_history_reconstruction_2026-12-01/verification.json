@@ -1,0 +1,197 @@
+{
+  "passed": true,
+  "checks": 8637,
+  "all_candidate_pairs_preserved": 199342,
+  "all_source_rows_preserved": 350769,
+  "source_files_verified": 261,
+  "manual_trial_links": 25,
+  "accepted_trial_entry_observations": 23,
+  "limitations": "Internal checks validate conservation, provenance and safeguards; they do not independently validate completeness or population representativeness.",
+  "non_repetitive_checks": [
+    {
+      "check": "all 199342 candidates preserved exactly once",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "source-row provenance unchanged for every candidate",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "all 350769 original source rows preserved once",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "absence of an exact cache hit does not become failure",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "candidate links cannot enter PoS denominator",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "pilot bounded to 48 products and 100 pages",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "three capped searches remain labelled incomplete",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "every selected record references preserved variant",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "all reused source-file hashes validate",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "fixed sample unchanged, including no-hit cases",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "all fixed sample cases have individual rationale",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "every accepted observation has reviewed source link",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "entry events are explicitly actual and before cutoff",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "no first-dose or complete phase-history inference",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "basket start never becomes indication cohort start",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "extension not counted as independent advancement",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "wrong GTX-102 absent from accepted ASO links",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "planned BT02 lung trial not actual entry",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "post-cutoff myeloma trial not assigned to NHL",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "AD816 description-only identity recovered",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "rugonersen renamed-alias trial recovered from cache",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Gamifant after-cutoff record remains flagged",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "FYB206 trial stop not auto-converted to failure",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "month date retains entire month",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "year date retains entire year",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "unknown date not invented",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "programme stop supported by explicit sponsor decision",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "all 39 stop passages reviewed once",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "32 explicit stop passages grouped without repeated trial outcomes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "multiple imatinib PAH trials grouped once",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "clinical hold not called permanent programme failure",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "commercial access and postmarketing trial exits not failures",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "SHP648 two enrollments do not establish any dosing",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "global trial screen flags explicit no-dosing statement",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "no registry-update date substituted for exact termination date",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "historical sponsor exit not automatically permanent current failure",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "planning queue preserves every product and launches no bulk requests",
+      "passed": true,
+      "detail": null
+    }
+  ]
+}

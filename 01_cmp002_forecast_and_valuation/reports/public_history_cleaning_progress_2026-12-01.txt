@@ -1,0 +1,51 @@
+Public-history reconstruction and full-inventory cleaning
+Project 1 | 1 December 2026 | Outcome cutoff retained: 16 November 2026
+
+Result
+The public trial API works, and the next cleaning layer is executed. All 350,769 original rows, 116,650 vendor product IDs and 199,342 candidate product–indication pairs remain preserved. A registry hit is still a lead, not a verified programme or approval outcome. No new broad PoS estimate is warranted from this release, and the earlier selected 319-molecule analysis is unchanged.
+
+What was executed
+1. Reused existing registry snapshots and ran a bounded API pilot for the frozen 40-candidate sample plus eight additional products covering the Evaluate pilot/closest peers: 48 products total. Fifty public API requests captured 1,105 distinct trial IDs in 8.35 MB; no OCR or paid service. Results: 27 complete searches with hits, 16 complete searches with no hits, three capped searches, and two unspecified research projects deliberately not queried. A complete search means complete results for that query, not complete drug history.
+2. Indexed 261 registry source files into 8,530 distinct trials and 8,859 distinct projected record versions. Source pointers/hashes preserve provenance without replicating entire old source files. Where possible, selected a cached record posted by the cutoff; 28 trials lack such a version. This is not a comprehensive historical-version archive.
+3. Screened every vendor product against intervention/alternative-name aliases. Found provisional product-level trial candidates for 8,643 products, touching 23,671 candidate indication rows. No automatic molecule merges or product-by-condition multiplication. These counts are not 23,671 verified clinical programmes; shared ingredients, formulations, comparators and disease scope still require review. No exact hit in this partial cache is not failure or proof of no trials.
+4. Reviewed all 40 fixed sample candidates, recording each decision and reason. Across the sample and targeted peers, accepted 25 trial/scope links and recorded 23 actual trial-entry observations. These include repeated trials and extensions, not 23 independent programmes. Two links have only a post-cutoff cached update, so their retrospective start dates are withheld from the frozen observation ledger. No internal Phase I-to-II transition is invented for a combined-phase study.
+5. Searched existing registry stop-reason text once and reviewed all 39 programme/development-stop passages. Thirty-two describe a programme stop, grouped into 28 molecule/scope evidence groups after repeated trial reports are combined. Seven instead concern a clinical hold, an individual trial strategy decision, commercial treatment access or a postmarketing study. Five groups are supported here only by withdrawn/zero-enrollment trials: they cannot automatically become clinical Phase I failures. Historical sponsor exits can precede transfers/restarts, so these are not 28 newly classified permanent failures.
+6. Verified the BIIB078 Phase I programme-discontinuation announcement against the primary Biogen release and sponsor-supplied registry explanation. The decision was announced March 28, 2022; the announcement date is distinguished from an operational wind-down date. This corroborates prior work rather than adding another failure to the selected panel.
+
+Errors the pilot caught
+- GTX-102 is also the code for Grace Therapeutics' oral betamethasone. That trial is rejected for the Ultragenyx Angelman ASO.
+- AD816 appears in a treatment-period description, not the intervention name; strict name equality misses a valid OSA trial. Rugonersen's later free-name alias likewise required the prior cache to recover BEACON.
+- Inobrodib's later myeloma Phase III is both the wrong indication for the sampled NHL pair and after our cutoff. It cannot upgrade the NHL history.
+- FYB206's terminated Phase III is in NSCLC, not oesophageal cancer; the stop reason says further efficacy testing was considered unnecessary given comparability evidence. Neither originator pembrolizumab trials nor a simple terminated label establish FYB206 failure.
+- SB17170's oncology Phase I and healthy-volunteer studies do not automatically establish IPF Phase I entry. A basket's opening date does not date every later disease cohort.
+- The GTX-102 Phase III-labelled extension began before its pivotal trial; it must not manufacture an earlier pivotal advancement. A completed trial is not automatically a programme success.
+- Emapalumab's sepsis study labels the target-treatment arms active comparator. Arm labels need the protocol context; mechanically excluding every comparator-labelled intervention can also lose real development evidence.
+- SHP648 reports two enrolled participants and an actual study start, yet explicitly says nobody was dosed. Validation caught this distinction. Enrollment-based entry and first-dose entry must remain separate definitions/sensitivities; this record cannot establish first human dosing.
+
+Missingness and selection
+In the fixed sample, tested aliases returned at least one trial hit for 7/8 active-clinical candidates, 4/8 abandoned-clinical candidates, 7/8 candidates with a vendor indication-approval date, 4/8 disputed/other-clinical candidates and 1/8 candidates without a clinical-status signal. Some hits are wrong-scope or incomplete. These very small, stratified retrieval results are not population completeness estimates. They show why selecting only easily documented programmes could inflate apparent success. Unknown histories remain visible; none is converted into failure or silently removed from a denominator.
+
+Disclosure API result and scaling decision
+The direct SEC Submissions API requests for Biogen and Stoke returned HTTP 403; the direct Biogen release request also returned 403. Official ClinicalTrials.gov documentation/version access worked. Primary Biogen text was accessible through web retrieval, but that does not demonstrate a scalable disclosure API pipeline. No bypass, paid subscription, bulk company scrape or PDF/OCR job was attempted.
+
+The full product planning queue is now built. Of 52,228 vendor products with at least one clinical/market-status signal, 24,890 have a potentially specific research-code query, 18,765 have a name requiring identity review, 5,006 have only shared ingredient/formulation keys and 3,567 need unspecified/class identity resolution. These are catalogue products, not unique clinical molecules. Querying each of 199,342 pairs would duplicate work. A registry-wide structured extract linked locally is the alternative to tens of thousands of targeted lookups; broad external acquisition has not been launched.
+
+What can enter the model
+The source-linked trial-entry observations and documented historical stop decisions can support individual history reconstruction. They cannot yet provide a defensible all-drugs/rare-disease/CNS/ASO approval denominator. Exact stop timing, historical phase, disease-cohort entry, molecule/formulation identity, first-entry dates, rarity and restart histories remain incomplete. Needham's 25% is therefore not recalibrated by this release.
+
+Next bounded work
+Resolve failed/unknown and identity-missed cases explicitly, using the saved stop groups and rejected/no-hit audit cases, before broadening collection. Complete programme identity and date/phase histories for a validated subset without selecting only its successes. Use the measured access and error findings to scope registry-wide retrieval and an accessible company-period disclosure source. Keep global data acquisition separate from the much harder history-adjudication coverage claim.
+
+Files and reproduction
+Data: data/public_history_reconstruction_2026-12-01/
+Sources: sources/public_history_reconstruction_2026-12-01/
+Main outputs: full_inventory_linkage_screen.jsonl.gz; fixed_sample_40_linkage_review.json; adjudicated_trial_links.json; accepted_trial_entry_events.jsonl.gz; registry_stop_passage_adjudications.json; historical_stop_evidence_groups.json; full_product_acquisition_queue.jsonl.gz; verification.json.
+Scripts, in order: reconstruct_public_history_pilot.py prepare; reconstruct_public_history_pilot.py fetch; reconstruct_public_history_pilot.py index; adjudicate_public_history_pilot.py; review_registry_stop_passages.py; verify_public_history_pilot.py. Fetch reuses saved pages; index and reviews are local/reproducible. Fixed pilot and prior releases remain preserved.
+Validation: exact row/candidate conservation, source-response hashes, pagination completeness/caps, cutoff guards, stable sample membership, rejected wrong-molecule/scope matches, extension/basket safeguards, partial-date handling, historical-stop deduplication and no automatic failure inference. These are internal consistency checks, not proof of independent completeness.
+
+Primary references
+ClinicalTrials.gov API: https://clinicaltrials.gov/data-api/api
+NLM API documentation: https://www.nlm.nih.gov/pubs/techbull/ma24/ma24_clinicaltrials_api.html
+SEC API documentation: https://www.sec.gov/search-filings/edgar-application-programming-interfaces
+BIIB078 announcement: https://investors.biogen.com/node/25326
+Individual trial URLs, raw snapshots and exact source locations are stored beside each observation/decision.

@@ -1,0 +1,3604 @@
+{
+  "cutoff": "2026-11-16",
+  "retrieval_budget_requests": 100,
+  "prepared_before_retrieval": true,
+  "sample_count": 40,
+  "products": [
+    {
+      "vendor_product_id": "1022",
+      "names": [
+        "Gleevec"
+      ],
+      "companies": [
+        "Novartis",
+        "Yuhan"
+      ],
+      "aliases": [
+        {
+          "alias": "CGP57148B",
+          "fields": [
+            "research_codes"
+          ],
+          "key": "cgp57148b"
+        },
+        {
+          "alias": "Gleevec",
+          "fields": [
+            "names"
+          ],
+          "key": "gleevec"
+        },
+        {
+          "alias": "NSC#716051",
+          "fields": [
+            "research_codes"
+          ],
+          "key": "nsc716051"
+        },
+        {
+          "alias": "QTI571",
+          "fields": [
+            "research_codes"
+          ],
+          "key": "qti571"
+        },
+        {
+          "alias": "ST571",
+          "fields": [
+            "research_codes"
+          ],
+          "key": "st571"
+        },
+        {
+          "alias": "STI 571",
+          "fields": [
+            "research_codes"
+          ],
+          "key": "sti571"
+        },
+        {
+          "alias": "STI-571",
+          "fields": [
+            "research_codes"
+          ],
+          "key": "sti571"
+        },
+        {
+          "alias": "STI571",
+          "fields": [
+            "research_codes"
+          ],
+          "key": "sti571"
+        },
+        {
+          "alias": "imatinib mesylate",
+          "fields": [
+            "generic_names"
+          ],
+          "key": "imatinibmesylate"
+        }
+      ],
+      "query": "\"CGP57148B\" OR \"Gleevec\" OR \"NSC#716051\" OR \"QTI571\" OR \"ST571\" OR \"STI 571\" OR \"STI-571\" OR \"STI571\" OR \"imatinib mesylate\"",
+      "query_status": "ready",
+      "max_pages": 2,
+      "page_size": 100,
+      "sample": {
+        "candidate_pair_id": "EV-1022-8e25357258ac",
+        "stratum": "vendor_indication_approval_date|oncology_text_signal",
+        "stratum_n": 1226,
+        "sample_n": 4,
+        "inclusion_probability": 0.0032626427406199023,
+        "design_weight": 306.5,
+        "names": [
+          "Gleevec"
+        ],
+        "generic_names": [
+          "imatinib mesylate"
+        ],
+        "research_codes": [
+          "ST571; CGP57148B; QTI571; STI-571; STI 571; NSC#716051; STI571"
+        ],
+        "indication": "Myelodysplastic syndrome (MDS)",
+        "technologies": [
+          "Small molecule chemistry"
+        ],
+        "mechanisms": [
+          "Bcr/Abl fusion protein inhibitor"
+        ],
+        "ww_statuses": [
+          "Marketed"
+        ],
+        "us_statuses": [
+          "Marketed"
+        ],
+        "source_rows": [
+          28127
+        ],
+        "fda_indication_dates": [
+          "2006-10-19"
+        ],
+        "ind_dates": [
+          "1998-05-10"
+        ],
+        "audit_status": "selected_before_manual_inspection",
+        "history_accuracy": null
+      }
+    },
+    {
+      "vendor_product_id": "1219",
+      "names": [
+        "Photofrin"
+      ],
+      "companies": [
+        "ADVANZ PHARMA",
+        "Aptalis Holdings",
+        "Bioprojet",
+        "Ipsen",
+        "Johnson & Johnson",
+        "Knight Therapeutics",
+        "Ligand Pharmaceuticals",
+        "Novelion Therapeutics",
+        "Orphan Canada",
+        "Pfizer",
+        "Pinnacle Biologics",
+        "Takeda"
+      ],
+      "aliases": [
+        {
+          "alias": "Photobarr",
+          "fields": [
+            "research_codes"
+          ],
+          "key": "photobarr"
+        },
+        {
+          "alias": "Photofrin",
+          "fields": [
+            "names",
+            "research_codes"
+          ],
+          "key": "photofrin"
+        },
+        {
+          "alias": "Photofrin 630 PDT Laser",
+          "fields": [
+            "research_codes"
+          ],
+          "key": "photofrin630pdtlaser"
+        },
+        {
+          "alias": "Photofrin II",
+          "fields": [
+            "research_codes"
+          ],
+          "key": "photofrinii"
+        },
+        {
+          "alias": "Porfimer",
+          "fields": [
+            "research_codes"
+          ],
+          "key": "porfimer"
+        },
+        {
+          "alias": "porfimer sodium",
+          "fields": [
+            "generic_names"
+          ],
+          "key": "porfimersodium"
+        }
+      ],
+      "query": "\"Photobarr\" OR \"Photofrin\" OR \"Photofrin 630 PDT Laser\" OR \"Photofrin II\" OR \"Porfimer\" OR \"porfimer sodium\"",
+      "query_status": "ready",
+      "max_pages": 2,
+      "page_size": 100,
+      "sample": {
+        "candidate_pair_id": "EV-1219-4ae9c2f23f80",
+        "stratum": "vendor_indication_approval_date|no_oncology_text_signal",
+        "stratum_n": 9315,
+        "sample_n": 4,
+        "inclusion_probability": 0.00042941492216854533,
+        "design_weight": 2328.75,
+        "names": [
+          "Photofrin"
+        ],
+        "generic_names": [
+          "porfimer sodium"
+        ],
+        "research_codes": [],
+        "indication": "Cervical dysplasia",
+        "technologies": [
+          "Small molecule chemistry"
+        ],
+        "mechanisms": [
+          "Oxygen free radical generator; Reactive oxygen species (ROS) modulator; Thromboxane A2 induced neovascular endothelium blocker"
+        ],
+        "ww_statuses": [
+          "Disposed - Marketed",
+          "Marketed"
+        ],
+        "us_statuses": [
+          "Disposed - Marketed",
+          "Not in Development (USA)"
+        ],
+        "source_rows": [
+          22317,
+          37983,
+          64204,
+          77404,
+          234858
+        ],
+        "fda_indication_dates": [
+          "1995-12-27"
+        ],
+        "ind_dates": [
+          "1984-10-15"
+        ],
+        "audit_status": "selected_before_manual_inspection",
+        "history_accuracy": null
+      },
+      "targeted_vendor_pilot": true
+    },
+    {
+      "vendor_product_id": "1407",
+      "names": [
+        "Spinraza"
+      ],
+      "companies": [
+        "Biogen",
+        "Cold Spring Harbor Laboratory",
+        "Genesis Pharma",
+        "Ionis Pharmaceuticals",
+        "Royalty Pharma",
+        "University of Massachusetts"
+      ],
+      "aliases": [
+        {
+          "alias": "BIIB 058",
+          "fields": [
+            "research_codes"
+          ],
+          "key": "biib058"
+        },
+        {
+          "alias": "BIIB-058",
+          "fields": [
+            "research_codes"
+          ],
+          "key": "biib058"
+        },
+        {
+          "alias": "BIIB058",
+          "fields": [
+            "research_codes"
+          ],
+          "key": "biib058"
+        },
+        {
+          "alias": "IONIS-SMN Rx",
+          "fields": [
+            "research_codes"
+          ],
+          "key": "ionissmnrx"
+        },
+        {
+          "alias": "IONIS-SMNRx",
+          "fields": [
+            "research_codes"
+          ],
+          "key": "ionissmnrx"
+        },
+        {
+          "alias": "ISIS 396443",
+          "fields": [
+            "research_codes"
+          ],
+          "key": "isis396443"
+        },
+        {
+          "alias": "ISIS SMNRx",
+          "fields": [
+            "research_codes"
+          ],
+          "key": "isissmnrx"
+        },
+        {
+          "alias": "ISIS-396443",
+          "fields": [
+            "research_codes"
+          ],
+          "key": "isis396443"
+        },
+        {
+          "alias": "ISIS-SMN",
+          "fields": [
+            "research_codes"
+          ],
+          "key": "isissmn"
+        },
+        {
+          "alias": "ISIS-SMN RA",
+          "fields": [
+            "research_codes"
+          ],
+          "key": "isissmnra"
+        },
+        {
+          "alias": "ISIS-SMN Rx",
+          "fields": [
+            "research_codes"
+          ],
+          "key": "isissmnrx"
+        },
+        {
+          "alias": "ISIS-SMNRx",
+          "fields": [
+            "research_codes"
+          ],
+          "key": "isissmnrx"
+        },
+        {
+          "alias": "ISIS-SMN­Rx",
+          "fields": [
+            "research_codes"
+          ],
+          "key": "isissmnrx"
+        },
+        {
+          "alias": "ISIS396443",
+          "fields": [
+            "research_codes"
+          ],
+          "key": "isis396443"
+        },
+        {
+          "alias": "Spinraza",
+          "fields": [
+            "names"
+          ],
+          "key": "spinraza"
+        },
+        {
+          "alias": "nusinersen",
+          "fields": [
+            "generic_names"
+          ],
+          "key": "nusinersen"
+        }
+      ],
+      "query": "\"BIIB 058\" OR \"BIIB-058\" OR \"BIIB058\" OR \"IONIS-SMN Rx\" OR \"IONIS-SMNRx\" OR \"ISIS 396443\" OR \"ISIS SMNRx\" OR \"ISIS-396443\" OR \"ISIS-SMN\" OR \"ISIS-SMN RA\" OR \"ISIS-SMN Rx\" OR \"ISIS-SMNRx\" OR \"ISIS-SMN­Rx\" OR \"ISIS396443\" OR \"Spinraza\" OR \"nusinersen\"",
+      "query_status": "ready",
+      "max_pages": 2,
+      "page_size": 100,
+      "targeted_vendor_pilot": true
+    },
+    {
+      "vendor_product_id": "1418",
+      "names": [
+        "Sogroya"
+      ],
+      "companies": [
+        "Novo Nordisk"
+      ],
+      "aliases": [
+        {
+          "alias": "NN 8640",
+          "fields": [
+            "research_codes"
+          ],
+          "key": "nn8640"
+        },
+        {
+          "alias": "NN-8640",
+          "fields": [
+            "research_codes"
+          ],
+          "key": "nn8640"
+        },
+        {
+          "alias": "NN8640",
+          "fields": [
+            "research_codes"
+          ],
+          "key": "nn8640"
+        },
+        {
+          "alias": "NNC0195 0092",
+          "fields": [
+            "research_codes"
+          ],
+          "key": "nnc01950092"
+        },
+        {
+          "alias": "NNC0195-0092",
+          "fields": [
+            "research_codes"
+          ],
+          "key": "nnc01950092"
+        },
+        {
+          "alias": "NNC01950092",
+          "fields": [
+            "research_codes"
+          ],
+          "key": "nnc01950092"
+        },
+        {
+          "alias": "Sogroya",
+          "fields": [
+            "names"
+          ],
+          "key": "sogroya"
+        },
+        {
+          "alias": "somapacitan",
+          "fields": [
+            "generic_names"
+          ],
+          "key": "somapacitan"
+        }
+      ],
+      "query": "\"NN 8640\" OR \"NN-8640\" OR \"NN8640\" OR \"NNC0195 0092\" OR \"NNC0195-0092\" OR \"NNC01950092\" OR \"Sogroya\" OR \"somapacitan\"",
+      "query_status": "ready",
+      "max_pages": 2,
+      "page_size": 100,
+      "sample": {
+        "candidate_pair_id": "EV-1418-51dedc8f6b43",
+        "stratum": "vendor_indication_approval_date|no_oncology_text_signal",
+        "stratum_n": 9315,
+        "sample_n": 4,
+        "inclusion_probability": 0.00042941492216854533,
+        "design_weight": 2328.75,
+        "names": [
+          "Sogroya"
+        ],
+        "generic_names": [
+          "somapacitan"
+        ],
+        "research_codes": [
+          "NNC0195-0092; NN8640; NN-8640; NN 8640; NNC0195 0092; NNC01950092"
+        ],
+        "indication": "Adult growth hormone deficiency",
+        "technologies": [
+          "Protein & peptide therapeutics"
+        ],
+        "mechanisms": [
+          "Growth hormone-releasing hormone (GHRH) receptor agonist"
+        ],
+        "ww_statuses": [
+          "Marketed"
+        ],
+        "us_statuses": [
+          "Marketed"
+        ],
+        "source_rows": [
+          30358
+        ],
+        "fda_indication_dates": [
+          "2020-08-28"
+        ],
+        "ind_dates": [],
+        "audit_status": "selected_before_manual_inspection",
+        "history_accuracy": null
+      },
+      "targeted_vendor_pilot": true
+    },
+    {
+      "vendor_product_id": "1834",
+      "names": [
+        "Leukine"
+      ],
+      "companies": [
+        "Amgen",
+        "Bayer",
+        "Genzyme",
+        "Immunex",
+        "Nobelpharma",
+        "Partner Therapeutics",
+        "Pfizer",
+        "Sanofi",
+        "Schering",
+        "Tanner Pharma Group",
+        "Wyeth"
+      ],
+      "aliases": [
+        {
+          "alias": "BAY86-5326",
+          "fields": [
+            "research_codes"
+          ],
+          "key": "bay865326"
+        },
+        {
+          "alias": "GZ402664",
+          "fields": [
+            "research_codes"
+          ],
+          "key": "gz402664"
+        },
+        {
+          "alias": "Leukine",
+          "fields": [
+            "names"
+          ],
+          "key": "leukine"
+        },
+        {
+          "alias": "NPC-26",
+          "fields": [
+            "research_codes"
+          ],
+          "key": "npc26"
+        },
+        {
+          "alias": "sargramostim",
+          "fields": [
+            "generic_names"
+          ],
+          "key": "sargramostim"
+        }
+      ],
+      "query": "\"BAY86-5326\" OR \"GZ402664\" OR \"Leukine\" OR \"NPC-26\" OR \"sargramostim\"",
+      "query_status": "ready",
+      "max_pages": 2,
+      "page_size": 100,
+      "sample": {
+        "candidate_pair_id": "EV-1834-fbc82faaff50",
+        "stratum": "abandoned_clinical_no_approval_date|oncology_text_signal",
+        "stratum_n": 13830,
+        "sample_n": 4,
+        "inclusion_probability": 0.00028922631959508316,
+        "design_weight": 3457.5,
+        "names": [
+          "Leukine"
+        ],
+        "generic_names": [
+          "sargramostim"
+        ],
+        "research_codes": [
+          "BAY86-5326; GZ402664"
+        ],
+        "indication": "Non-small cell lung cancer (NSCLC)",
+        "technologies": [
+          "Protein & peptide therapeutics"
+        ],
+        "mechanisms": [
+          "Granulocyte macrophage colony stimulating factor (GM-CSF) agonist"
+        ],
+        "ww_statuses": [
+          "Abandoned - Phase II"
+        ],
+        "us_statuses": [
+          "Abandoned - Phase II"
+        ],
+        "source_rows": [
+          192954
+        ],
+        "fda_indication_dates": [],
+        "ind_dates": [],
+        "audit_status": "selected_before_manual_inspection",
+        "history_accuracy": null
+      }
+    },
+    {
+      "vendor_product_id": "3333",
+      "names": [
+        "Megace"
+      ],
+      "companies": [
+        "Bristol Myers Squibb",
+        "Deva Holding"
+      ],
+      "aliases": [
+        {
+          "alias": "Megace",
+          "fields": [
+            "names"
+          ],
+          "key": "megace"
+        },
+        {
+          "alias": "megestrol acetate",
+          "fields": [
+            "generic_names"
+          ],
+          "key": "megestrolacetate"
+        }
+      ],
+      "query": "\"Megace\" OR \"megestrol acetate\"",
+      "query_status": "ready",
+      "max_pages": 2,
+      "page_size": 100,
+      "sample": {
+        "candidate_pair_id": "EV-3333-722ff5aa7a0a",
+        "stratum": "vendor_indication_approval_date|oncology_text_signal",
+        "stratum_n": 1226,
+        "sample_n": 4,
+        "inclusion_probability": 0.0032626427406199023,
+        "design_weight": 306.5,
+        "names": [
+          "Megace"
+        ],
+        "generic_names": [
+          "megestrol acetate"
+        ],
+        "research_codes": [],
+        "indication": "Solid tumour indications",
+        "technologies": [
+          "Small molecule chemistry"
+        ],
+        "mechanisms": [
+          "Progesterone receptor agonist"
+        ],
+        "ww_statuses": [
+          "Marketed"
+        ],
+        "us_statuses": [
+          "Not in Development (USA)",
+          "Withdrawn"
+        ],
+        "source_rows": [
+          15359,
+          140598
+        ],
+        "fda_indication_dates": [
+          "1971-08-18"
+        ],
+        "ind_dates": [],
+        "audit_status": "selected_before_manual_inspection",
+        "history_accuracy": null
+      }
+    },
+    {
+      "vendor_product_id": "4841",
+      "names": [
+        "OPB-111077"
+      ],
+      "companies": [
+        "Otsuka Holdings"
+      ],
+      "aliases": [
+        {
+          "alias": "OPB 111077",
+          "fields": [
+            "research_codes"
+          ],
+          "key": "opb111077"
+        },
+        {
+          "alias": "OPB-111077",
+          "fields": [
+            "names"
+          ],
+          "key": "opb111077"
+        },
+        {
+          "alias": "OPB111077",
+          "fields": [
+            "research_codes"
+          ],
+          "key": "opb111077"
+        }
+      ],
+      "query": "\"OPB 111077\" OR \"OPB-111077\" OR \"OPB111077\"",
+      "query_status": "ready",
+      "max_pages": 2,
+      "page_size": 100,
+      "sample": {
+        "candidate_pair_id": "EV-4841-722ff5aa7a0a",
+        "stratum": "abandoned_clinical_no_approval_date|oncology_text_signal",
+        "stratum_n": 13830,
+        "sample_n": 4,
+        "inclusion_probability": 0.00028922631959508316,
+        "design_weight": 3457.5,
+        "names": [
+          "OPB-111077"
+        ],
+        "generic_names": [],
+        "research_codes": [
+          "OPB111077; OPB 111077"
+        ],
+        "indication": "Solid tumour indications",
+        "technologies": [
+          "Small molecule chemistry"
+        ],
+        "mechanisms": [
+          "Mitochondrial oxidative phosphorylation (OXPHOS) inhibitor; Signal transducer and activator of transcription 3 (STAT3) inhibitor"
+        ],
+        "ww_statuses": [
+          "Abandoned - Phase II"
+        ],
+        "us_statuses": [
+          "Abandoned - Phase II"
+        ],
+        "source_rows": [
+          71273
+        ],
+        "fda_indication_dates": [],
+        "ind_dates": [],
+        "audit_status": "selected_before_manual_inspection",
+        "history_accuracy": null
+      }
+    },
+    {
+      "vendor_product_id": "6806",
+      "names": [
+        "Renese-r"
+      ],
+      "companies": [
+        "Pfizer"
+      ],
+      "aliases": [
+        {
+          "alias": "Renese-r",
+          "fields": [
+            "names"
+          ],
+          "key": "reneser"
+        }
+      ],
+      "query": "\"Renese-r\"",
+      "query_status": "ready",
+      "max_pages": 2,
+      "page_size": 100,
+      "sample": {
+        "candidate_pair_id": "EV-6806-aa031c94ba9b",
+        "stratum": "vendor_indication_approval_date|no_oncology_text_signal",
+        "stratum_n": 9315,
+        "sample_n": 4,
+        "inclusion_probability": 0.00042941492216854533,
+        "design_weight": 2328.75,
+        "names": [
+          "Renese-r"
+        ],
+        "generic_names": [
+          "polythiazide; reserpine"
+        ],
+        "research_codes": [],
+        "indication": "Hypertension (HTN)",
+        "technologies": [
+          "Small molecule chemistry"
+        ],
+        "mechanisms": [
+          "Unclassified"
+        ],
+        "ww_statuses": [
+          "Withdrawn"
+        ],
+        "us_statuses": [
+          "Withdrawn"
+        ],
+        "source_rows": [
+          235882
+        ],
+        "fda_indication_dates": [
+          "1963-10-15"
+        ],
+        "ind_dates": [],
+        "audit_status": "selected_before_manual_inspection",
+        "history_accuracy": null
+      }
+    },
+    {
+      "vendor_product_id": "7616",
+      "names": [
+        "CYT001-DerQb"
+      ],
+      "companies": [
+        "Cytos Biotechnology"
+      ],
+      "aliases": [
+        {
+          "alias": "CYT001-DerQb",
+          "fields": [
+            "names",
+            "research_codes"
+          ],
+          "key": "cyt001derqb"
+        }
+      ],
+      "query": "\"CYT001-DerQb\"",
+      "query_status": "ready",
+      "max_pages": 2,
+      "page_size": 100,
+      "sample": {
+        "candidate_pair_id": "EV-7616-71299573dfaa",
+        "stratum": "abandoned_clinical_no_approval_date|no_oncology_text_signal",
+        "stratum_n": 25466,
+        "sample_n": 4,
+        "inclusion_probability": 0.00015707217466425823,
+        "design_weight": 6366.5,
+        "names": [
+          "CYT001-DerQb"
+        ],
+        "generic_names": [
+          "allergy vaccine"
+        ],
+        "research_codes": [
+          "CYT001-DerQb"
+        ],
+        "indication": "General allergy indications",
+        "technologies": [
+          "Vaccine"
+        ],
+        "mechanisms": [
+          "Unclassified"
+        ],
+        "ww_statuses": [
+          "Abandoned - Phase I"
+        ],
+        "us_statuses": [],
+        "source_rows": [
+          2902
+        ],
+        "fda_indication_dates": [],
+        "ind_dates": [],
+        "audit_status": "selected_before_manual_inspection",
+        "history_accuracy": null
+      }
+    },
+    {
+      "vendor_product_id": "9111",
+      "names": [
+        "Titanoreine"
+      ],
+      "companies": [
+        "Johnson & Johnson",
+        "Kenvue"
+      ],
+      "aliases": [
+        {
+          "alias": "Titanoreine",
+          "fields": [
+            "names"
+          ],
+          "key": "titanoreine"
+        }
+      ],
+      "query": "\"Titanoreine\"",
+      "query_status": "ready",
+      "max_pages": 2,
+      "page_size": 100,
+      "sample": {
+        "candidate_pair_id": "EV-9111-3e82f166781f",
+        "stratum": "disputed_or_other_clinical|no_oncology_text_signal",
+        "stratum_n": 24977,
+        "sample_n": 4,
+        "inclusion_probability": 0.0001601473355487048,
+        "design_weight": 6244.25,
+        "names": [
+          "Titanoreine"
+        ],
+        "generic_names": [
+          "carraghenates; titanium dioxide; zinc oxide"
+        ],
+        "research_codes": [],
+        "indication": "Haemorrhoids",
+        "technologies": [
+          "Small molecule chemistry"
+        ],
+        "mechanisms": [
+          "Unclassified"
+        ],
+        "ww_statuses": [
+          "Disposed - Marketed",
+          "Marketed"
+        ],
+        "us_statuses": [
+          "Not in Development (USA)"
+        ],
+        "source_rows": [
+          23148,
+          307062
+        ],
+        "fda_indication_dates": [],
+        "ind_dates": [],
+        "audit_status": "selected_before_manual_inspection",
+        "history_accuracy": null
+      }
+    },
+    {
+      "vendor_product_id": "11113",
+      "names": [
+        "Ramorelix"
+      ],
+      "companies": [
+        "Aventis"
+      ],
+      "aliases": [
+        {
+          "alias": "Ramorelix",
+          "fields": [
+            "names"
+          ],
+          "key": "ramorelix"
+        },
+        {
+          "alias": "ramorelix",
+          "fields": [
+            "generic_names"
+          ],
+          "key": "ramorelix"
+        }
+      ],
+      "query": "\"Ramorelix\" OR \"ramorelix\"",
+      "query_status": "ready",
+      "max_pages": 2,
+      "page_size": 100,
+      "targeted_vendor_pilot": true
+    },
+    {
+      "vendor_product_id": "17726",
+      "names": [
+        "Cardio-Clean HMW 02Ap"
+      ],
+      "companies": [
+        "bioXXmed"
+      ],
+      "aliases": [
+        {
+          "alias": "Cardio-Clean HMW 02Ap",
+          "fields": [
+            "names"
+          ],
+          "key": "cardiocleanhmw02ap"
+        },
+        {
+          "alias": "HMW 02Ap",
+          "fields": [
+            "research_codes"
+          ],
+          "key": "hmw02ap"
+        }
+      ],
+      "query": "\"Cardio-Clean HMW 02Ap\" OR \"HMW 02Ap\"",
+      "query_status": "ready",
+      "max_pages": 2,
+      "page_size": 100,
+      "sample": {
+        "candidate_pair_id": "EV-17726-99d9c6497543",
+        "stratum": "no_clinical_status_signal|no_oncology_text_signal",
+        "stratum_n": 65689,
+        "sample_n": 4,
+        "inclusion_probability": 6.0892995783160044e-05,
+        "design_weight": 16422.25,
+        "names": [
+          "Cardio-Clean HMW 02Ap"
+        ],
+        "generic_names": [],
+        "research_codes": [
+          "HMW 02Ap"
+        ],
+        "indication": "Coronary artery disease (CAD)",
+        "technologies": [
+          "Small molecule chemistry"
+        ],
+        "mechanisms": [
+          "Unclassified"
+        ],
+        "ww_statuses": [
+          "Abandoned - Pre-clinical"
+        ],
+        "us_statuses": [
+          "Not in Development (USA)"
+        ],
+        "source_rows": [
+          137010
+        ],
+        "fda_indication_dates": [],
+        "ind_dates": [],
+        "audit_status": "selected_before_manual_inspection",
+        "history_accuracy": null
+      }
+    },
+    {
+      "vendor_product_id": "23490",
+      "names": [
+        "DC-CIK Cell Therapy Program"
+      ],
+      "companies": [
+        "Hornetcorn Biotechnology Group"
+      ],
+      "aliases": [
+        {
+          "alias": "Ag-D-CIK",
+          "fields": [
+            "research_codes"
+          ],
+          "key": "agdcik"
+        },
+        {
+          "alias": "D-CIK",
+          "fields": [
+            "research_codes"
+          ],
+          "key": "dcik"
+        },
+        {
+          "alias": "DC-CIK",
+          "fields": [
+            "research_codes"
+          ],
+          "key": "dccik"
+        }
+      ],
+      "query": "\"Ag-D-CIK\" OR \"D-CIK\" OR \"DC-CIK\"",
+      "query_status": "ready",
+      "max_pages": 2,
+      "page_size": 100,
+      "sample": {
+        "candidate_pair_id": "EV-23490-9dbfb60b6d74",
+        "stratum": "abandoned_clinical_no_approval_date|oncology_text_signal",
+        "stratum_n": 13830,
+        "sample_n": 4,
+        "inclusion_probability": 0.00028922631959508316,
+        "design_weight": 3457.5,
+        "names": [
+          "DC-CIK Cell Therapy Program"
+        ],
+        "generic_names": [],
+        "research_codes": [
+          "DC-CIK; Ag-D-CIK; D-CIK"
+        ],
+        "indication": "Hepatoma, liver cancer",
+        "technologies": [
+          "Cell therapy"
+        ],
+        "mechanisms": [
+          "Cytokine-induced killer cell replacementsstimulant"
+        ],
+        "ww_statuses": [
+          "Abandoned - Phase II"
+        ],
+        "us_statuses": [
+          "Not in Development (USA)"
+        ],
+        "source_rows": [
+          166377
+        ],
+        "fda_indication_dates": [],
+        "ind_dates": [],
+        "audit_status": "selected_before_manual_inspection",
+        "history_accuracy": null
+      }
+    },
+    {
+      "vendor_product_id": "27954",
+      "names": [
+        "Neo-tanshinlactones"
+      ],
+      "companies": [
+        "The University of North Carolina"
+      ],
+      "aliases": [
+        {
+          "alias": "Neo-tanshinlactones",
+          "fields": [
+            "names"
+          ],
+          "key": "neotanshinlactones"
+        }
+      ],
+      "query": "\"Neo-tanshinlactones\"",
+      "query_status": "ready",
+      "max_pages": 2,
+      "page_size": 100,
+      "sample": {
+        "candidate_pair_id": "EV-27954-2a8452dd6878",
+        "stratum": "no_clinical_status_signal|oncology_text_signal",
+        "stratum_n": 31101,
+        "sample_n": 4,
+        "inclusion_probability": 0.00012861322787048647,
+        "design_weight": 7775.25,
+        "names": [
+          "Neo-tanshinlactones"
+        ],
+        "generic_names": [],
+        "research_codes": [],
+        "indication": "Breast cancer",
+        "technologies": [
+          "Small molecule chemistry"
+        ],
+        "mechanisms": [
+          "Unclassified"
+        ],
+        "ww_statuses": [
+          "Abandoned - Pre-clinical"
+        ],
+        "us_statuses": [
+          "Abandoned - Pre-clinical"
+        ],
+        "source_rows": [
+          189875
+        ],
+        "fda_indication_dates": [],
+        "ind_dates": [],
+        "audit_status": "selected_before_manual_inspection",
+        "history_accuracy": null
+      }
+    },
+    {
+      "vendor_product_id": "30153",
+      "names": [
+        "CEP3095"
+      ],
+      "companies": [
+        "Celprogen"
+      ],
+      "aliases": [
+        {
+          "alias": "CEP3095",
+          "fields": [
+            "names",
+            "research_codes"
+          ],
+          "key": "cep3095"
+        }
+      ],
+      "query": "\"CEP3095\"",
+      "query_status": "ready",
+      "max_pages": 2,
+      "page_size": 100,
+      "sample": {
+        "candidate_pair_id": "EV-30153-b35201d172b4",
+        "stratum": "no_clinical_status_signal|oncology_text_signal",
+        "stratum_n": 31101,
+        "sample_n": 4,
+        "inclusion_probability": 0.00012861322787048647,
+        "design_weight": 7775.25,
+        "names": [
+          "CEP3095"
+        ],
+        "generic_names": [],
+        "research_codes": [
+          "CEP3095"
+        ],
+        "indication": "Colorectal cancer",
+        "technologies": [
+          "Small molecule chemistry"
+        ],
+        "mechanisms": [
+          "Unclassified"
+        ],
+        "ww_statuses": [
+          "Pre-clinical"
+        ],
+        "us_statuses": [
+          "Pre-clinical"
+        ],
+        "source_rows": [
+          202527
+        ],
+        "fda_indication_dates": [],
+        "ind_dates": [],
+        "audit_status": "selected_before_manual_inspection",
+        "history_accuracy": null
+      }
+    },
+    {
+      "vendor_product_id": "30554",
+      "names": [
+        "Diphtheria-Tetanus-Pertussis Vaccine"
+      ],
+      "companies": [
+        "Finlay Institute"
+      ],
+      "aliases": [
+        {
+          "alias": "DTP-VAX",
+          "fields": [
+            "research_codes"
+          ],
+          "key": "dtpvax"
+        }
+      ],
+      "query": "\"DTP-VAX\"",
+      "query_status": "ready",
+      "max_pages": 2,
+      "page_size": 100,
+      "sample": {
+        "candidate_pair_id": "EV-30554-cf3ad3c122a1",
+        "stratum": "disputed_or_other_clinical|no_oncology_text_signal",
+        "stratum_n": 24977,
+        "sample_n": 4,
+        "inclusion_probability": 0.0001601473355487048,
+        "design_weight": 6244.25,
+        "names": [
+          "Diphtheria-Tetanus-Pertussis Vaccine"
+        ],
+        "generic_names": [
+          "diphtheria, pertussis & tetanus vaccine"
+        ],
+        "research_codes": [
+          "DTP-VAX"
+        ],
+        "indication": "Tetanus prophylaxis",
+        "technologies": [
+          "Vaccine"
+        ],
+        "mechanisms": [
+          "Bordetella pertussis immunoglobulin stimulant; Clostridium tetani toxin immunoglobulin stimulant; Corynebacterium diphtheriae immunoglobulin stimulant"
+        ],
+        "ww_statuses": [
+          "Marketed"
+        ],
+        "us_statuses": [
+          "Not in Development (USA)"
+        ],
+        "source_rows": [
+          205855
+        ],
+        "fda_indication_dates": [],
+        "ind_dates": [],
+        "audit_status": "selected_before_manual_inspection",
+        "history_accuracy": null
+      }
+    },
+    {
+      "vendor_product_id": "32918",
+      "names": [
+        "Inobrodib"
+      ],
+      "companies": [
+        "CellCentric"
+      ],
+      "aliases": [
+        {
+          "alias": "CCS 1477",
+          "fields": [
+            "research_codes"
+          ],
+          "key": "ccs1477"
+        },
+        {
+          "alias": "CCS-1477",
+          "fields": [
+            "research_codes"
+          ],
+          "key": "ccs1477"
+        },
+        {
+          "alias": "CCS1477",
+          "fields": [
+            "research_codes"
+          ],
+          "key": "ccs1477"
+        },
+        {
+          "alias": "Inobrodib",
+          "fields": [
+            "names"
+          ],
+          "key": "inobrodib"
+        },
+        {
+          "alias": "inobrodib",
+          "fields": [
+            "generic_names"
+          ],
+          "key": "inobrodib"
+        }
+      ],
+      "query": "\"CCS 1477\" OR \"CCS-1477\" OR \"CCS1477\" OR \"Inobrodib\" OR \"inobrodib\"",
+      "query_status": "ready",
+      "max_pages": 2,
+      "page_size": 100,
+      "sample": {
+        "candidate_pair_id": "EV-32918-06cf81d09f22",
+        "stratum": "active_clinical_no_approval_date|oncology_text_signal",
+        "stratum_n": 10620,
+        "sample_n": 4,
+        "inclusion_probability": 0.0003766478342749529,
+        "design_weight": 2655.0,
+        "names": [
+          "Inobrodib"
+        ],
+        "generic_names": [
+          "inobrodib"
+        ],
+        "research_codes": [
+          "CCS-1477; CCS1477; CCS 1477"
+        ],
+        "indication": "Non-Hodgkin lymphoma (NHL)",
+        "technologies": [
+          "Small molecule chemistry"
+        ],
+        "mechanisms": [
+          "Cyclic-AMP response element binding protein (CREB) inhibitor; p300 bromodomain inhibitor"
+        ],
+        "ww_statuses": [
+          "Phase II"
+        ],
+        "us_statuses": [
+          "Phase II"
+        ],
+        "source_rows": [
+          239895
+        ],
+        "fda_indication_dates": [],
+        "ind_dates": [],
+        "audit_status": "selected_before_manual_inspection",
+        "history_accuracy": null
+      }
+    },
+    {
+      "vendor_product_id": "40839",
+      "names": [
+        "BIIB078"
+      ],
+      "companies": [
+        "Biogen",
+        "Ionis Pharmaceuticals"
+      ],
+      "aliases": [
+        {
+          "alias": "BIIB078",
+          "fields": [
+            "names"
+          ],
+          "key": "biib078"
+        },
+        {
+          "alias": "IONIS-BIIB5Rx",
+          "fields": [
+            "research_codes"
+          ],
+          "key": "ionisbiib5rx"
+        },
+        {
+          "alias": "IONIS-C9Rx",
+          "fields": [
+            "research_codes"
+          ],
+          "key": "ionisc9rx"
+        }
+      ],
+      "query": "\"BIIB078\" OR \"IONIS-BIIB5Rx\" OR \"IONIS-C9Rx\"",
+      "query_status": "ready",
+      "max_pages": 2,
+      "page_size": 100,
+      "targeted_vendor_pilot": true
+    },
+    {
+      "vendor_product_id": "41993",
+      "names": [
+        "E6020"
+      ],
+      "companies": [
+        "Eisai"
+      ],
+      "aliases": [
+        {
+          "alias": "E6020",
+          "fields": [
+            "names",
+            "research_codes"
+          ],
+          "key": "e6020"
+        }
+      ],
+      "query": "\"E6020\"",
+      "query_status": "ready",
+      "max_pages": 2,
+      "page_size": 100,
+      "sample": {
+        "candidate_pair_id": "EV-41993-d817f1df48c8",
+        "stratum": "no_clinical_status_signal|no_oncology_text_signal",
+        "stratum_n": 65689,
+        "sample_n": 4,
+        "inclusion_probability": 6.0892995783160044e-05,
+        "design_weight": 16422.25,
+        "names": [
+          "E6020"
+        ],
+        "generic_names": [],
+        "research_codes": [
+          "E6020"
+        ],
+        "indication": "Trypanosomiasis",
+        "technologies": [
+          "Vaccine"
+        ],
+        "mechanisms": [
+          "Toll-like receptor 4 (TLR4) agonist"
+        ],
+        "ww_statuses": [
+          "Pre-clinical"
+        ],
+        "us_statuses": [
+          "Not in Development (USA)"
+        ],
+        "source_rows": [
+          18798
+        ],
+        "fda_indication_dates": [],
+        "ind_dates": [],
+        "audit_status": "selected_before_manual_inspection",
+        "history_accuracy": null
+      }
+    },
+    {
+      "vendor_product_id": "42187",
+      "names": [
+        "Gamifant"
+      ],
+      "companies": [
+        "Light Chain Bioscience",
+        "Merck KGaA",
+        "Swedish Orphan Biovitrum"
+      ],
+      "aliases": [
+        {
+          "alias": "Gamifant",
+          "fields": [
+            "names"
+          ],
+          "key": "gamifant"
+        },
+        {
+          "alias": "NI 0501",
+          "fields": [
+            "research_codes"
+          ],
+          "key": "ni0501"
+        },
+        {
+          "alias": "NI-0501",
+          "fields": [
+            "research_codes"
+          ],
+          "key": "ni0501"
+        },
+        {
+          "alias": "NI0501",
+          "fields": [
+            "research_codes"
+          ],
+          "key": "ni0501"
+        },
+        {
+          "alias": "emapalumab",
+          "fields": [
+            "generic_names"
+          ],
+          "key": "emapalumab"
+        }
+      ],
+      "query": "\"Gamifant\" OR \"NI 0501\" OR \"NI-0501\" OR \"NI0501\" OR \"emapalumab\"",
+      "query_status": "ready",
+      "max_pages": 2,
+      "page_size": 100,
+      "sample": {
+        "candidate_pair_id": "EV-42187-8d4b7361c668",
+        "stratum": "active_clinical_no_approval_date|no_oncology_text_signal",
+        "stratum_n": 14069,
+        "sample_n": 4,
+        "inclusion_probability": 0.00028431302864453766,
+        "design_weight": 3517.25,
+        "names": [
+          "Gamifant"
+        ],
+        "generic_names": [
+          "emapalumab"
+        ],
+        "research_codes": [
+          "NI-0501; NI0501; NI 0501"
+        ],
+        "indication": "Sepsis/Septic shock",
+        "technologies": [
+          "Recombinant antibody"
+        ],
+        "mechanisms": [
+          "Interferon (IFN) gamma antibody; Interferon (IFN) gamma inhibitor"
+        ],
+        "ww_statuses": [
+          "Phase II"
+        ],
+        "us_statuses": [
+          "Not in Development (USA)"
+        ],
+        "source_rows": [
+          75618
+        ],
+        "fda_indication_dates": [],
+        "ind_dates": [],
+        "audit_status": "selected_before_manual_inspection",
+        "history_accuracy": null
+      }
+    },
+    {
+      "vendor_product_id": "42617",
+      "names": [
+        "Typhoid Vi antigen"
+      ],
+      "companies": [
+        "Biovel Life Sciences",
+        "Ranbaxy Laboratories",
+        "Sun Pharmaceutical Industries"
+      ],
+      "aliases": [
+        {
+          "alias": "Typhoid Vi antigen",
+          "fields": [
+            "names"
+          ],
+          "key": "typhoidviantigen"
+        }
+      ],
+      "query": "\"Typhoid Vi antigen\"",
+      "query_status": "ready",
+      "max_pages": 2,
+      "page_size": 100,
+      "sample": {
+        "candidate_pair_id": "EV-42617-d6d6b7fac33d",
+        "stratum": "disputed_or_other_clinical|no_oncology_text_signal",
+        "stratum_n": 24977,
+        "sample_n": 4,
+        "inclusion_probability": 0.0001601473355487048,
+        "design_weight": 6244.25,
+        "names": [
+          "Typhoid Vi antigen"
+        ],
+        "generic_names": [
+          "typhoid vaccine"
+        ],
+        "research_codes": [],
+        "indication": "Typhoid",
+        "technologies": [
+          "Vaccine"
+        ],
+        "mechanisms": [
+          "Salmonella typhi immunoglobulin stimulant"
+        ],
+        "ww_statuses": [
+          "Marketed",
+          "Transferred (M&A) - Marketed"
+        ],
+        "us_statuses": [
+          "Not in Development (USA)"
+        ],
+        "source_rows": [
+          81734,
+          94656,
+          180996
+        ],
+        "fda_indication_dates": [],
+        "ind_dates": [],
+        "audit_status": "selected_before_manual_inspection",
+        "history_accuracy": null
+      }
+    },
+    {
+      "vendor_product_id": "44156",
+      "names": [
+        "Oclaiz"
+      ],
+      "companies": [
+        "Camurus",
+        "Novartis"
+      ],
+      "aliases": [
+        {
+          "alias": "CAM 2029",
+          "fields": [
+            "research_codes"
+          ],
+          "key": "cam2029"
+        },
+        {
+          "alias": "CAM-2029",
+          "fields": [
+            "research_codes"
+          ],
+          "key": "cam2029"
+        },
+        {
+          "alias": "CAM2029",
+          "fields": [
+            "research_codes"
+          ],
+          "key": "cam2029"
+        },
+        {
+          "alias": "CAM2029-BR",
+          "fields": [
+            "research_codes"
+          ],
+          "key": "cam2029br"
+        },
+        {
+          "alias": "Oclaiz",
+          "fields": [
+            "names"
+          ],
+          "key": "oclaiz"
+        },
+        {
+          "alias": "octreotide chloride",
+          "fields": [
+            "generic_names"
+          ],
+          "key": "octreotidechloride"
+        }
+      ],
+      "query": "\"CAM 2029\" OR \"CAM-2029\" OR \"CAM2029\" OR \"CAM2029-BR\" OR \"Oclaiz\" OR \"octreotide chloride\"",
+      "query_status": "ready",
+      "max_pages": 2,
+      "page_size": 100,
+      "sample": {
+        "candidate_pair_id": "EV-44156-7f771a3466dd",
+        "stratum": "disputed_or_other_clinical|oncology_text_signal",
+        "stratum_n": 3049,
+        "sample_n": 4,
+        "inclusion_probability": 0.0013119055428009183,
+        "design_weight": 762.25,
+        "names": [
+          "Oclaiz"
+        ],
+        "generic_names": [
+          "octreotide chloride"
+        ],
+        "research_codes": [
+          "CAM2029; CAM2029-BR; CAM-2029; CAM 2029"
+        ],
+        "indication": "Neuroendocrine tumour",
+        "technologies": [
+          "Protein & peptide therapeutics"
+        ],
+        "mechanisms": [
+          "Somatostatin receptor type 2 (SSTR2) agonist; Somatostatin receptor type 5 (SSTR5) agonist"
+        ],
+        "ww_statuses": [
+          "Abandoned - Phase III",
+          "Phase III"
+        ],
+        "us_statuses": [
+          "Abandoned - Phase III",
+          "Phase III"
+        ],
+        "source_rows": [
+          30088,
+          159346
+        ],
+        "fda_indication_dates": [],
+        "ind_dates": [],
+        "audit_status": "selected_before_manual_inspection",
+        "history_accuracy": null
+      }
+    },
+    {
+      "vendor_product_id": "48531",
+      "names": [
+        "Aprepitant (DRRL)"
+      ],
+      "companies": [
+        "Dr. Reddy's Laboratories"
+      ],
+      "aliases": [
+        {
+          "alias": "Aprepitant (DRRL)",
+          "fields": [
+            "names"
+          ],
+          "key": "aprepitantdrrl"
+        }
+      ],
+      "query": "\"Aprepitant (DRRL)\"",
+      "query_status": "ready",
+      "max_pages": 2,
+      "page_size": 100,
+      "sample": {
+        "candidate_pair_id": "EV-48531-ef4c9d802d04",
+        "stratum": "abandoned_clinical_no_approval_date|no_oncology_text_signal",
+        "stratum_n": 25466,
+        "sample_n": 4,
+        "inclusion_probability": 0.00015707217466425823,
+        "design_weight": 6366.5,
+        "names": [
+          "Aprepitant (DRRL)"
+        ],
+        "generic_names": [
+          "aprepitant"
+        ],
+        "research_codes": [],
+        "indication": "Emesis, chemotherapy-induced",
+        "technologies": [
+          "Small molecule chemistry"
+        ],
+        "mechanisms": [
+          "Neurokinin 1 (NK-1) receptor antagonist"
+        ],
+        "ww_statuses": [
+          "Abandoned - Phase III"
+        ],
+        "us_statuses": [
+          "Not in Development (USA)"
+        ],
+        "source_rows": [
+          78617
+        ],
+        "fda_indication_dates": [],
+        "ind_dates": [],
+        "audit_status": "selected_before_manual_inspection",
+        "history_accuracy": null
+      }
+    },
+    {
+      "vendor_product_id": "49940",
+      "names": [
+        "Cancer Research Project (SAK)"
+      ],
+      "companies": [
+        "Daiichi Sankyo"
+      ],
+      "aliases": [],
+      "query": "",
+      "query_status": "no_identity_specific_query",
+      "max_pages": 2,
+      "page_size": 100,
+      "sample": {
+        "candidate_pair_id": "EV-49940-722ff5aa7a0a",
+        "stratum": "no_clinical_status_signal|oncology_text_signal",
+        "stratum_n": 31101,
+        "sample_n": 4,
+        "inclusion_probability": 0.00012861322787048647,
+        "design_weight": 7775.25,
+        "names": [
+          "Cancer Research Project (SAK)"
+        ],
+        "generic_names": [],
+        "research_codes": [],
+        "indication": "Solid tumour indications",
+        "technologies": [
+          "Monoclonal antibody"
+        ],
+        "mechanisms": [
+          "Checkpoint kinase (Chk) inhibitor"
+        ],
+        "ww_statuses": [
+          "Abandoned - Research project"
+        ],
+        "us_statuses": [
+          "Abandoned - Research project"
+        ],
+        "source_rows": [
+          34557
+        ],
+        "fda_indication_dates": [],
+        "ind_dates": [],
+        "audit_status": "selected_before_manual_inspection",
+        "history_accuracy": null
+      }
+    },
+    {
+      "vendor_product_id": "50020",
+      "names": [
+        "Medi-Jector Vision Insulin OTC"
+      ],
+      "companies": [
+        "Antares Pharma",
+        "Halozyme Therapeutics"
+      ],
+      "aliases": [
+        {
+          "alias": "Medi-Jector Vision Insulin OTC",
+          "fields": [
+            "names"
+          ],
+          "key": "medijectorvisioninsulinotc"
+        }
+      ],
+      "query": "\"Medi-Jector Vision Insulin OTC\"",
+      "query_status": "ready",
+      "max_pages": 2,
+      "page_size": 100,
+      "sample": {
+        "candidate_pair_id": "EV-50020-51fb019d7178",
+        "stratum": "disputed_or_other_clinical|no_oncology_text_signal",
+        "stratum_n": 24977,
+        "sample_n": 4,
+        "inclusion_probability": 0.0001601473355487048,
+        "design_weight": 6244.25,
+        "names": [
+          "Medi-Jector Vision Insulin OTC"
+        ],
+        "generic_names": [
+          "insulin (human)"
+        ],
+        "research_codes": [],
+        "indication": "Diabetes, type 2",
+        "technologies": [
+          "Protein & peptide therapeutics"
+        ],
+        "mechanisms": [
+          "Insulin receptor (InsR) agonist"
+        ],
+        "ww_statuses": [
+          "Marketed",
+          "Transferred (M&A) - Marketed"
+        ],
+        "us_statuses": [
+          "Marketed",
+          "Transferred (M&A) - Marketed"
+        ],
+        "source_rows": [
+          88931,
+          270978
+        ],
+        "fda_indication_dates": [],
+        "ind_dates": [],
+        "audit_status": "selected_before_manual_inspection",
+        "history_accuracy": null
+      }
+    },
+    {
+      "vendor_product_id": "53141",
+      "names": [
+        "Osoprol-TD"
+      ],
+      "companies": [
+        "Baylor Scott and White Research Institute",
+        "OsteoCorp"
+      ],
+      "aliases": [
+        {
+          "alias": "Osoprol-TD",
+          "fields": [
+            "names",
+            "research_codes"
+          ],
+          "key": "osoproltd"
+        }
+      ],
+      "query": "\"Osoprol-TD\"",
+      "query_status": "ready",
+      "max_pages": 2,
+      "page_size": 100,
+      "sample": {
+        "candidate_pair_id": "EV-53141-e86f148cbfca",
+        "stratum": "abandoned_clinical_no_approval_date|no_oncology_text_signal",
+        "stratum_n": 25466,
+        "sample_n": 4,
+        "inclusion_probability": 0.00015707217466425823,
+        "design_weight": 6366.5,
+        "names": [
+          "Osoprol-TD"
+        ],
+        "generic_names": [],
+        "research_codes": [
+          "Osoprol-TD"
+        ],
+        "indication": "Osteoporosis",
+        "technologies": [
+          "Small molecule chemistry"
+        ],
+        "mechanisms": [
+          "Unclassified"
+        ],
+        "ww_statuses": [
+          "Abandoned - Phase II",
+          "Abandoned - Pre-clinical"
+        ],
+        "us_statuses": [
+          "Abandoned - Phase II",
+          "Abandoned - Pre-clinical"
+        ],
+        "source_rows": [
+          177437,
+          268214
+        ],
+        "fda_indication_dates": [],
+        "ind_dates": [],
+        "audit_status": "selected_before_manual_inspection",
+        "history_accuracy": null
+      }
+    },
+    {
+      "vendor_product_id": "55987",
+      "names": [
+        "INT230-6"
+      ],
+      "companies": [
+        "Alpha Compute",
+        "Intensity Therapeutics",
+        "SalvaRx Group"
+      ],
+      "aliases": [
+        {
+          "alias": "INT 230-6",
+          "fields": [
+            "research_codes"
+          ],
+          "key": "int2306"
+        },
+        {
+          "alias": "INT 2306",
+          "fields": [
+            "research_codes"
+          ],
+          "key": "int2306"
+        },
+        {
+          "alias": "INT-2306",
+          "fields": [
+            "research_codes"
+          ],
+          "key": "int2306"
+        },
+        {
+          "alias": "INT230-6",
+          "fields": [
+            "names",
+            "research_codes"
+          ],
+          "key": "int2306"
+        },
+        {
+          "alias": "PORT 1",
+          "fields": [
+            "research_codes"
+          ],
+          "key": "port1"
+        },
+        {
+          "alias": "PORT-1",
+          "fields": [
+            "research_codes"
+          ],
+          "key": "port1"
+        },
+        {
+          "alias": "PORT1",
+          "fields": [
+            "research_codes"
+          ],
+          "key": "port1"
+        }
+      ],
+      "query": "\"INT 230-6\" OR \"INT 2306\" OR \"INT-2306\" OR \"INT230-6\" OR \"PORT 1\" OR \"PORT-1\" OR \"PORT1\"",
+      "query_status": "ready",
+      "max_pages": 2,
+      "page_size": 100,
+      "sample": {
+        "candidate_pair_id": "EV-55987-06cf81d09f22",
+        "stratum": "disputed_or_other_clinical|oncology_text_signal",
+        "stratum_n": 3049,
+        "sample_n": 4,
+        "inclusion_probability": 0.0013119055428009183,
+        "design_weight": 762.25,
+        "names": [
+          "INT230-6"
+        ],
+        "generic_names": [
+          "cisplatin; vinblastine sulfate"
+        ],
+        "research_codes": [
+          "INT 230-6; INT-2306; INT230-6; INT 2306; PORT 1; PORT-1; PORT1"
+        ],
+        "indication": "Non-Hodgkin lymphoma (NHL)",
+        "technologies": [
+          "Plant extract"
+        ],
+        "mechanisms": [
+          "DNA synthesis inhibitor; Tubulin polymerisation inhibitor"
+        ],
+        "ww_statuses": [
+          "Abandoned - Phase II",
+          "Phase II",
+          "Transferred (M&A) - Phase II"
+        ],
+        "us_statuses": [
+          "Abandoned - Phase II",
+          "Phase II",
+          "Transferred (M&A) - Phase II"
+        ],
+        "source_rows": [
+          193647,
+          227650,
+          260923
+        ],
+        "fda_indication_dates": [],
+        "ind_dates": [],
+        "audit_status": "selected_before_manual_inspection",
+        "history_accuracy": null
+      }
+    },
+    {
+      "vendor_product_id": "59808",
+      "names": [
+        "Miltefosine"
+      ],
+      "companies": [
+        "Drugs for Neglected Diseases initiative (DNDi)"
+      ],
+      "aliases": [
+        {
+          "alias": "Miltefosine",
+          "fields": [
+            "names"
+          ],
+          "key": "miltefosine"
+        },
+        {
+          "alias": "miltefosine",
+          "fields": [
+            "generic_names"
+          ],
+          "key": "miltefosine"
+        }
+      ],
+      "query": "\"Miltefosine\" OR \"miltefosine\"",
+      "query_status": "ready",
+      "max_pages": 2,
+      "page_size": 100,
+      "sample": {
+        "candidate_pair_id": "EV-59808-f0cfb8108f52",
+        "stratum": "active_clinical_no_approval_date|no_oncology_text_signal",
+        "stratum_n": 14069,
+        "sample_n": 4,
+        "inclusion_probability": 0.00028431302864453766,
+        "design_weight": 3517.25,
+        "names": [
+          "Miltefosine"
+        ],
+        "generic_names": [
+          "miltefosine"
+        ],
+        "research_codes": [],
+        "indication": "Leishmaniasis treatment",
+        "technologies": [
+          "Small molecule chemistry"
+        ],
+        "mechanisms": [
+          "Cell membrane modulator; Protein kinase B (PKB) inhibitor"
+        ],
+        "ww_statuses": [
+          "Phase III"
+        ],
+        "us_statuses": [
+          "Not in Development (USA)"
+        ],
+        "source_rows": [
+          133980
+        ],
+        "fda_indication_dates": [],
+        "ind_dates": [],
+        "audit_status": "selected_before_manual_inspection",
+        "history_accuracy": null
+      }
+    },
+    {
+      "vendor_product_id": "59986",
+      "names": [
+        "QRX002"
+      ],
+      "companies": [
+        "Quoin Pharmaceuticals"
+      ],
+      "aliases": [
+        {
+          "alias": "QRX002",
+          "fields": [
+            "names",
+            "research_codes"
+          ],
+          "key": "qrx002"
+        },
+        {
+          "alias": "QXR002",
+          "fields": [
+            "research_codes"
+          ],
+          "key": "qxr002"
+        }
+      ],
+      "query": "\"QRX002\" OR \"QXR002\"",
+      "query_status": "ready",
+      "max_pages": 2,
+      "page_size": 100,
+      "sample": {
+        "candidate_pair_id": "EV-59986-5e2603613769",
+        "stratum": "abandoned_clinical_no_approval_date|no_oncology_text_signal",
+        "stratum_n": 25466,
+        "sample_n": 4,
+        "inclusion_probability": 0.00015707217466425823,
+        "design_weight": 6366.5,
+        "names": [
+          "QRX002"
+        ],
+        "generic_names": [],
+        "research_codes": [
+          "QRX002; QXR002"
+        ],
+        "indication": "Post-traumatic stress disorder",
+        "technologies": [
+          "Small molecule chemistry"
+        ],
+        "mechanisms": [
+          "N-methyl-D-aspartate (NMDA) receptor antagonist"
+        ],
+        "ww_statuses": [
+          "Abandoned - Phase I"
+        ],
+        "us_statuses": [
+          "Not in Development (USA)"
+        ],
+        "source_rows": [
+          172231
+        ],
+        "fda_indication_dates": [],
+        "ind_dates": [],
+        "audit_status": "selected_before_manual_inspection",
+        "history_accuracy": null
+      }
+    },
+    {
+      "vendor_product_id": "62148",
+      "names": [
+        "Zorevunersen sodium"
+      ],
+      "companies": [
+        "Biogen",
+        "Stoke Therapeutics"
+      ],
+      "aliases": [
+        {
+          "alias": "STK 001",
+          "fields": [
+            "research_codes"
+          ],
+          "key": "stk001"
+        },
+        {
+          "alias": "STK-001",
+          "fields": [
+            "research_codes"
+          ],
+          "key": "stk001"
+        },
+        {
+          "alias": "STK001",
+          "fields": [
+            "research_codes"
+          ],
+          "key": "stk001"
+        },
+        {
+          "alias": "Zorevunersen sodium",
+          "fields": [
+            "names"
+          ],
+          "key": "zorevunersensodium"
+        },
+        {
+          "alias": "zorevunersen sodium",
+          "fields": [
+            "generic_names"
+          ],
+          "key": "zorevunersensodium"
+        }
+      ],
+      "query": "\"STK 001\" OR \"STK-001\" OR \"STK001\" OR \"Zorevunersen sodium\" OR \"zorevunersen sodium\"",
+      "query_status": "ready",
+      "max_pages": 2,
+      "page_size": 100,
+      "targeted_vendor_pilot": true
+    },
+    {
+      "vendor_product_id": "62681",
+      "names": [
+        "GTX-102 (UTPH)"
+      ],
+      "companies": [
+        "GeneTx Biotherapeutics",
+        "Ultragenyx Pharmaceutical"
+      ],
+      "aliases": [
+        {
+          "alias": "GTX 102",
+          "fields": [
+            "research_codes"
+          ],
+          "key": "gtx102"
+        },
+        {
+          "alias": "GTX-102",
+          "fields": [
+            "research_codes"
+          ],
+          "key": "gtx102"
+        },
+        {
+          "alias": "GTX-102 (UTPH)",
+          "fields": [
+            "names"
+          ],
+          "key": "gtx102utph"
+        },
+        {
+          "alias": "GTX102",
+          "fields": [
+            "research_codes"
+          ],
+          "key": "gtx102"
+        },
+        {
+          "alias": "apazunersen",
+          "fields": [
+            "generic_names"
+          ],
+          "key": "apazunersen"
+        }
+      ],
+      "query": "\"GTX 102\" OR \"GTX-102\" OR \"GTX-102 (UTPH)\" OR \"GTX102\" OR \"apazunersen\"",
+      "query_status": "ready",
+      "max_pages": 2,
+      "page_size": 100,
+      "targeted_vendor_pilot": true
+    },
+    {
+      "vendor_product_id": "67955",
+      "names": [
+        "GB1275"
+      ],
+      "companies": [
+        "Adhaere Pharmaceuticals",
+        "Gossamer Bio"
+      ],
+      "aliases": [
+        {
+          "alias": "GB1275",
+          "fields": [
+            "names",
+            "research_codes"
+          ],
+          "key": "gb1275"
+        }
+      ],
+      "query": "\"GB1275\"",
+      "query_status": "ready",
+      "max_pages": 2,
+      "page_size": 100,
+      "sample": {
+        "candidate_pair_id": "EV-67955-68e28fecfcbd",
+        "stratum": "disputed_or_other_clinical|oncology_text_signal",
+        "stratum_n": 3049,
+        "sample_n": 4,
+        "inclusion_probability": 0.0013119055428009183,
+        "design_weight": 762.25,
+        "names": [
+          "GB1275"
+        ],
+        "generic_names": [],
+        "research_codes": [
+          "GB1275"
+        ],
+        "indication": "Oesophageal cancer",
+        "technologies": [
+          "Small molecule chemistry"
+        ],
+        "mechanisms": [
+          "CD11B integrin receptor agonist"
+        ],
+        "ww_statuses": [
+          "Disposed - Phase II"
+        ],
+        "us_statuses": [
+          "Disposed - Phase II"
+        ],
+        "source_rows": [
+          228516
+        ],
+        "fda_indication_dates": [],
+        "ind_dates": [],
+        "audit_status": "selected_before_manual_inspection",
+        "history_accuracy": null
+      }
+    },
+    {
+      "vendor_product_id": "69394",
+      "names": [
+        "ORV-499"
+      ],
+      "companies": [
+        "Oncostellae",
+        "Oriva Therapeutics"
+      ],
+      "aliases": [
+        {
+          "alias": "ORV-499",
+          "fields": [
+            "names"
+          ],
+          "key": "orv499"
+        },
+        {
+          "alias": "OST 428",
+          "fields": [
+            "research_codes"
+          ],
+          "key": "ost428"
+        },
+        {
+          "alias": "OST 499",
+          "fields": [
+            "research_codes"
+          ],
+          "key": "ost499"
+        },
+        {
+          "alias": "OST 502",
+          "fields": [
+            "research_codes"
+          ],
+          "key": "ost502"
+        },
+        {
+          "alias": "OST-428",
+          "fields": [
+            "research_codes"
+          ],
+          "key": "ost428"
+        },
+        {
+          "alias": "OST-499",
+          "fields": [
+            "research_codes"
+          ],
+          "key": "ost499"
+        },
+        {
+          "alias": "OST-502",
+          "fields": [
+            "research_codes"
+          ],
+          "key": "ost502"
+        },
+        {
+          "alias": "OST428",
+          "fields": [
+            "research_codes"
+          ],
+          "key": "ost428"
+        },
+        {
+          "alias": "OST499",
+          "fields": [
+            "research_codes"
+          ],
+          "key": "ost499"
+        },
+        {
+          "alias": "OST502",
+          "fields": [
+            "research_codes"
+          ],
+          "key": "ost502"
+        }
+      ],
+      "query": "\"ORV-499\" OR \"OST 428\" OR \"OST 499\" OR \"OST 502\" OR \"OST-428\" OR \"OST-499\" OR \"OST-502\" OR \"OST428\" OR \"OST499\" OR \"OST502\"",
+      "query_status": "ready",
+      "max_pages": 2,
+      "page_size": 100,
+      "sample": {
+        "candidate_pair_id": "EV-69394-b35201d172b4",
+        "stratum": "disputed_or_other_clinical|oncology_text_signal",
+        "stratum_n": 3049,
+        "sample_n": 4,
+        "inclusion_probability": 0.0013119055428009183,
+        "design_weight": 762.25,
+        "names": [
+          "ORV-499"
+        ],
+        "generic_names": [],
+        "research_codes": [
+          "OST499; OST428; OST 428; OST-428; OST502; OST 502; OST-502"
+        ],
+        "indication": "Colorectal cancer",
+        "technologies": [
+          "Small molecule chemistry"
+        ],
+        "mechanisms": [
+          "Glucocorticoid receptor (GCR) antagonist; Progesterone receptor antagonist"
+        ],
+        "ww_statuses": [
+          "Disposed - Phase I"
+        ],
+        "us_statuses": [
+          "Not in Development (USA)"
+        ],
+        "source_rows": [
+          205377
+        ],
+        "fda_indication_dates": [],
+        "ind_dates": [],
+        "audit_status": "selected_before_manual_inspection",
+        "history_accuracy": null
+      }
+    },
+    {
+      "vendor_product_id": "69646",
+      "names": [
+        "Obudanersen sodium"
+      ],
+      "companies": [
+        "Biogen",
+        "Ionis Pharmaceuticals",
+        "Undisclosed Partner Sales"
+      ],
+      "aliases": [
+        {
+          "alias": "BIIB 121",
+          "fields": [
+            "research_codes"
+          ],
+          "key": "biib121"
+        },
+        {
+          "alias": "BIIB-121",
+          "fields": [
+            "research_codes"
+          ],
+          "key": "biib121"
+        },
+        {
+          "alias": "BIIB121",
+          "fields": [
+            "research_codes"
+          ],
+          "key": "biib121"
+        },
+        {
+          "alias": "ION 581",
+          "fields": [
+            "research_codes"
+          ],
+          "key": "ion581"
+        },
+        {
+          "alias": "ION 582",
+          "fields": [
+            "research_codes"
+          ],
+          "key": "ion582"
+        },
+        {
+          "alias": "ION-581",
+          "fields": [
+            "research_codes"
+          ],
+          "key": "ion581"
+        },
+        {
+          "alias": "ION-582",
+          "fields": [
+            "research_codes"
+          ],
+          "key": "ion582"
+        },
+        {
+          "alias": "ION581",
+          "fields": [
+            "research_codes"
+          ],
+          "key": "ion581"
+        },
+        {
+          "alias": "ION582",
+          "fields": [
+            "research_codes"
+          ],
+          "key": "ion582"
+        },
+        {
+          "alias": "Obudanersen sodium",
+          "fields": [
+            "names"
+          ],
+          "key": "obudanersensodium"
+        },
+        {
+          "alias": "obudanersen sodium",
+          "fields": [
+            "generic_names"
+          ],
+          "key": "obudanersensodium"
+        }
+      ],
+      "query": "\"BIIB 121\" OR \"BIIB-121\" OR \"BIIB121\" OR \"ION 581\" OR \"ION 582\" OR \"ION-581\" OR \"ION-582\" OR \"ION581\" OR \"ION582\" OR \"Obudanersen sodium\" OR \"obudanersen sodium\"",
+      "query_status": "ready",
+      "max_pages": 2,
+      "page_size": 100,
+      "closest_peer_alias_candidate": true
+    },
+    {
+      "vendor_product_id": "100157",
+      "names": [
+        "docetaxel"
+      ],
+      "companies": [
+        "3SBio",
+        "ASKA Pharmaceutical",
+        "Abbott Laboratories",
+        "Actavis (pre Watson Pharmaceuticals)",
+        "Alembic Pharmaceuticals",
+        "Allergan",
+        "Amgen",
+        "Amneal Pharmaceuticals",
+        "AqVida",
+        "Aurobindo Pharma",
+        "Baxter International",
+        "Chong Kun Dang Pharmaceutical",
+        "Chongqing Jingdong Junzhuo Pharmaceutical",
+        "DFB Pharmaceuticals",
+        "Dabur Pharma",
+        "Daiko Pharmaceutical",
+        "Dr. Reddy's Laboratories",
+        "EIMC United Pharmaceuticals",
+        "ERIOCHEM",
+        "Egis Pharmaceuticals",
+        "Eisai",
+        "Finkler",
+        "Fresenius",
+        "GP Pharm",
+        "Hikari Pharmaceutical",
+        "Hikma Pharmaceuticals",
+        "Hospira",
+        "Ingenus Pharmaceuticals",
+        "Jiangsu Hengrui Pharmaceuticals",
+        "Kalbe Farma",
+        "Krka Group",
+        "Liposeuticals",
+        "MN Pharmaceuticals",
+        "Mochida Pharmaceutical",
+        "Mylan",
+        "Nanjing Aosaikang Medicinal Group",
+        "Nichi-Iko Pharmaceutical",
+        "Nippon Chemiphar",
+        "Nippon Kayaku",
+        "Nipro",
+        "Novartis",
+        "Panacea Biotec",
+        "Pfizer",
+        "Qilu Pharmaceutical",
+        "Quest Diagnostics",
+        "Resolute Oncology",
+        "SAGENT Pharmaceuticals",
+        "SK Chemicals",
+        "Sandoz Group",
+        "Sanofi",
+        "Sawai Pharmaceutical",
+        "Servier",
+        "Shantha Biotechnics",
+        "Sichuan Kelun Pharmaceutical",
+        "Sino Biopharmaceutical",
+        "Stragen",
+        "Teva Pharmaceutical Industries",
+        "Theralink Technologies",
+        "Towa Pharmaceutical",
+        "Unilab",
+        "VITEL Laboratorios",
+        "Veropharm",
+        "Viatris",
+        "Yakult Honsha",
+        "Yangtze River Pharmaceutical Group",
+        "onkovis"
+      ],
+      "aliases": [
+        {
+          "alias": "BIND-014",
+          "fields": [
+            "research_codes"
+          ],
+          "key": "bind014"
+        },
+        {
+          "alias": "Bind014",
+          "fields": [
+            "research_codes"
+          ],
+          "key": "bind014"
+        },
+        {
+          "alias": "LSI-105",
+          "fields": [
+            "research_codes"
+          ],
+          "key": "lsi105"
+        },
+        {
+          "alias": "LSI-201",
+          "fields": [
+            "research_codes"
+          ],
+          "key": "lsi201"
+        },
+        {
+          "alias": "LSI-202",
+          "fields": [
+            "research_codes"
+          ],
+          "key": "lsi202"
+        },
+        {
+          "alias": "SID 530",
+          "fields": [
+            "research_codes"
+          ],
+          "key": "sid530"
+        },
+        {
+          "alias": "SID-530",
+          "fields": [
+            "research_codes"
+          ],
+          "key": "sid530"
+        },
+        {
+          "alias": "SID530",
+          "fields": [
+            "research_codes"
+          ],
+          "key": "sid530"
+        },
+        {
+          "alias": "docetaxel",
+          "fields": [
+            "generic_names",
+            "names"
+          ],
+          "key": "docetaxel"
+        }
+      ],
+      "query": "\"BIND-014\" OR \"Bind014\" OR \"LSI-105\" OR \"LSI-201\" OR \"LSI-202\" OR \"SID 530\" OR \"SID-530\" OR \"SID530\" OR \"docetaxel\"",
+      "query_status": "ready",
+      "max_pages": 2,
+      "page_size": 100,
+      "sample": {
+        "candidate_pair_id": "EV-100157-68e28fecfcbd",
+        "stratum": "vendor_indication_approval_date|oncology_text_signal",
+        "stratum_n": 1226,
+        "sample_n": 4,
+        "inclusion_probability": 0.0032626427406199023,
+        "design_weight": 306.5,
+        "names": [
+          "docetaxel"
+        ],
+        "generic_names": [
+          "docetaxel"
+        ],
+        "research_codes": [],
+        "indication": "Oesophageal cancer",
+        "technologies": [
+          "Small molecule chemistry"
+        ],
+        "mechanisms": [
+          "Tubulin inhibitor; Tubulin polymerisation inhibitor"
+        ],
+        "ww_statuses": [
+          "Abandoned - Approved",
+          "Disposed - Marketed",
+          "Marketed",
+          "Transferred (M&A) - Marketed"
+        ],
+        "us_statuses": [
+          "Disposed - Marketed",
+          "Marketed",
+          "Not in Development (USA)"
+        ],
+        "source_rows": [
+          19006,
+          19071,
+          26751,
+          30005,
+          50197,
+          70374,
+          78779,
+          90747,
+          93309,
+          95151,
+          111058,
+          112250,
+          115225,
+          115813,
+          132561,
+          169699,
+          186156,
+          208571,
+          215426,
+          221821,
+          235499,
+          268692,
+          268706,
+          299816,
+          306162
+        ],
+        "fda_indication_dates": [
+          "2011-06-29",
+          "2014-11-05"
+        ],
+        "ind_dates": [],
+        "audit_status": "selected_before_manual_inspection",
+        "history_accuracy": null
+      }
+    },
+    {
+      "vendor_product_id": "100319",
+      "names": [
+        "Phentolamine Mesylate"
+      ],
+      "companies": [
+        "Boehringer Ingelheim",
+        "Hikma Pharmaceuticals"
+      ],
+      "aliases": [
+        {
+          "alias": "Phentolamine Mesylate",
+          "fields": [
+            "names"
+          ],
+          "key": "phentolaminemesylate"
+        },
+        {
+          "alias": "phentolamine mesylate",
+          "fields": [
+            "generic_names"
+          ],
+          "key": "phentolaminemesylate"
+        }
+      ],
+      "query": "\"Phentolamine Mesylate\" OR \"phentolamine mesylate\"",
+      "query_status": "ready",
+      "max_pages": 2,
+      "page_size": 100,
+      "sample": {
+        "candidate_pair_id": "EV-100319-6af32b9c90cd",
+        "stratum": "vendor_indication_approval_date|no_oncology_text_signal",
+        "stratum_n": 9315,
+        "sample_n": 4,
+        "inclusion_probability": 0.00042941492216854533,
+        "design_weight": 2328.75,
+        "names": [
+          "Phentolamine Mesylate"
+        ],
+        "generic_names": [
+          "phentolamine mesylate"
+        ],
+        "research_codes": [],
+        "indication": "Other dermatoses",
+        "technologies": [
+          "Small molecule chemistry"
+        ],
+        "mechanisms": [
+          "Alpha-1 adrenoceptor antagonist; Alpha-2 adrenoceptor antagonist"
+        ],
+        "ww_statuses": [
+          "Marketed"
+        ],
+        "us_statuses": [
+          "Marketed"
+        ],
+        "source_rows": [
+          105186
+        ],
+        "fda_indication_dates": [
+          "1998-03-11"
+        ],
+        "ind_dates": [],
+        "audit_status": "selected_before_manual_inspection",
+        "history_accuracy": null
+      }
+    },
+    {
+      "vendor_product_id": "200340",
+      "names": [
+        "Rugonersen sodium"
+      ],
+      "companies": [
+        "Oak Hill Bio",
+        "Roche"
+      ],
+      "aliases": [
+        {
+          "alias": "F02-01",
+          "fields": [
+            "research_codes"
+          ],
+          "key": "f0201"
+        },
+        {
+          "alias": "OHB 724",
+          "fields": [
+            "research_codes"
+          ],
+          "key": "ohb724"
+        },
+        {
+          "alias": "OHB-724",
+          "fields": [
+            "research_codes"
+          ],
+          "key": "ohb724"
+        },
+        {
+          "alias": "OHB724",
+          "fields": [
+            "research_codes"
+          ],
+          "key": "ohb724"
+        },
+        {
+          "alias": "RG 6091",
+          "fields": [
+            "research_codes"
+          ],
+          "key": "rg6091"
+        },
+        {
+          "alias": "RG-6091",
+          "fields": [
+            "research_codes"
+          ],
+          "key": "rg6091"
+        },
+        {
+          "alias": "RG6091",
+          "fields": [
+            "research_codes"
+          ],
+          "key": "rg6091"
+        },
+        {
+          "alias": "RO 7248824",
+          "fields": [
+            "research_codes"
+          ],
+          "key": "ro7248824"
+        },
+        {
+          "alias": "RO-7248824",
+          "fields": [
+            "research_codes"
+          ],
+          "key": "ro7248824"
+        },
+        {
+          "alias": "RO7248824",
+          "fields": [
+            "research_codes"
+          ],
+          "key": "ro7248824"
+        },
+        {
+          "alias": "RTR33090",
+          "fields": [
+            "research_codes"
+          ],
+          "key": "rtr33090"
+        },
+        {
+          "alias": "Rugonersen sodium",
+          "fields": [
+            "names"
+          ],
+          "key": "rugonersensodium"
+        },
+        {
+          "alias": "rugonersen sodium",
+          "fields": [
+            "generic_names"
+          ],
+          "key": "rugonersensodium"
+        }
+      ],
+      "query": "\"F02-01\" OR \"OHB 724\" OR \"OHB-724\" OR \"OHB724\" OR \"RG 6091\" OR \"RG-6091\" OR \"RG6091\" OR \"RO 7248824\" OR \"RO-7248824\" OR \"RO7248824\" OR \"RTR33090\" OR \"Rugonersen sodium\" OR \"rugonersen sodium\"",
+      "query_status": "ready",
+      "max_pages": 2,
+      "page_size": 100,
+      "closest_peer_alias_candidate": true
+    },
+    {
+      "vendor_product_id": "201594",
+      "names": [
+        "BioMarin-Deep Genomics Research Project"
+      ],
+      "companies": [
+        "BioMarin Pharmaceutical",
+        "Deep Genomics"
+      ],
+      "aliases": [],
+      "query": "",
+      "query_status": "no_identity_specific_query",
+      "max_pages": 2,
+      "page_size": 100,
+      "sample": {
+        "candidate_pair_id": "EV-201594-fb428c913062",
+        "stratum": "no_clinical_status_signal|no_oncology_text_signal",
+        "stratum_n": 65689,
+        "sample_n": 4,
+        "inclusion_probability": 6.0892995783160044e-05,
+        "design_weight": 16422.25,
+        "names": [
+          "BioMarin-Deep Genomics Research Project"
+        ],
+        "generic_names": [],
+        "research_codes": [],
+        "indication": "Other musculoskeletal disorders",
+        "technologies": [
+          "DNA & RNA therapeutics"
+        ],
+        "mechanisms": [
+          "Unclassified"
+        ],
+        "ww_statuses": [
+          "Abandoned - Research project"
+        ],
+        "us_statuses": [
+          "Abandoned - Research project"
+        ],
+        "source_rows": [
+          246388,
+          246391
+        ],
+        "fda_indication_dates": [],
+        "ind_dates": [],
+        "audit_status": "selected_before_manual_inspection",
+        "history_accuracy": null
+      }
+    },
+    {
+      "vendor_product_id": "202218",
+      "names": [
+        "DSP-0390"
+      ],
+      "companies": [
+        "Sumitomo Pharma"
+      ],
+      "aliases": [
+        {
+          "alias": "DSP 0390",
+          "fields": [
+            "research_codes"
+          ],
+          "key": "dsp0390"
+        },
+        {
+          "alias": "DSP-0390",
+          "fields": [
+            "names",
+            "research_codes"
+          ],
+          "key": "dsp0390"
+        },
+        {
+          "alias": "DSP0390",
+          "fields": [
+            "research_codes"
+          ],
+          "key": "dsp0390"
+        }
+      ],
+      "query": "\"DSP 0390\" OR \"DSP-0390\" OR \"DSP0390\"",
+      "query_status": "ready",
+      "max_pages": 2,
+      "page_size": 100,
+      "targeted_vendor_pilot": true
+    },
+    {
+      "vendor_product_id": "207479",
+      "names": [
+        "MEM-288"
+      ],
+      "companies": [
+        "Memgen"
+      ],
+      "aliases": [
+        {
+          "alias": "MEM-288",
+          "fields": [
+            "names",
+            "research_codes"
+          ],
+          "key": "mem288"
+        }
+      ],
+      "query": "\"MEM-288\"",
+      "query_status": "ready",
+      "max_pages": 2,
+      "page_size": 100,
+      "sample": {
+        "candidate_pair_id": "EV-207479-fbc82faaff50",
+        "stratum": "active_clinical_no_approval_date|oncology_text_signal",
+        "stratum_n": 10620,
+        "sample_n": 4,
+        "inclusion_probability": 0.0003766478342749529,
+        "design_weight": 2655.0,
+        "names": [
+          "MEM-288"
+        ],
+        "generic_names": [],
+        "research_codes": [
+          "MEM-288"
+        ],
+        "indication": "Non-small cell lung cancer (NSCLC)",
+        "technologies": [
+          "Oncolytic Virus"
+        ],
+        "mechanisms": [
+          "CD40 stimulant; Oncolytic adenovirus; T-cell stimulant"
+        ],
+        "ww_statuses": [
+          "Phase I"
+        ],
+        "us_statuses": [
+          "Phase I"
+        ],
+        "source_rows": [
+          261870
+        ],
+        "fda_indication_dates": [],
+        "ind_dates": [],
+        "audit_status": "selected_before_manual_inspection",
+        "history_accuracy": null
+      }
+    },
+    {
+      "vendor_product_id": "208622",
+      "names": [
+        "TQB2858"
+      ],
+      "companies": [
+        "Sino Biopharmaceutical"
+      ],
+      "aliases": [
+        {
+          "alias": "TQB 2858",
+          "fields": [
+            "research_codes"
+          ],
+          "key": "tqb2858"
+        },
+        {
+          "alias": "TQB-2858",
+          "fields": [
+            "research_codes"
+          ],
+          "key": "tqb2858"
+        },
+        {
+          "alias": "TQB2858",
+          "fields": [
+            "names"
+          ],
+          "key": "tqb2858"
+        }
+      ],
+      "query": "\"TQB 2858\" OR \"TQB-2858\" OR \"TQB2858\"",
+      "query_status": "ready",
+      "max_pages": 2,
+      "page_size": 100,
+      "sample": {
+        "candidate_pair_id": "EV-208622-b4a5b40c3ab1",
+        "stratum": "abandoned_clinical_no_approval_date|oncology_text_signal",
+        "stratum_n": 13830,
+        "sample_n": 4,
+        "inclusion_probability": 0.00028922631959508316,
+        "design_weight": 3457.5,
+        "names": [
+          "TQB2858"
+        ],
+        "generic_names": [],
+        "research_codes": [
+          "TQB-2858; TQB 2858"
+        ],
+        "indication": "Pancreatic cancer",
+        "technologies": [
+          "Protein & peptide therapeutics"
+        ],
+        "mechanisms": [
+          "Immune checkpoint inhibitor; Programmed cell death ligand 1 (PD-L1) inhibitor; Programmed cell death protein 1 (PD1) inhibitor; Transforming growth factor (TGF) beta inhibitor"
+        ],
+        "ww_statuses": [
+          "Abandoned - Phase II"
+        ],
+        "us_statuses": [
+          "Not in Development (USA)"
+        ],
+        "source_rows": [
+          264036
+        ],
+        "fda_indication_dates": [],
+        "ind_dates": [],
+        "audit_status": "selected_before_manual_inspection",
+        "history_accuracy": null
+      }
+    },
+    {
+      "vendor_product_id": "222697",
+      "names": [
+        "SB17170"
+      ],
+      "companies": [
+        "Spark BioPharma"
+      ],
+      "aliases": [
+        {
+          "alias": "SB 17170",
+          "fields": [
+            "research_codes"
+          ],
+          "key": "sb17170"
+        },
+        {
+          "alias": "SB-17170",
+          "fields": [
+            "research_codes"
+          ],
+          "key": "sb17170"
+        },
+        {
+          "alias": "SB17170",
+          "fields": [
+            "names",
+            "research_codes"
+          ],
+          "key": "sb17170"
+        }
+      ],
+      "query": "\"SB 17170\" OR \"SB-17170\" OR \"SB17170\"",
+      "query_status": "ready",
+      "max_pages": 2,
+      "page_size": 100,
+      "sample": {
+        "candidate_pair_id": "EV-222697-b5108a9e4931",
+        "stratum": "active_clinical_no_approval_date|no_oncology_text_signal",
+        "stratum_n": 14069,
+        "sample_n": 4,
+        "inclusion_probability": 0.00028431302864453766,
+        "design_weight": 3517.25,
+        "names": [
+          "SB17170"
+        ],
+        "generic_names": [],
+        "research_codes": [
+          "SB17170; SB-17170; SB 17170"
+        ],
+        "indication": "Pulmonary fibrosis, idiopathic",
+        "technologies": [
+          "Small molecule chemistry"
+        ],
+        "mechanisms": [
+          "Anti-high mobility group box 1 (HMGB1) regulator; High mobility group (HMG) protein modulator"
+        ],
+        "ww_statuses": [
+          "Phase II"
+        ],
+        "us_statuses": [
+          "Not in Development (USA)"
+        ],
+        "source_rows": [
+          286954
+        ],
+        "fda_indication_dates": [],
+        "ind_dates": [],
+        "audit_status": "selected_before_manual_inspection",
+        "history_accuracy": null
+      }
+    },
+    {
+      "vendor_product_id": "223107",
+      "names": [
+        "FYB206"
+      ],
+      "companies": [
+        "Formycon",
+        "Lotus Pharmaceutical (Taiwan)",
+        "MS Pharma",
+        "Zydus Lifesciences"
+      ],
+      "aliases": [
+        {
+          "alias": "FYB 206",
+          "fields": [
+            "research_codes"
+          ],
+          "key": "fyb206"
+        },
+        {
+          "alias": "FYB-206",
+          "fields": [
+            "research_codes"
+          ],
+          "key": "fyb206"
+        },
+        {
+          "alias": "FYB206",
+          "fields": [
+            "names",
+            "research_codes"
+          ],
+          "key": "fyb206"
+        }
+      ],
+      "query": "\"FYB 206\" OR \"FYB-206\" OR \"FYB206\"",
+      "query_status": "ready",
+      "max_pages": 2,
+      "page_size": 100,
+      "sample": {
+        "candidate_pair_id": "EV-223107-68e28fecfcbd",
+        "stratum": "vendor_indication_approval_date|oncology_text_signal",
+        "stratum_n": 1226,
+        "sample_n": 4,
+        "inclusion_probability": 0.0032626427406199023,
+        "design_weight": 306.5,
+        "names": [
+          "FYB206"
+        ],
+        "generic_names": [
+          "pembrolizumab"
+        ],
+        "research_codes": [
+          "FYB206; FYB 206; FYB-206"
+        ],
+        "indication": "Oesophageal cancer",
+        "technologies": [
+          "Monoclonal antibody"
+        ],
+        "mechanisms": [
+          "Immune checkpoint inhibitor; Programmed cell death protein 1 (PD1) inhibitor"
+        ],
+        "ww_statuses": [
+          "Filed"
+        ],
+        "us_statuses": [
+          "Filed"
+        ],
+        "source_rows": [
+          287986,
+          338067
+        ],
+        "fda_indication_dates": [
+          "2027-09-30"
+        ],
+        "ind_dates": [],
+        "audit_status": "selected_before_manual_inspection",
+        "history_accuracy": null
+      },
+      "targeted_vendor_pilot": true
+    },
+    {
+      "vendor_product_id": "223332",
+      "names": [
+        "BT02"
+      ],
+      "companies": [
+        "BioTroy Therapeutics"
+      ],
+      "aliases": [
+        {
+          "alias": "BT02",
+          "fields": [
+            "names",
+            "research_codes"
+          ],
+          "key": "bt02"
+        }
+      ],
+      "query": "\"BT02\"",
+      "query_status": "ready",
+      "max_pages": 2,
+      "page_size": 100,
+      "sample": {
+        "candidate_pair_id": "EV-223332-59f13aee8ec3",
+        "stratum": "active_clinical_no_approval_date|oncology_text_signal",
+        "stratum_n": 10620,
+        "sample_n": 4,
+        "inclusion_probability": 0.0003766478342749529,
+        "design_weight": 2655.0,
+        "names": [
+          "BT02"
+        ],
+        "generic_names": [],
+        "research_codes": [
+          "BT02"
+        ],
+        "indication": "Lung cancer",
+        "technologies": [
+          "Monoclonal antibody"
+        ],
+        "mechanisms": [
+          "Immune checkpoint inhibitor"
+        ],
+        "ww_statuses": [
+          "Phase I"
+        ],
+        "us_statuses": [
+          "Not in Development (USA)"
+        ],
+        "source_rows": [
+          288332
+        ],
+        "fda_indication_dates": [],
+        "ind_dates": [],
+        "audit_status": "selected_before_manual_inspection",
+        "history_accuracy": null
+      }
+    },
+    {
+      "vendor_product_id": "229138",
+      "names": [
+        "AD816"
+      ],
+      "companies": [
+        "Apnimed"
+      ],
+      "aliases": [
+        {
+          "alias": "AD 816",
+          "fields": [
+            "research_codes"
+          ],
+          "key": "ad816"
+        },
+        {
+          "alias": "AD-816",
+          "fields": [
+            "research_codes"
+          ],
+          "key": "ad816"
+        },
+        {
+          "alias": "AD816",
+          "fields": [
+            "names",
+            "research_codes"
+          ],
+          "key": "ad816"
+        }
+      ],
+      "query": "\"AD 816\" OR \"AD-816\" OR \"AD816\"",
+      "query_status": "ready",
+      "max_pages": 2,
+      "page_size": 100,
+      "sample": {
+        "candidate_pair_id": "EV-229138-da006c591220",
+        "stratum": "active_clinical_no_approval_date|no_oncology_text_signal",
+        "stratum_n": 14069,
+        "sample_n": 4,
+        "inclusion_probability": 0.00028431302864453766,
+        "design_weight": 3517.25,
+        "names": [
+          "AD816"
+        ],
+        "generic_names": [
+          "trazodone hydrochloride; viloxazine hydrochloride"
+        ],
+        "research_codes": [
+          "AD 816; AD-816; AD816"
+        ],
+        "indication": "Obstructive sleep apnoea (OSA)",
+        "technologies": [
+          "Small molecule chemistry"
+        ],
+        "mechanisms": [
+          "5-HT (serotonin) & norepinephrine reuptake inhibitor (SNRI); 5-HT2A (serotonin) receptor antagonist; Histamine H1 receptor antagonist"
+        ],
+        "ww_statuses": [
+          "Phase II"
+        ],
+        "us_statuses": [
+          "Phase II"
+        ],
+        "source_rows": [
+          301223
+        ],
+        "fda_indication_dates": [],
+        "ind_dates": [],
+        "audit_status": "selected_before_manual_inspection",
+        "history_accuracy": null
+      }
+    },
+    {
+      "vendor_product_id": "230471",
+      "names": [
+        "LIS22"
+      ],
+      "companies": [
+        "Xenothera"
+      ],
+      "aliases": [
+        {
+          "alias": "LIS 22",
+          "fields": [
+            "research_codes"
+          ],
+          "key": "lis22"
+        },
+        {
+          "alias": "LIS22",
+          "fields": [
+            "names",
+            "research_codes"
+          ],
+          "key": "lis22"
+        }
+      ],
+      "query": "\"LIS 22\" OR \"LIS22\"",
+      "query_status": "ready",
+      "max_pages": 2,
+      "page_size": 100,
+      "sample": {
+        "candidate_pair_id": "EV-230471-722ff5aa7a0a",
+        "stratum": "active_clinical_no_approval_date|oncology_text_signal",
+        "stratum_n": 10620,
+        "sample_n": 4,
+        "inclusion_probability": 0.0003766478342749529,
+        "design_weight": 2655.0,
+        "names": [
+          "LIS22"
+        ],
+        "generic_names": [],
+        "research_codes": [
+          "LIS 22; LIS22"
+        ],
+        "indication": "Solid tumour indications",
+        "technologies": [
+          "Recombinant antibody"
+        ],
+        "mechanisms": [
+          "Unknown"
+        ],
+        "ww_statuses": [
+          "Phase I"
+        ],
+        "us_statuses": [
+          "Not in Development (USA)"
+        ],
+        "source_rows": [
+          304308
+        ],
+        "fda_indication_dates": [],
+        "ind_dates": [],
+        "audit_status": "selected_before_manual_inspection",
+        "history_accuracy": null
+      }
+    },
+    {
+      "vendor_product_id": "1162791",
+      "names": [
+        "Esaconazole sulfoate"
+      ],
+      "companies": [
+        "Uni-Bio Science Group"
+      ],
+      "aliases": [
+        {
+          "alias": "Esaconazole sulfoate",
+          "fields": [
+            "names"
+          ],
+          "key": "esaconazolesulfoate"
+        },
+        {
+          "alias": "esaconazole sulfoate",
+          "fields": [
+            "generic_names"
+          ],
+          "key": "esaconazolesulfoate"
+        }
+      ],
+      "query": "\"Esaconazole sulfoate\" OR \"esaconazole sulfoate\"",
+      "query_status": "ready",
+      "max_pages": 2,
+      "page_size": 100,
+      "sample": {
+        "candidate_pair_id": "EV-1162791-b820bef81150",
+        "stratum": "no_clinical_status_signal|no_oncology_text_signal",
+        "stratum_n": 65689,
+        "sample_n": 4,
+        "inclusion_probability": 6.0892995783160044e-05,
+        "design_weight": 16422.25,
+        "names": [
+          "Esaconazole sulfoate"
+        ],
+        "generic_names": [
+          "esaconazole sulfoate"
+        ],
+        "research_codes": [],
+        "indication": "General fungal infections",
+        "technologies": [
+          "Small molecule chemistry"
+        ],
+        "mechanisms": [
+          "Cell wall inhibitor; Lanosterol 14-alpha demethylase inhibitor"
+        ],
+        "ww_statuses": [
+          "Pre-filing (generics)"
+        ],
+        "us_statuses": [
+          "Not in Development (USA)"
+        ],
+        "source_rows": [
+          325022
+        ],
+        "fda_indication_dates": [],
+        "ind_dates": [],
+        "audit_status": "selected_before_manual_inspection",
+        "history_accuracy": null
+      }
+    },
+    {
+      "vendor_product_id": "1445533",
+      "names": [
+        "HX011"
+      ],
+      "companies": [
+        "Wuhan Houxian Biopharmaceutical"
+      ],
+      "aliases": [
+        {
+          "alias": "HX 011",
+          "fields": [
+            "research_codes"
+          ],
+          "key": "hx011"
+        },
+        {
+          "alias": "HX-011",
+          "fields": [
+            "research_codes"
+          ],
+          "key": "hx011"
+        },
+        {
+          "alias": "HX011",
+          "fields": [
+            "names",
+            "research_codes"
+          ],
+          "key": "hx011"
+        }
+      ],
+      "query": "\"HX 011\" OR \"HX-011\" OR \"HX011\"",
+      "query_status": "ready",
+      "max_pages": 2,
+      "page_size": 100,
+      "sample": {
+        "candidate_pair_id": "EV-1445533-c51588f20d35",
+        "stratum": "no_clinical_status_signal|oncology_text_signal",
+        "stratum_n": 31101,
+        "sample_n": 4,
+        "inclusion_probability": 0.00012861322787048647,
+        "design_weight": 7775.25,
+        "names": [
+          "HX011"
+        ],
+        "generic_names": [],
+        "research_codes": [
+          "HX011; HX-011; HX 011"
+        ],
+        "indication": "Melanoma",
+        "technologies": [
+          "Other biotechnology product"
+        ],
+        "mechanisms": [
+          "Unknown"
+        ],
+        "ww_statuses": [
+          "Pre-clinical"
+        ],
+        "us_statuses": [
+          "Not in Development (USA)"
+        ],
+        "source_rows": [
+          344556
+        ],
+        "fda_indication_dates": [],
+        "ind_dates": [],
+        "audit_status": "selected_before_manual_inspection",
+        "history_accuracy": null
+      }
+    }
+  ],
+  "rules": "Two pages maximum per product; capped results are incomplete. No-hit is not failure. Generic/formulation and cross-ID aliases remain unverified. No condition restriction at retrieval."
+}

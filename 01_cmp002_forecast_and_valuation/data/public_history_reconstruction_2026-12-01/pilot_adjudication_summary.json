@@ -1,0 +1,64 @@
+{
+  "fixed_sample_reviewed": 40,
+  "review_dispositions": {
+    "no_query_hits": 15,
+    "accepted_specific_trial_links": 6,
+    "scope_and_history_review": 5,
+    "formulation_identity_review": 2,
+    "retrospective_scope_link_cutoff_review": 1,
+    "accepted_basket_scope_only": 4,
+    "planned_only_or_basket_ambiguity": 1,
+    "rejected_wrong_indication": 2,
+    "not_queried_unspecified_identity": 2,
+    "no_pair_history_link": 2
+  },
+  "query_coverage_by_status_stratum": {
+    "abandoned_clinical_no_approval_date": {
+      "sampled": 8,
+      "any_query_hit": 4,
+      "complete_zero_hits": 4,
+      "complete_hits": 3,
+      "page_cap_incomplete": 1
+    },
+    "active_clinical_no_approval_date": {
+      "sampled": 8,
+      "any_query_hit": 7,
+      "complete_hits": 7,
+      "complete_zero_hits": 1
+    },
+    "disputed_or_other_clinical": {
+      "sampled": 8,
+      "any_query_hit": 4,
+      "complete_zero_hits": 4,
+      "complete_hits": 4
+    },
+    "no_clinical_status_signal": {
+      "sampled": 8,
+      "any_query_hit": 1,
+      "complete_zero_hits": 5,
+      "complete_hits": 1,
+      "no_identity_specific_query": 2
+    },
+    "vendor_indication_approval_date": {
+      "sampled": 8,
+      "any_query_hit": 7,
+      "complete_zero_hits": 1,
+      "complete_hits": 5,
+      "page_cap_incomplete": 2
+    }
+  },
+  "accepted_trial_scope_links": 25,
+  "accepted_actual_trial_entry_observations": 23,
+  "reviewed_rejections_or_holds": 8,
+  "programme_discontinuation_announcements_verified": 1,
+  "fully_reconstructed_new_programmes": 0,
+  "new_funnel_pos_estimates": 0,
+  "limitations": [
+    "Query-hit rates are retrieval measures, not validated clinical-history completeness.",
+    "Stratified equal allocation is not an unweighted population sample. No population accuracy estimate is claimed.",
+    "Exact intervention-name equality misses description-only, formulation-suffix and free-base/salt aliases.",
+    "Arm role labels are not sufficient alone: emapalumab study labels its target treatment active comparator.",
+    "Company disclosure API could not be demonstrated end to end because direct SEC requests returned HTTP 403.",
+    "Combined phases and Phase III-labelled extensions cannot automatically create phase transitions."
+  ]
+}
