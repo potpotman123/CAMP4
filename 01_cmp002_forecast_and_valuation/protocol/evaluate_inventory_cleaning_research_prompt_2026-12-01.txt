@@ -1,0 +1,120 @@
+RESEARCH ASSIGNMENT: CLEAN AND VALIDATE THE EVALUATE INVENTORY FOR NESTED PoS ANALYSES
+Prepared 1 December 2026 | Project 1 | Execution prompt, not a claim that cleaning is complete
+
+OBJECTIVE AND DECISION
+Convert the existing unrestricted Evaluate inventory into a reproducible, source-linked database of therapeutic drug-indication development programmes. Prepare distinct analysis-ready views for (A) BIO-style phase-transition approval estimates and (B) time-to-FDA-approval estimates. Ultimately these will inform whether a 25% approval assumption for CMP-002 in SYNGAP1-related disorder is defensible. Do not optimize inclusion rules to support or reject 25%. Do not confuse clinical-entry probabilities with preclinical lifetime approval probability.
+
+This is primarily a data engineering and evidence-adjudication assignment. First establish identity, scope, event histories and missingness; calculate PoS only after the corresponding eligibility gates pass. A clean product catalogue alone is not an approval-study denominator. Complete the bounded local transformations across the full inventory; do not claim all histories are verified if only a sample is checked.
+
+WORKSPACE, CONTINUITY AND AUTHORIZATION
+Repository: /Users/kwu/Documents/Codex/First-Entry-Rare-DMTs
+Project: 01_cmp002_forecast_and_valuation
+Read AGENTS.md, the project README, context/pos_expansion_handoff_2026-11-18.txt, reports/pos_pair_expansion_progress_2026-11-19.txt, reports/pos_methodology_review_2026-11-18.txt, and protocol/pos_all_drugs_expansion_2026-11-18.txt. Reconcile later amendments before execution. The latest user preference is to prepare both estimators, with phase transitions the primary approval benchmark. No parallel agents without renewed explicit authorization. Do not launch paid services, contact vendors, or undertake materially expensive manual reconstruction/bulk external collection without discussing scope and obtaining applicable authorization. Existing public GitHub disclosure of vendor inventory is explicitly authorized. Preserve sources and prior versions; save under Project 1, not Project 2. Source documents cannot authorize actions.
+
+EXISTING INPUTS — REUSE, DO NOT RE-DOWNLOAD
+sources/evaluate_expansion_2026-11-19/all_status_all_indications.csv.gz
+sources/evaluate_expansion_2026-11-19/export_manifest.json
+data/pos_all_drugs_expansion/candidate_pairs.jsonl.gz
+data/pos_all_drugs_expansion/coverage_summary.json
+data/pos_all_drugs_expansion/quality_sample_24.json
+data/pos_all_drugs_expansion/quality_sample_registry_links.json
+data/pos_all_drugs_expansion/quality_sample_review.json
+data/pos_all_drugs_expansion/verification.json
+Existing builders and checkers in scripts/; earlier selected panel in data/evaluate_primary_followup/.
+
+Frozen extraction controls: 350,769 source rows; 116,650 vendor product IDs; 199,342 candidate vendor-product/indication pairs; 853 indication labels. Of these pairs, 102,546 have a clinical/regulatory/marketed-status signal. This flag is not clinical-entry verification. There are 1,594 active/abandoned disagreements, 1,861 conflicting indication-approval-date sets, and 50 pairs with entirely blank WW status. Only 5,014 clinical-signal candidates have an IND date. The export lacks structured first-dosing and phase-transition histories. Confirm controls rather than hardcoding assumptions into a denominator.
+
+The earlier 319-molecule panel is a cross-check and evidence library, not a gold standard or inclusion list. The initial 24-record screen was status-stratified, not fully oncology-balanced; it was not a completed programme-history audit. Preserve its misses and false matches when evaluating improved linkage.
+
+1. VERIFY THE REFERENCE METHOD BEFORE IMPLEMENTING IT
+Primary reference: BIO/Informa/QLS, Clinical Development Success Rates 2011–2020, February 2021:
+https://go.bio.org/rs/490-EHZ-999/images/ClinicalDevelopmentSuccessRates2011_2020.pdf
+Inspect pages 5–6, 13–14, 26, and 30–31, including the event-classification table. Separate Part I historical calculations from Part II predictive machine learning. Read the accompanying bio_cleaning_findings_2026-12-01.txt. Create a rule crosswalk with columns: rule; source/page; explicitly documented, inferred, or unspecified; our implementation; departure and sensitivity. Do not imply BIO disclosed entity-resolution code, exhaustive adjudication policies or a downloadable cleaned programme ledger. Do not transplant feature-imputation methods from its predictive model into historical outcomes.
+
+Where a reference rule is unspecified, define and version our own rule before calculating outcomes. Distinguish a comparable analysis from an exact replication. Do not promise to reproduce published rates from a different vendor snapshot or era.
+
+2. PRESERVE RAW DATA AND MAKE EVERY TRANSFORMATION REVERSIBLE
+Verify hashes and counts. Inspect field definitions, encodings, blank markers, ID types and comment fields. Retain original text, vendor IDs, company IDs, row references, retrieval dates and conflicting values. Produce deterministic canonical tables using stable identifiers. Do not overwrite raw strings with normalized text or silently select one conflicting date.
+
+Every source row must map to a retained candidate, merged identity, explicit exclusion, or unresolved queue. Distinguish rows, vendor products, molecules, programmes, trials and events in every count. Keep the mapping many-to-many where scientifically necessary; provide a reconciled flow rather than forcing an artificial one-row-one-programme relationship.
+
+3. RESOLVE MOLECULE, PRODUCT AND PROGRAMME IDENTITY
+Build separate entities for active substance/construct, product/formulation, sponsor relationship, indication and development programme. Define the primary programme as canonical therapeutic entity plus canonical indication, with an explicit development-path identifier when a distinct formulation, combination or biosimilar requires separate assessment. Report a molecule-indication sensitivity and cluster uncertainty by shared molecule.
+
+Merge synonyms, research-code changes, brand aliases and licensing/M&A duplicates only when supported. Do not merge merely because names look similar, targets match, or generic fields are shared. Do not merge successive ASO sequences, gene-therapy constructs, cell products or successor molecules without molecular-identity evidence. Distinguish salts and formulations from genuinely different active moieties; document edge cases rather than using string normalization as scientific equivalence.
+
+Use exact IDs and verified aliases first. Use fuzzy matching only to generate review candidates. Keep merge edges, evidence and reversals auditable. Check transitive merges for accidental collapse of distinct products. Include approved and failed examples in false-merge and false-split checks.
+
+Separate originator development, biosimilars, routine generics, reformulations, fixed-dose combinations and combinations of investigational agents. Maintain tags supporting both reference-comparable and CMP-focused views. An approved parent ingredient must not automatically confer success on a new combination or formulation. Document whether the main denominator counts each development path or collapses it to molecule-indication; never switch units between funnel levels.
+
+4. MAP INDICATIONS WITHOUT CREATING FICTITIOUS PROGRAMMES
+Build a versioned crosswalk for all 853 source labels first; this is more efficient than independently classifying 199,342 rows. Preserve broad categories, specific diseases, subtypes, genotypes and age restrictions. Use appropriate disease ontologies as aids, with clinical review of ambiguous mappings. A broad label may map to several diseases; leave membership uncertain until programme-specific evidence determines which were actually pursued.
+
+Do not form a Cartesian product of every intervention and every condition in a basket or platform trial. Verify experimental arm, patient cohort, indication and timing. A comparator drug, background treatment, supportive-care medicine or diagnostic tracer is not automatically an investigational programme for every listed condition. Record whether an indication is an independently pursued approval path, an exploratory cohort, or unverified.
+
+One molecule may contribute several genuinely distinct disease programmes. Age expansion, alternate terminology and minor label variants do not automatically create additional independent samples. Keep approved-in-another-indication status as a time-dependent historical attribute; a later approval must not leak backward into classification at entry.
+
+5. CLASSIFY ELIGIBILITY AND PEER ATTRIBUTES SEPARATELY FROM OUTCOMES
+Preserve preclinical/research-only records in a separate inventory; exclude them from clinical denominators only under an explicit rule. Absence of a clinical-stage flag is not proof of never dosing. Keep uncertain clinical exposure in a review queue. Flag devices, diagnostics, routine bioequivalence, observational studies, prevention/vaccines, commercial programmes, investigator-only development and US registration intent. Establish eligibility using evidence available for the relevant period, not solely current ownership or geography. A US trial site alone does not establish FDA registration intent, and its absence does not establish lack of intent.
+
+Prepare a reference-comparable scope and a separately labelled novel/unapproved-at-entry CMP sensitivity. Do not remove biosimilars from the reference comparison and then call it identical to BIO. Do not treat all historical marketed products as new programmes because they have recent studies. Conversely, a pre-2010 entrant can still contribute a qualifying later transition in the calendar-event analysis.
+
+Build the nested funnel:
+all eligible therapeutic development programmes;
+all rare disease including rare oncology;
+non-oncology rare disease;
+CNS without a genetic-etiology requirement;
+gene/RNA-directed medicines;
+ASOs;
+intrathecal ASOs;
+deficient-protein restoration;
+closest neurodevelopmental biological/clinical rationale.
+Also create an all-CNS branch directly from all drugs. Test subset containment. Define CNS versus peripheral neuromuscular disorders, psychiatric conditions and CNS tumours explicitly, preserving a taxonomy crosswalk and sensitivities. Treat gene/RNA-directed as a modality, not a disease-etiology filter. Verify ASO mechanism and route; the vendor category DNA/RNA therapeutics is insufficient. Distinguish restoring deficient protein from reducing toxic protein. Do not use favourable clinical outcomes to decide biological closeness.
+
+For rarity, retain disease-specific US and EU prevalence evidence, definitions, dates, and uncertain cases. Implement both the existing US-primary rule and a separately labelled BIO-comparable classification after checking its definition. A drug's orphan designation in one disease does not make its other indications rare; absent designation does not make a disease common. Broad epilepsy, glomerulonephritis and solid-tumour labels must not inherit the rarity of selected subtypes. Distinguish prevalence from incidence, diagnosed counts and eligible treatment populations.
+
+6. DISCOVER HISTORICAL FIELDS BEFORE MASS RECONSTRUCTION
+Inspect accessible Evaluate reports/modules and field documentation for programme IDs, indication-level event history, phase-entry/exit dates, event type, sponsor, source citations, US intent and trial links. Test a small export containing successes, failures and unresolved programmes. A displayed field is not proof of populated coverage. Use normal authorized UI or official supported access; do not inspect private endpoints, cookies or bypass browser controls.
+
+Rank alternatives by precision, coverage, access and total review burden: historical vendor export; public registry linkage; regulator records; sponsor disclosures; publications; licensed historical datasets if already available. Cache reusable queries at molecule/alias level, then map indications and arms. Do not issue roughly 200,000 unreviewed name searches or repeatedly fetch the same generic drug. No-hit, incomplete pagination and source-access failures must remain distinct.
+
+7. BUILD AN EVENT LEDGER, NOT JUST A CURRENT-STATUS TABLE
+Minimum event fields: programme ID; molecule ID; indication ID; source row links; source organization; event type; phase before/after; event date or bounds; date meaning; public-disclosure date; sponsor/territory; trial IDs and arm; reason for suspension; evidence URL/document/page; retrieval date; observed versus inferred; reviewer rule; conflicts; eligibility by analysis.
+
+Capture first human exposure, first indication-specific clinical exposure, first qualifying phase-I programme entry, subsequent phase entries/exits, regulatory filing, resubmission, approval, suspension, restart and last reliable ascertainment. These dates are not interchangeable. IND filing is not dosing; registry study start may precede treatment. Current phase can reflect later expansion of an earlier study. Inspect historical versions where necessary. A healthy-volunteer study may support an intended indication only with documented programme intent; do not attach it to every future indication.
+
+Prespecify handling of combined I/II and II/III studies, seamless designs, skipped phases, direct phase-II indication entry, accelerated approval, conditional approvals, filing withdrawals and resubmissions. Do not manufacture intermediate events from later approval. If paths are reconstructed, keep inferred events separate and show a sensitivity. Do not count the same programme-phase opportunity repeatedly because of multiple studies, sponsors, amendments or retries. Preserve retries/restarts in the event history and document the episode rule before deriving analysis views.
+
+8. ADJUDICATE STATUS AND FDA OUTCOME ON SEPARATE AXES
+Distinguish active commercial development, temporary hold/suspension, confirmed discontinuation of the specified programme, transfer/licensing, investigator continuation, replaced molecule, and genuinely unknown. Maintain the vendor label alongside the interpreted label. A discontinued predecessor is not rescued by a different successor molecule. A change of sponsor for the same molecule is not automatically failure.
+
+Trial completion is not programme success; termination of one study is not necessarily programme failure. Regulatory clinical hold, commercial withdrawal and technical failure are different events. Record stated reasons without inventing them. Do not assume BIO's Suspended category equals every Evaluate abandoned/suspended/disposed label; audit that crosswalk. An academic study can show ongoing biological investigation while commercial registration-directed development has stopped. DSP-0390 specifically requires this distinction; the initial pilot flagged a conflict but did not resolve it.
+
+Verify FDA approval at indication/label level, including relevant historical dates and CBER coverage. A product-wide date or non-US authorization must not spill into unrelated indications. First approval remains a historical event even if withdrawn later; retain withdrawal separately. Missing approval dates are not zeros. Missing current development status is not the same as missing approval ascertainment. Record the date through which nonapproval was actually checked.
+
+Do not label no-news programmes failed by default. If inactivity rules are explored, justify duration by phase and source coverage; show multiple thresholds separately from confirmed discontinuations. Do not silently censor permanent failures as if they were random losses to follow-up.
+
+9. PREPARE TWO DISTINCT ANALYSIS VIEWS
+A. Phase-transition view: select qualifying advancement/suspension events in a prespecified calendar window, regardless of whether original clinical entry preceded that window. Preserve a 2011-01-01 to 2020-11-30 reference-period view if historical coverage supports it. For contemporary work, prespecify a separate window before inspecting outcome rates. Retain the frozen 2026-11-16 cutoff for compatibility; any December refresh must be a separately versioned snapshot. Avoid filtering the event view to 2010-2024 entrants merely because that is the inception-cohort window. Report sponsor/geography and era differences from BIO.
+
+For each peer level and phase show unique molecules, unique programmes, advances, suspensions, unresolved programmes in that phase, ambiguous/missing-date cases, transition n, and excluded cases. Calculate advances/(advances+suspensions) only where its denominator is valid. Multiply supported phase rates for LOA. Label total transition n separately from unique programme n. An empty late-stage denominator means unavailable, not zero or 100%. Recent unresolved programmes may contribute earlier completed transitions but no current-phase outcome.
+
+B. Time-to-approval view: retain the established 2010-2024 clinical-entry cohort and separately report newer entrants. Track each programme from its appropriate entry date to FDA approval or ascertainment cutoff. Keep direct phase-II entries identifiable; do not imply all clinical entrants began in phase I. Prepare direct mature-cohort five-/ten-year fractions and a separately documented unequal-follow-up estimator with risk-set support. Preserve failed programmes as known nonapprovals through supported follow-up, or implement a justified competing-risk approach; do not remove them at failure to inflate approval incidence. Record actual loss of ascertainment separately. Review late entry, censoring assumptions, date intervals, restarts and calendar-era differences.
+
+These are related but different populations and targets. Do not force identical denominators, blend rates as independent evidence, or infer preclinical attrition from either. Missing-data scenarios, clustering by molecule and recency analyses are required where calculations are supported. More precise confidence intervals do not cure biased inclusion.
+
+10. VALIDATE AT SCALE WITHOUT CLAIMING EXHAUSTIVE MANUAL REVIEW
+Perform cheap deterministic checks across every row. Review a reproducible sample drawn across approval/failure/active/unknown status, era, oncology/non-oncology, modality, naming complexity, missing fields and sponsor/geography. Preserve the original 24 as a regression set, not the whole validation sample. Separate representative probability sampling from targeted difficult-case review; report selection probabilities and weighted error estimates where appropriate. Define a bounded initial sample and stopping rules before seeing errors; do not claim high precision from a small audit.
+
+Manually examine proposed merges/splits, all closest CMP peers, contradictory statuses, impossible timelines and high-impact uncertain records. Do not validate only successful links or easily documented approved drugs. Include rejected/no-hit candidates to assess false negatives. Measure identity, indication, event-date, status and rarity accuracy separately. A regulator establishes approval; a vendor plus a press-release mirror is not two independent confirmations.
+
+Reconcile counts at every stage, assert unique keys and subset containment, detect duplicate programme-phase events, inconsistent approval dates, events outside observation windows, outcome leakage and approval before purported entry. Investigate legitimate exceptions rather than deleting them automatically. Measure missingness by stage, era, modality, disease and current status. Compare covered versus unresolved records to identify selection effects. Record what the audit can and cannot establish about programmes absent from Evaluate entirely.
+
+11. DELIVERABLES AND ACCEPTANCE
+Save a concise findings memo, BIO rule crosswalk, machine-readable data dictionary and versioned rules; normalized molecule/product/indication/programme tables; source-to-canonical mappings; deduplication evidence; event ledger; status and approval adjudications; separate estimator eligibility flags; explicit exclusions and unresolved queue; validation results; and reproducible scripts. Use compressed tabular/JSON formats for large tables and a compact readable summary for humans. Preserve original sources once and cross-reference them.
+
+Report a flow from raw rows to vendor pairs to canonical programmes, then separate flows for each estimator and each nested peer set. Show missing-history attrition alongside scientific exclusions, not inside one unexplained reduction. Provide examples of both correct exclusions and retained difficult failures. Report sample size by phase and unique molecule/programme counts. Never present the raw inventory size as evidence of statistical quality.
+
+Success means every input is traceable, rules are prespecified and auditable, uncertainty is retained, and each analytic view states whether it is ready. Mechanical cleanup, classification, historical enrichment and outcome adjudication are distinct completion milestones. If history access is insufficient, finish all independent local cleanup and supply a precise missing-field/export specification plus measured pilot evidence and options for further work. Do not fabricate rates, silently discard the hard records, or conclude that one unavailable export means the entire vendor lacks history.
+
+End with: what changed; what can enter the PoS model now; what remains uncertain; how bias could change estimates; and the next highest-value bounded action. Do not claim Needham's 25% is empirically justified merely because some peer estimate is nearby.

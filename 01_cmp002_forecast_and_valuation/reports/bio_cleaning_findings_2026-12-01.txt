@@ -1,0 +1,8 @@
+BIO reference-method check | 1 December 2026
+Source: https://go.bio.org/rs/490-EHZ-999/images/ClinicalDevelopmentSuccessRates2011_2020.pdf
+
+Documented: Part I uses curated Biomedtracker events via Pharmapremia, not an unrestricted product catalogue. It covers company-sponsored FDA-registration development; excludes investigator-sponsored studies and combinations with other investigational drugs (p5). Drug-indication paths include lead and non-lead programmes. Generics are excluded, biosimilars included (p30). Events span January 2011–November 2020; advancement/suspension histories come from dated disclosures and company communication (pp30–31). Its rare comparison excludes oncology and accepts US or EU prevalence criteria (p13). Improved capture of failed transitions partly explains differences from the previous report (p26).
+
+Not established by the published methods: an executable deduplication pipeline, exhaustive alias/indication mapping, universal inactivity threshold, complete treatment of restarts, or independent audit error rates. Part II feature imputation does not authorize imputing historical approvals or failures.
+
+Our implementation implication: separate catalogue cleanup from event reconstruction. Maintain a reference-comparable scope and a CMP-focused sensitivity. Current status alone cannot reproduce this design. The companion prompt specifies proposed rules rather than attributing undocumented choices to BIO.
