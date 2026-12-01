@@ -1,0 +1,52 @@
+{
+  "execution_date": "2026-12-01",
+  "source_snapshot": "2026-11-19",
+  "analysis_cutoff": "2026-11-16",
+  "source_date_observations": 93310,
+  "distinct_scoped_vendor_date_claims": 29377,
+  "repeated_observations_grouped": 63933,
+  "claims_by_field": {
+    "FDA Approval Date (Indication)": 16382,
+    "FDA Approval Date": 10170,
+    "US IND Filing Date": 2825
+  },
+  "claims_by_temporal_class": {
+    "past_vendor_claim_unverified": 29339,
+    "future_at_snapshot": 34,
+    "undated_or_unparsed": 4
+  },
+  "product_claims_displayed_on_multiple_indications": 5292,
+  "primary_review_annotations_reconciled": [
+    {
+      "claim_id": "EVCLAIM-f5f26c2f0c7f3c86daa0",
+      "candidate_pair_id": "EV-1022-8e25357258ac",
+      "review": "date_corroborated_but_label_requires_genotype_refinement"
+    },
+    {
+      "claim_id": "EVCLAIM-0522c2758c29c7ca419b",
+      "candidate_pair_id": "EV-1219-4ae9c2f23f80",
+      "review": "reject_vendor_date_as_proof_of_this_indication_approval"
+    },
+    {
+      "claim_id": "EVCLAIM-1daadb1cad517079ae02",
+      "candidate_pair_id": "EV-1418-51dedc8f6b43",
+      "review": "indication_approval_date_corroborated"
+    }
+  ],
+  "status_conflict_candidates": 1594,
+  "status_conflict_patterns": {
+    "same_company_different_listing_disagreement": 8,
+    "different_company_dispositions": 1586
+  },
+  "accepted_phase_transitions": 0,
+  "new_outcome_classifications": 0,
+  "new_pos_estimate": null,
+  "all_source_observations_reconciled": true,
+  "all_prior_candidates_preserved": 199342,
+  "interpretation": "Distinct claims are neither independent evidence nor eligible programme/event denominators. Product scope remains product scope.",
+  "input_sha256": {
+    "date_observations.jsonl.gz": "edd413cf4d33964de7851d2646517fd36fae46923aab4d330749015188eaeb1e",
+    "candidate_programmes.jsonl.gz": "e8a9ee77d3dc22e955cb8407777f08fc416c6dcc62e3919c372d98d389eb12e8",
+    "bounded_source_adjudications.json": "02d13e30e46d66f494e811158db4987a94426105c0bc5c06e6107f10dda53a18"
+  }
+}

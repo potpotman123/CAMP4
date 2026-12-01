@@ -1,0 +1,58 @@
+Evaluate history access and second cleaning pass — 1 December 2026
+
+Outcome
+The logged-in account did not expose a complete export of historical phase transitions in the routes inspected. Clinical Trials Analysis opens a page stating that it is an add-on. Development Risk / Timelines opens an Evaluate Omnium upgrade page. This is an account-access finding, not evidence that Evaluate has no historical data or that an upgrade necessarily provides a suitable export.
+
+Accessible Products report fields include current indication status, product-level Termination Date, product and indication comments, indication NDA receipt and FDA approval dates, routes, research codes, reference brand, technology/subtype, and Orphanet indication-profile codes. No structured first-dosing or phase-entry/exit history was found in the expanded Products field catalogue. Event Analyzer (Products) offers event types, notes and source links alongside price-movement fields; its completeness as a development-history source has not been demonstrated. Predictive timelines must not be mistaken for observed historical transitions.
+
+The important Termination Date definition
+The displayed definition covers product withdrawal/disposal for marketed products and suspension/abandonment/disposal for R&D products. It is populated from disclosed information; assumed abandonment does not receive a termination date. If only a period is disclosed, the last day of that period is used. Consequently, a populated date need not mean molecule-indication failure, and an apparently exact day may be an end-of-period convention. A blank is not evidence of continuing development. Company/product scope and source citations must be reconciled before using this field.
+
+Completed pilot
+The 20-field report was exported successfully: 184 CSV rows, nine vendor products and all 59 matching candidate pairs from the November inventory. Products: Spinraza, BIIB078, GTX-102 (UTPH; apazunersen), Zorevunersen sodium, DSP-0390, Sogroya, Photofrin, FYB206 and Ramorelix. BIIB078 was added as an explicit discontinuation control; GTX-102 was retained to distinguish a negative trial result from programme termination. This is a purposive coverage pilot, not a probability sample.
+
+The user helped select Spinraza after initial search/import difficulties. Subsequent selection worked using native keyboard entry, allowing suggestions to appear, selecting the matching item, then Add Item. CSV download through the ordinary UI succeeded. The earlier apparent zero-match problem was not evidence that products were missing. No existing saved report was changed, and no subscription upgrade or vendor outreach was undertaken.
+
+Measured coverage: routes for 7/9 products; technology subtypes for 9/9; termination dates for 2/9 (seven distinct company/product listing claims); product comments for 5/9. Indication comments cover 55/59 pairs; Orphanet codes 29/59; NDA receipt and FDA-date fields each 34/59, including future and unverified values. There are 159 indication-bearing rows and 25 ancillary rows without an indication. Those ancillary subtype/route rows remain at product scope; they were not filled down into imagined programme events.
+
+The export identifies four products as ASOs but supplies an intrathecal route for only three. GTX-102 lacks a populated route in this report. Missing route is unknown, not a negative eligibility filter. FYB206 has Keytruda as its reference brand, useful for a biosimilar identity review; this is not an instruction to exclude it from a BIO-comparable cohort. Orphanet codes are mapping leads, not proof that a broad indication meets US/EU rarity thresholds.
+
+Concrete cleaning lessons from the exported vendor text (not independent clinical verification):
+- BIIB078 has a 2022-03-27 termination date and a March 2022 indication note describing Phase I discontinuation. This is a dated vendor lead, not a complete transition history.
+- Photofrin's Johnson & Johnson listing has a 1997-12-31 termination date and a comment that worldwide rights were sold. Other Photofrin listings continue. This must not become a molecule failure; the year-end day also fits Evaluate's partial-date convention.
+- Ramorelix is labelled assumed abandoned because it was absent from a 2001 presentation, with no termination date. This identifies the vendor's inference; it does not independently resolve the programme outcome or date.
+- DSP-0390 combines assumed-abandoned listings with ongoing trial comments. Programme versus investigator-trial scope and sponsor history remain unresolved.
+- GTX-102's comment reports missed Phase III primary endpoints. A negative trial is not, by itself, proof that development of the molecule ended.
+- FYB206's notes describe a Phase III abandonment due to positive results. A simple search for 'abandoned' would reverse the apparent meaning; trial and programme events must be separated.
+- Sogroya contains a note saying assumed abandoned/not mentioned since 2021 alongside a February 2023 ongoing-Phase-III statement. Retain the inconsistency for adjudication rather than accepting the abandonment date automatically.
+
+These comments contain useful dated leads but are selective, mix territories/trials/forecasts and lack a complete sequence of observed phase changes. No full-history export or BIO denominator was obtained. The raw December source, exact field list, hash and row-level enrichment are saved separately from the frozen November candidate table.
+
+Completed local cleaning
+The original 350,769 source rows and all 199,342 candidate pairs remain preserved. The new claim layer groups 93,310 date observations into 29,377 distinct scope/date/field claims, retaining all original observation IDs, source rows, company/listing IDs and comment variants. The 63,933 grouped repetitions are not deleted source evidence.
+
+Distinct claims comprise 16,382 indication FDA-date claims, 10,170 product FDA-date claims and 2,825 product IND-filing-date claims. These counts include unverified claims and occasional comment-only records; they are not approval or programme counts. There are 34 distinct future-at-snapshot claims, corresponding to the repeated future-date observations identified in the first release. Four claims lack a parsed date. Dates on or before the cutoff remain unverified unless a separate primary-source annotation establishes otherwise.
+
+5,292 product-level date claims are displayed on more than one candidate indication. Product approval cannot be inherited as approval of each indication. Likewise, IND filing is not first dosing. The earlier FDA checks are now attached to the matching claims: Sogroya adult GHD corroborated; Gleevec MDS/MPD requires PDGFR-specific scope; Photofrin cervical dysplasia rejects the vendor date as proof of that indication. None supplies a complete development history or a denominator.
+
+The 1,594 active/abandoned flags were decomposed using company and listing IDs. In 1,586, the active and abandoned signals occur under different company names. Eight have overlap at company-name level but different listing IDs; none of this flagged set has an active/abandoned contradiction within the same listing ID. Different-company signals could reflect transfer, retained rights, relaunch, formulation differences or stale coverage; the catalogue alone cannot select among those explanations. Company-name overlap also does not establish identical historical ownership.
+
+Examples from the source snapshot:
+- TAK-243 / solid tumours: Takeda abandoned Phase I; Ligand Phase I.
+- Sepantronium bromide / NHL: Astellas abandoned Phase II; Cothera Phase II.
+- JMKX002992 / prostate cancer: Jiangxi Jiminkexin has separate Phase I and abandoned-Phase-I listings.
+- PM1022 / solid tumours: BioNTech has separate Phase II and abandoned-Phase-II listings.
+These are vendor catalogue examples, not newly verified current programme outcomes. The status-disagreement file preserves every supporting listing for review.
+
+What can enter the analysis
+The new grouping, provenance, scope warnings and conflict classifications can enter the cleaning process. They cannot yet enter a PoS numerator or denominator. No new phase transitions, failed-programme assignments or PoS rates were imputed. The prior 319-molecule selected panel is unchanged and remains a separate evidence library.
+
+Required history export, if available
+Request or select a long-form, one-event-per-row table with stable molecule and programme IDs; exact indication/population; sponsor and rights holder at the time; geography/FDA-development intent; event type; phase before and after; observed event date and date precision; disclosed versus estimated status; discontinuation reason and programme versus single-trial scope; trial identifiers; source citation and source date; and restart/re-entry links. Include unsuccessful, suspended, discontinued and unresolved programmes, not only launches or forecast catalysts. This is an export specification, not a message sent to Evaluate.
+
+Next decision
+The accessible-field pilot is complete and supports expansion of comments, route/subtype, reference-brand and indication mappings for cleaning. That would improve adjudication inputs, but would not itself deliver a complete all-drugs history. Historical-event access still needs to be established through a suitable curated source or a separately scoped registry/disclosure reconstruction. Do not launch hundreds of thousands of public-source queries as a substitute without a coverage/cost pilot and scope agreement. The current account's upgrade pages do not prove that an upgraded export would meet our specification; confirm its event coverage and export format before spending money.
+
+Reproduction and audit
+Run scripts/normalize_evaluate_history_claims.py, scripts/verify_evaluate_history_claims.py and scripts/profile_evaluate_history_pilot.py. Outputs: data/evaluate_history_claims_2026-12-01/. Original pilot CSV and access/export metadata: sources/evaluate_history_pilot_2026-12-01/. The verification checks exact-once preservation of source observations, field/date/comment/scope consistency, all flagged candidates, unchanged input hashes and absence of imputed events. The pilot profile verifies all nine IDs and all 59 baseline pairs. These are mechanical checks, not independent clinical validation.
+Source snapshot: 19 November 2026. Frozen analysis cutoff: 16 November 2026. Browser access observations: 1 December 2026. Keep any December vendor export separate and review event dates before combining with the frozen cohort.

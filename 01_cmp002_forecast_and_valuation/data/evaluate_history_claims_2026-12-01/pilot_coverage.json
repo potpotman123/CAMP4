@@ -1,0 +1,53 @@
+{
+  "source_date": "2026-12-01",
+  "rows": 184,
+  "products": 9,
+  "indication_rows": 159,
+  "ancillary_rows_without_indication": 25,
+  "unique_candidate_pairs": 59,
+  "matched_to_november_candidates": 59,
+  "unmatched_pairs": 0,
+  "product_coverage_n_of_9": {
+    "Product": 9,
+    "Generic Name": 7,
+    "Research Codes": 8,
+    "Product Comment": 5,
+    "Routes of Admin. (Detailed) Level 1": 7,
+    "Routes of Admin. (Detailed) Level 2": 7,
+    "Therapy Type": 9,
+    "Reference Brand": 1,
+    "Technology": 9,
+    "Technology Subtype Classifications": 9
+  },
+  "pair_coverage_n_of_59": {
+    "Indication Comment": 55,
+    "WW Indication Status (Current)": 59,
+    "USA Indication Status (Current)": 57,
+    "NDA Received Date (Indication)": 34,
+    "FDA Approval Date (Indication)": 34,
+    "Orphanet Code": 29
+  },
+  "products_with_termination_date": 2,
+  "distinct_company_product_termination_claims": 7,
+  "vendor_aso_products": 4,
+  "vendor_intrathecal_products": 3,
+  "vendor_aso_products_missing_route": [
+    [
+      "GTX-102 (UTPH)"
+    ]
+  ],
+  "new_accepted_phase_events": 0,
+  "new_pos_calculation": null,
+  "structured_phase_entry_exit_history_columns": [],
+  "checks": [
+    "All nine expected product IDs present",
+    "Every one of the 59 baseline candidate pairs matched",
+    "Ancillary rows retained at product scope; no indication fill-down",
+    "December source does not overwrite November candidates"
+  ],
+  "limitations": [
+    "Purposive coverage pilot; not a representative missingness estimate",
+    "Narrative histories are incomplete and mix forecasts, trial events and assumptions",
+    "No phase-transition denominator established"
+  ]
+}

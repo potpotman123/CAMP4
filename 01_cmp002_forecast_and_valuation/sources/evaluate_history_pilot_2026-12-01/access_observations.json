@@ -1,0 +1,59 @@
+{
+  "observed_on": "2026-12-01",
+  "access": "Logged-in Evaluate via normal Chrome UI; no private endpoints or upgrades.",
+  "routes": [
+    {
+      "route": "Browse Data > Clinical Trials > Clinical Trials Analysis",
+      "url": "https://app.evaluate.com/ux/WebReport/tabbedsummarypage.aspx?entityType=Company&compId=0&lType=modData&tabId=1007",
+      "observed_result": "Clinical Trials Overview; described as an add-on to the subscription; analysis not available in inspected view."
+    },
+    {
+      "route": "Development Risk > Timelines",
+      "url": "https://app.evaluate.com/ux/WebReport/tabbedsummarypage.aspx?lType=modData&itemId=&compId=0&reportingCurrency=&sceName=&showTabs=5019&isOmnium=true",
+      "observed_result": "Evaluate Omnium Development Risk introduction; described as a subscription upgrade."
+    },
+    {
+      "route": "Create Report > Products > Expand All",
+      "observed_result": "Current status, regulatory dates, termination, comments and identity/classification fields available; no structured phase-entry/exit ledger found."
+    },
+    {
+      "route": "Create Report > News & Events > Event Analyzer (Products)",
+      "observed_result": "Event types, notes and source links alongside financial market effects; completeness as a clinical transition ledger not tested."
+    }
+  ],
+  "termination_field_definition_paraphrase": {
+    "scope": "Product; company disclosures",
+    "includes": [
+      "marketed-product withdrawal/disposal",
+      "R&D suspension/abandonment/disposal"
+    ],
+    "assumed_abandonment_has_date": false,
+    "partial_date_convention": "Last day of reported month/quarter/period when exact day unavailable.",
+    "cannot_infer": "Molecule-indication failure, exact-day precision or ongoing activity from blank date."
+  },
+  "pilot_fields": [
+    "Company",
+    "Product",
+    "Generic Name",
+    "Mechanism of Action",
+    "Research Codes",
+    "Termination Date",
+    "Product Comment",
+    "Indication",
+    "Indication Comment",
+    "WW Indication Status (Current)",
+    "USA Indication Status (Current)",
+    "NDA Received Date (Indication)",
+    "FDA Approval Date (Indication)",
+    "Routes of Admin. (Detailed)",
+    "Therapy Type",
+    "Product Status",
+    "Reference Brand",
+    "Orphanet Code (Indication Profiles)",
+    "Technology",
+    "Technology Subtype Classifications"
+  ],
+  "pilot_status": "Complete: nine selected products, 184 CSV rows, 59 candidate pairs. Search resolved with native keyboard input, waiting for suggestions, selecting the match and Add Item.",
+  "capture_limit": "UI observations establish access and field presence, not completeness or accuracy of values.",
+  "pilot_file": "pilot_products.csv"
+}
