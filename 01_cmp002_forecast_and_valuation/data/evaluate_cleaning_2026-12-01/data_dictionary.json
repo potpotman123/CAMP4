@@ -1,0 +1,59 @@
+{
+  "source_row_map.jsonl.gz": {
+    "unit": "original CSV data row (first data row = 2)",
+    "key": "source_row",
+    "meaning": "Reversible source mapping including product listing, company, candidate and indication. Source unchanged."
+  },
+  "vendor_products.jsonl.gz": {
+    "unit": "vendor unique-product ID",
+    "key": "product_id",
+    "meaning": "Alias/company/technology catalogue; canonical molecule null until adjudication."
+  },
+  "indication_crosswalk.json": {
+    "unit": "original indication label",
+    "key": "indication_id",
+    "meaning": "853 labels, draft clinical taxonomy, rarity and ontology IDs left unknown. False CNS for explicit peripheral/psychiatric/oncology groups is a scope rule, not biological absence."
+  },
+  "candidate_programmes.jsonl.gz": {
+    "unit": "vendor product x source indication label",
+    "key": "candidate_pair_id",
+    "meaning": "All candidates retained with review lanes. Not canonical programmes. Null=unknown, false readiness=not eligible for calculation yet, not failed drug."
+  },
+  "alias_review_groups.jsonl.gz": {
+    "unit": "exact normalized alias shared by distinct IDs",
+    "key": "group_id",
+    "meaning": "Potential duplicate/formulation family; no merge authorization."
+  },
+  "date_observations.jsonl.gz": {
+    "unit": "source row x date field with date or comment",
+    "key": "observation_id",
+    "meaning": "Vendor claims including comments; do not count repeated claims as independent events. Product dates may repeat across indications."
+  },
+  "accepted_event_ledger.jsonl.gz": {
+    "unit": "independently adjudicated programme event",
+    "key": "event_id",
+    "meaning": "Empty at this milestone. No phase events inferred."
+  },
+  "review_queue.jsonl.gz": {
+    "unit": "candidate",
+    "key": "candidate_pair_id",
+    "meaning": "Reasons overlap; lane is exclusive. Missing history separate from scientific exclusion."
+  },
+  "date_review_queue.jsonl.gz": {
+    "unit": "date observation requiring review",
+    "key": "observation_id",
+    "meaning": "Comment qualification, missing date, future or invalid date; not evidence of failure."
+  },
+  "status_crosswalk.json": {
+    "unit": "distinct WW or USA vendor status string",
+    "meaning": "Company disposition separated from stage. Mapping is syntactic; not adjudicated programme outcomes."
+  },
+  "validation_sample_40.json": {
+    "unit": "sampled candidate",
+    "meaning": "Five status-evidence groups x oncology signal; four deterministic hash draws each. Weighted review possible only after adjudication. No history error estimate yet."
+  },
+  "missingness_by_stratum.json": {
+    "unit": "dimension and group",
+    "meaning": "Overlapping descriptive coverage summaries; not exclusions or approval denominators."
+  }
+}

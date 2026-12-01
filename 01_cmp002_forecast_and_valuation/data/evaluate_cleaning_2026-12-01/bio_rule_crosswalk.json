@@ -1,0 +1,119 @@
+[
+  {
+    "rule": "Sample unit",
+    "source_pages": "30",
+    "documentation": "explicit",
+    "reference_method": "Drug-indication development paths; lead and nonlead",
+    "our_implementation": "Candidate vendor pairs retained until programme identity verified",
+    "departure_or_sensitivity": "Vendor product ID is not assumed molecule ID",
+    "source_url": "https://go.bio.org/rs/490-EHZ-999/images/ClinicalDevelopmentSuccessRates2011_2020.pdf"
+  },
+  {
+    "rule": "Registration scope",
+    "source_pages": "5-6",
+    "documentation": "explicit",
+    "reference_method": "Company-sponsored FDA-registration development",
+    "our_implementation": "Separate FDA intent and sponsor fields; unknown until evidence",
+    "departure_or_sensitivity": "WW inventory is broader; current US nondevelopment is not historical exclusion",
+    "source_url": "https://go.bio.org/rs/490-EHZ-999/images/ClinicalDevelopmentSuccessRates2011_2020.pdf"
+  },
+  {
+    "rule": "Investigator studies",
+    "source_pages": "5",
+    "documentation": "explicit",
+    "reference_method": "Investigator-sponsored studies excluded",
+    "our_implementation": "Separate academic continuation from company programme status",
+    "departure_or_sensitivity": "Do not rescue commercially abandoned drug based only on investigator trial",
+    "source_url": "https://go.bio.org/rs/490-EHZ-999/images/ClinicalDevelopmentSuccessRates2011_2020.pdf"
+  },
+  {
+    "rule": "Combinations",
+    "source_pages": "5",
+    "documentation": "explicit",
+    "reference_method": "Combinations with other investigational drugs excluded",
+    "our_implementation": "Combination ingredients/path tagged for review",
+    "departure_or_sensitivity": "Fixed-dose products and combinations of approved drugs require explicit path rule",
+    "source_url": "https://go.bio.org/rs/490-EHZ-999/images/ClinicalDevelopmentSuccessRates2011_2020.pdf"
+  },
+  {
+    "rule": "Generics/biosimilars",
+    "source_pages": "30",
+    "documentation": "explicit",
+    "reference_method": "Generics excluded; biosimilars included",
+    "our_implementation": "Generic status signal routed to review; biosimilar distinction retained",
+    "departure_or_sensitivity": "CMP-novelty sensitivity may exclude biosimilars, separately labelled",
+    "source_url": "https://go.bio.org/rs/490-EHZ-999/images/ClinicalDevelopmentSuccessRates2011_2020.pdf"
+  },
+  {
+    "rule": "Event calendar",
+    "source_pages": "30-31",
+    "documentation": "explicit",
+    "reference_method": "Dated advancement/suspension during reference window",
+    "our_implementation": "Preserve 2011-01-01 to 2020-11-30 reference view",
+    "departure_or_sensitivity": "No entry-date restriction imposed on calendar-event view",
+    "source_url": "https://go.bio.org/rs/490-EHZ-999/images/ClinicalDevelopmentSuccessRates2011_2020.pdf"
+  },
+  {
+    "rule": "Outcome evidence",
+    "source_pages": "30-31",
+    "documentation": "explicit",
+    "reference_method": "Curated histories from disclosures/company communication",
+    "our_implementation": "Vendor snapshot stored as claims; observed dated events required",
+    "departure_or_sensitivity": "No unsourced phase reconstruction or no-news failure assumption",
+    "source_url": "https://go.bio.org/rs/490-EHZ-999/images/ClinicalDevelopmentSuccessRates2011_2020.pdf"
+  },
+  {
+    "rule": "Rare definition",
+    "source_pages": "13",
+    "documentation": "explicit",
+    "reference_method": "US or EU rarity threshold; reported rare comparison excludes oncology",
+    "our_implementation": "US-primary and US-or-EU classifications separate; all-rare then nononcology nested layers",
+    "departure_or_sensitivity": "Not all orphan drug indications rare; no broad-to-subtype propagation",
+    "source_url": "https://go.bio.org/rs/490-EHZ-999/images/ClinicalDevelopmentSuccessRates2011_2020.pdf"
+  },
+  {
+    "rule": "Missing failed transitions",
+    "source_pages": "26",
+    "documentation": "explicit",
+    "reference_method": "Capture of failures affects estimated rates",
+    "our_implementation": "Retain failed/unknown candidates and report missingness",
+    "departure_or_sensitivity": "Incomplete histories cannot justify restricting to well-documented successes",
+    "source_url": "https://go.bio.org/rs/490-EHZ-999/images/ClinicalDevelopmentSuccessRates2011_2020.pdf"
+  },
+  {
+    "rule": "Predictive imputation",
+    "source_pages": "Part II",
+    "documentation": "explicit_scope_distinction",
+    "reference_method": "Predictive feature imputation is separate from Part I historical calculations",
+    "our_implementation": "No imputed approvals or suspensions",
+    "departure_or_sensitivity": "No transplant of machine-learning imputation to outcome ledger",
+    "source_url": "https://go.bio.org/rs/490-EHZ-999/images/ClinicalDevelopmentSuccessRates2011_2020.pdf"
+  },
+  {
+    "rule": "Molecule deduplication",
+    "source_pages": "30-31",
+    "documentation": "unspecified_in_published_detail",
+    "reference_method": "No executable entity-resolution rules provided",
+    "our_implementation": "Exact aliases generate review groups; no fuzzy automatic merge",
+    "departure_or_sensitivity": "Our versioned identity policy, not BIO replication",
+    "source_url": "https://go.bio.org/rs/490-EHZ-999/images/ClinicalDevelopmentSuccessRates2011_2020.pdf"
+  },
+  {
+    "rule": "Restarts, retries, combined phases",
+    "source_pages": "30-31",
+    "documentation": "not_exhaustively_specified",
+    "reference_method": "Published transition categories do not resolve all edge cases",
+    "our_implementation": "Keep observed events/episodes separate; adjudicate before rates",
+    "departure_or_sensitivity": "Detailed episode policy to finalize against history pilot before calculation",
+    "source_url": "https://go.bio.org/rs/490-EHZ-999/images/ClinicalDevelopmentSuccessRates2011_2020.pdf"
+  },
+  {
+    "rule": "CNS/psychiatry/Alzheimer branch",
+    "source_pages": "7-10,27",
+    "documentation": "partly_explicit",
+    "reference_method": "Neurology and psychiatry are separate; no Alzheimer-excluded rate supplied",
+    "our_implementation": "Draft label taxonomy and separate all-CNS branch",
+    "departure_or_sensitivity": "Not a validated reproduction of BIO taxonomy; Alzheimer attribution untested",
+    "source_url": "https://go.bio.org/rs/490-EHZ-999/images/ClinicalDevelopmentSuccessRates2011_2020.pdf"
+  }
+]

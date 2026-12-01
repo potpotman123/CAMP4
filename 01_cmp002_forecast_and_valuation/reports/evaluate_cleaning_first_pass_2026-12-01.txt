@@ -1,0 +1,61 @@
+EVALUATE INVENTORY CLEANING — FIRST EXECUTED PASS
+1 December 2026 | Project 1 | Source snapshot: 19 November 2026
+
+RESULT AND RECONCILIATION
+Completed the reversible mechanical pass across all 350,769 source rows, 116,650 vendor products and 199,342 candidate vendor-product/indication pairs. All 853 source indication labels have stable IDs. Zero source rows dropped, zero byte-equivalent duplicate rows, zero automatic cross-ID molecule merges. Every row has a hash and links to its candidate, listing, company and indication. All nine verification groups passed.
+
+The mutually exclusive review lanes are:
+100,784 clinical/market signal requiring programme history
+ 95,622 uncertain clinical exposure requiring investigation
+  1,849 diagnostic-scope review
+  1,087 generic-path review after diagnostic precedence
+These are review lanes, not final exclusions or PoS denominators. Preclinical-only status does not prove absence of historical human exposure. Failed and unknown candidates remain available.
+
+MATERIAL FINDINGS
+Future dates: 114 FDA-date observations are after the export (66 product dates, 48 indication dates). They concern 41 pairs and nine vendor products; 27 pairs have future indication dates. Dates range from December 2026 through December 2032. FYB206/oesophageal cancer, for example, is Filed with a 2027-09-30 FDA date. These are quarantined from realized historical outcomes; whether each is a forecast, placeholder or error remains unresolved.
+
+Identity: 12,403 shared-name/generic/code groups touch 39,495 products and 75,183 pairs. Groups overlap and are NOT duplicates to delete. 'Herbal extract' alone is shared across 1,022 products. Vaccine descriptors, formulations, combinations, biosimilars and originators cannot be merged on generic text. No cross-ID merge was approved.
+
+Conflicts: 1,594 active/abandoned disagreements, 2,366 candidates with multiple values in at least one date field, 50 entirely blank WW statuses. Transfer/disposal appears on 30,724 candidates and is separated from abandonment. Current US nondevelopment is not treated as proof of no historical US intent.
+
+Primary checks within the fixed sample:
+- Sogroya/adult GHD: FDA corroborates 2020-08-28 for this indication [1].
+- Gleevec/MDS: FDA corroborates 2006-10-19, specifically adult MDS/MPD associated with PDGFR rearrangements. Refine the broad MDS label [2].
+- Photofrin/cervical dysplasia: reject 1995-12-27 as evidence for this indication. FDA ties that date to esophageal cancer, and the reviewed US label does not list cervical dysplasia. This does not establish failure of the cervical programme [3,4].
+- OPB-111077/solid tumours: abandonment remains vendor-only. Registry search excerpts identified formulation and lymphoma-study leads, neither sufficient to resolve the solid-tumour programme. The primary Japanese registry page returned 403 [5].
+
+CLASSIFICATION AND VALIDATION LIMITS
+All 853 labels are preserved, but a draft CNS/psychiatry/peripheral/boundary taxonomy covers only 144; 709 others remain unreviewed. Disease rarity, exact molecule/programme identity, FDA intent, ASO mechanism, intrathecal route and restoration mechanism require evidence. No prevalence classification is claimed complete.
+Draft screens identify 12,574 CNS candidate pairs, 2,567 Alzheimer's-labelled pairs and 1,062 CNS pairs with a gene/RNA technology signal. These include legacy products and preclinical records; they are NOT peer-set n or approval denominators. They do not establish an Alzheimer's contribution to the neurology approval gap.
+The reproducible sample was fixed before inspection: four candidates per cell of five status-evidence groups x two oncology-text groups. All 40 received catalogue triage; zero received complete independent history adjudication. Selection probabilities/weights are retained. The earlier 24 linkage cases remain a regression set. Targeted primary checks do not support a population error rate.
+
+MODEL READINESS
+The source mappings, triage rules and bounded approval corrections can enter data preparation. No new all-drugs/all-rare PoS can enter valuation. The accepted analysis-event ledger is intentionally empty: two corroborated approval facts alone do not establish representative programme histories. Previous selected-panel estimates remain separate and unchanged; Needham's 25% has not been recalibrated.
+
+NEXT STEP AND REQUIRED HISTORICAL FIELDS
+Evaluate redirected to password login on 1 December; the user was asked to sign in. No history-field catalogue was inspected, and no conclusion is drawn about what the subscription contains.
+After sign-in, test a bounded export spanning success, abandonment, active and conflicting cases, including old/recent and CNS/non-CNS programmes. Required fields: stable product/programme/indication IDs; formulation/genotype scope; first exposure and indication-specific entry; dated phase advances, suspensions and restarts; date precision/disclosure date; regulatory filings/decisions/territory; sponsor history; trial and arm IDs; source citations; last reliable ascertainment. IND date is not dosing; current phase is not transition history.
+Compare populated vendor coverage with registry/regulator reconstruction before scaling. If coverage is inadequate, report pilot evidence and collection burden before bulk external work. Continue identity/disease adjudication independently where evidence permits. Do not restrict inclusion to easily documented successful drugs.
+
+REPRODUCTION
+Data: data/evaluate_cleaning_2026-12-01/
+Run from Project 1 in order:
+python3 scripts/clean_evaluate_inventory.py
+python3 scripts/record_evaluate_cleaning_review.py
+python3 scripts/verify_evaluate_cleaning.py
+Start with cleaning_summary.json, milestone_status.json, verification.json and data_dictionary.json. Large tables are compressed JSONL. Every sample note is in validation_sample_40_review.json. Bounded primary checks and BIO rule crosswalk are separate JSON files. No raw sources overwritten.
+
+PRIMARY SOURCES (retrieved 1 December 2026)
+[1] FDA Sogroya adult-GHD approval announcement, 1 September 2020:
+https://www.fda.gov/drugs/news-events-human-drugs/fda-approves-weekly-therapy-adult-growth-hormone-deficiency
+[2] FDA imatinib MDS/MPD approval record:
+https://www.accessdata.fda.gov/scripts/opdlisting/oopd/detailedIndex.cfm?cfgridkey=209105
+[3] FDA Photofrin esophageal-carcinoma approval record:
+https://www.accessdata.fda.gov/scripts/opdlisting/oopd/detailedIndex.cfm?cfgridkey=035589
+[4] US Photofrin label, indications section:
+https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=5c4841b4-fbc0-4163-8ee1-cb28629cbfbf&type=display
+[5] Registry search leads only; full-page verification unavailable:
+https://jrct.mhlw.go.jp/latest-detail/jRCT2071230033
+https://jrct.mhlw.go.jp/latest-detail/jRCT2080224718
+BIO methods (specific pages in bio_rule_crosswalk.json):
+https://go.bio.org/rs/490-EHZ-999/images/ClinicalDevelopmentSuccessRates2011_2020.pdf

@@ -1,0 +1,29 @@
+{
+  "all_retained": true,
+  "n": 24,
+  "reviews_path": "../pos_all_drugs_expansion/quality_sample_review.json",
+  "gate_counts": {
+    "indication_intent_needs_verification": 1,
+    "dated_trial_lead": 3,
+    "unresolved_identity_or_history": 4,
+    "formulation_specific_history_needed": 2,
+    "vendor_registry_status_conflict": 1,
+    "subtype_and_arm_entry_needed": 1,
+    "earlier_history_and_era_unresolved": 1,
+    "subtype_entry_needs_verification": 1,
+    "routine_bioequivalence_lead": 1,
+    "false_positive_generic_linkage": 1,
+    "legacy_or_duplicate_identity": 1,
+    "wrong_study_purpose_or_indication": 1,
+    "biosimilar_separate_analysis": 1,
+    "pre_window_vendor_date": 4,
+    "approval_verified_phase_entry_unresolved": 1
+  },
+  "no_registry_search_is_used_to_approve_merge_or_outcome": true,
+  "false_match_examples_preserved": [
+    "Galantamine 1-Day Patch vs oral galantamine",
+    "Gynoxin vs fixed combination",
+    "Enwylma vs originator denosumab",
+    "Wayrilz ITP vs other indications"
+  ]
+}

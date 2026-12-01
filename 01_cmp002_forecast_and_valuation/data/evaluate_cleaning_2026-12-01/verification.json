@@ -1,0 +1,22 @@
+{
+  "checks": {
+    "all_candidates_statuses_dates_and_row_links_preserved": true,
+    "every_source_row_mapped_exactly_once": true,
+    "all_entity_references_valid": true,
+    "all_raw_row_hashes_and_company_listing_links_reconciled": true,
+    "alias_and_status_semantic_safeguards": true,
+    "date_scope_and_future_date_guards": true,
+    "review_queue_complete_and_probability_sample_reconciled": true,
+    "prior_24_false_matches_not_promoted_to_accepted_histories": true,
+    "draft_signal_subset_containment": true
+  },
+  "all_passed": true,
+  "raw_rows": 350769,
+  "candidate_pairs": 199342,
+  "vendor_products": 116650,
+  "indications": 853,
+  "alias_groups": 12403,
+  "date_observations": 93310,
+  "future_date_observations_flagged": 114,
+  "limitations": "Mechanical and source-preservation validation; not independent clinical-history, rarity, molecule-identity or missing-programme validation."
+}

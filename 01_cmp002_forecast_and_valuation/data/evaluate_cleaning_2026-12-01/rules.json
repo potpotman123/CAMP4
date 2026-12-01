@@ -1,0 +1,20 @@
+{
+  "version": "2026-12-01.1",
+  "source_snapshot": "2026-11-19",
+  "planned_outcome_cutoff": "2026-11-16",
+  "execution_date": "2026-12-01",
+  "source_sha256": "ff40304dae2096e2295a1c70e172cdb9dd532900ffc35a93513859dd68e0dddd",
+  "normalization": "Unicode NFKC, whitespace collapse and casefold for lookup only; punctuation, salts, formulation and raw text retained.",
+  "identity": "Same vendor unique-product ID is a vendor entity, not verified molecular equivalence. Cross-ID exact aliases generate review groups, never automatic merges.",
+  "indications": "One stable ID per source label. No ontology collapse or broad-to-subtype expansion. Draft label taxonomy is separate from reviewed disease membership.",
+  "status": "Preserve stage and company disposition on separate axes. No phase-transition or programme failure inferred from cross-sectional status.",
+  "dates": "Parse ISO strings, preserve comments, retain conflicts. Product approval and product IND cannot establish indication entry/approval. Parsed precision is not verified precision.",
+  "rare": "US-primary and BIO-US-or-EU fields remain null pending disease-specific evidence; orphan designation is not propagated between indications.",
+  "modality": "Technology is a vendor signal; DNA/RNA does not establish ASO, and ASO does not establish intrathecal route.",
+  "CNS": "Draft CNS includes brain/spinal cord, motor-neuron ALS/SMA, selected neurodevelopmental/neurodegenerative disorders. Peripheral muscle/nerve diseases, psychiatry and CNS oncology have explicit separate sensitivities. Unmapped labels remain unreviewed.",
+  "exclusion": "No records deleted. Diagnostic/generic/reformulation/preclinical flags route review and are not confirmed scientific exclusions.",
+  "phase_view": "Requires canonical programme, scope, dated observed transition and phase episode. 2011-01-01 to 2020-11-30 reference window; contemporary window requires separate declaration.",
+  "entry_view": "Requires indication-specific clinical entry, scope and outcome ascertainment. 2010-2024 primary entry window; newer entrants separate. No ten-year inactivity failure assumption.",
+  "validation_sample": "Freeze four hash-ranked candidates in each of five status-evidence x two oncology-signal strata (40 total). Seed 20261201-cleaning-audit. Catalogue audit only until histories checked. Preserve prior 24 as regression set.",
+  "external_collection_stop": "No mass name queries. Check vendor history access and use a bounded diverse pilot before scaling. Ask before materially expensive collection."
+}
