@@ -1,0 +1,3841 @@
+{
+  "cutoff": "2026-11-16",
+  "unit": "319 selected molecule clusters with inherited selected indication(s); NOT complete drug-indication pairs",
+  "earliest_entry_window": "2010-2024 inherited",
+  "incomplete_top_layers": {
+    "all_drugs": "not yet adjudicated",
+    "all_rare_diseases": "not yet adjudicated"
+  },
+  "status_or_date_changes": 0,
+  "new_stop_selected_samples_added": 0,
+  "method": "Administrative-censoring approval product-limit estimate; failed programmes retained as nonapprovals through cutoff; no lifetime extrapolation.",
+  "main_estimand": "Approval within h years from inherited clinical-entry proxy; not preclinical eventual PoS",
+  "assumptions": [
+    "Approval ascertainment in selected scope complete through cutoff (inherited, not universally re-audited this turn).",
+    "Entry-era observation duration independent of latent approval time within a layer; recent subgroup outputs expose sensitivity.",
+    "Entry intervals remain heterogeneous historical proxies; no replacement with enrollment or restart dates.",
+    "Nested layers are dependent; no independent weighted blend.",
+    "Small tail risk sets are disclosed. No new confidence interval fit; prior intervals do not transfer to new CNS masks."
+  ],
+  "cns_rule": "Includes non-inherited ALS and central neurodegenerative NCL/Niemann-Pick C1. Peripheral muscular disorders and somatic/metabolic indications without explicit CNS scope remain outside this CNS-disease filter. This is not every neurology/psychiatry drug.",
+  "alzheimer_analysis": "Not supported: the selected panel contains no Alzheimer disease cohort. Cannot estimate how much Alzheimer explains a broader neurology success-rate penalty.",
+  "qrl201_rule": "Protein restoration via STMN2 splice correction qualifies for broad restoration tier; adult ALS does not qualify as closest developmental haploinsufficiency peer.",
+  "funnel": {
+    "S1_selected_rare": {
+      "label": "Selected rare-disease panel; not all rare diseases",
+      "all_2010_2024": {
+        "n": 319,
+        "curve": [
+          {
+            "years": 2.302532511978097,
+            "risk_set": 311,
+            "approvals": 1,
+            "estimate": 0.003215434083601254
+          },
+          {
+            "years": 3.8193018480492813,
+            "risk_set": 260,
+            "approvals": 1,
+            "estimate": 0.0070492208755873476
+          },
+          {
+            "years": 4.314852840520191,
+            "risk_set": 250,
+            "approvals": 1,
+            "estimate": 0.011021023992085044
+          },
+          {
+            "years": 4.372347707049966,
+            "risk_set": 247,
+            "approvals": 1,
+            "estimate": 0.015024987457704198
+          },
+          {
+            "years": 4.446269678302532,
+            "risk_set": 225,
+            "approvals": 1,
+            "estimate": 0.019402654180114443
+          },
+          {
+            "years": 4.470910335386721,
+            "risk_set": 224,
+            "approvals": 1,
+            "estimate": 0.023780320902524577
+          },
+          {
+            "years": 4.59958932238193,
+            "risk_set": 221,
+            "approvals": 1,
+            "estimate": 0.028197604518350294
+          },
+          {
+            "years": 4.878850102669404,
+            "risk_set": 215,
+            "approvals": 1,
+            "estimate": 0.03271761566012543
+          },
+          {
+            "years": 4.892539356605065,
+            "risk_set": 214,
+            "approvals": 1,
+            "estimate": 0.03723762680190046
+          },
+          {
+            "years": 4.941820670773443,
+            "risk_set": 213,
+            "approvals": 1,
+            "estimate": 0.041757637943675485
+          },
+          {
+            "years": 4.971937029431896,
+            "risk_set": 212,
+            "approvals": 1,
+            "estimate": 0.04627764908545062
+          },
+          {
+            "years": 5.1416837782340865,
+            "risk_set": 209,
+            "approvals": 1,
+            "estimate": 0.05084091392236234
+          },
+          {
+            "years": 5.171800136892539,
+            "risk_set": 206,
+            "approvals": 1,
+            "estimate": 0.05544848230138
+          },
+          {
+            "years": 5.253935660506502,
+            "risk_set": 205,
+            "approvals": 1,
+            "estimate": 0.060056050680397655
+          },
+          {
+            "years": 5.281314168377824,
+            "risk_set": 203,
+            "approvals": 1,
+            "estimate": 0.06468631644059275
+          },
+          {
+            "years": 5.286789869952088,
+            "risk_set": 202,
+            "approvals": 1,
+            "estimate": 0.06931658220078785
+          },
+          {
+            "years": 5.423682409308693,
+            "risk_set": 191,
+            "approvals": 1,
+            "estimate": 0.07418927025209254
+          },
+          {
+            "years": 5.478439425051334,
+            "risk_set": 190,
+            "approvals": 2,
+            "estimate": 0.08393464635470216
+          },
+          {
+            "years": 6.806297056810404,
+            "risk_set": 152,
+            "approvals": 1,
+            "estimate": 0.08996139210236853
+          },
+          {
+            "years": 6.8145106091718,
+            "risk_set": 151,
+            "approvals": 1,
+            "estimate": 0.09598813785003502
+          },
+          {
+            "years": 7.003422313483915,
+            "risk_set": 148,
+            "approvals": 1,
+            "estimate": 0.10209632610780506
+          },
+          {
+            "years": 7.112936344969199,
+            "risk_set": 143,
+            "approvals": 1,
+            "estimate": 0.10837537277837983
+          },
+          {
+            "years": 7.115674195756331,
+            "risk_set": 142,
+            "approvals": 1,
+            "estimate": 0.1146544194489546
+          },
+          {
+            "years": 7.389459274469542,
+            "risk_set": 131,
+            "approvals": 1,
+            "estimate": 0.12141278265926791
+          },
+          {
+            "years": 7.742642026009582,
+            "risk_set": 127,
+            "approvals": 1,
+            "estimate": 0.12833079224462796
+          },
+          {
+            "years": 7.969883641341547,
+            "risk_set": 124,
+            "approvals": 1,
+            "estimate": 0.13536038262975192
+          },
+          {
+            "years": 7.991786447638604,
+            "risk_set": 123,
+            "approvals": 1,
+            "estimate": 0.14238997301487588
+          },
+          {
+            "years": 8.049281314168377,
+            "risk_set": 122,
+            "approvals": 1,
+            "estimate": 0.14941956339999984
+          },
+          {
+            "years": 8.136892539356605,
+            "risk_set": 121,
+            "approvals": 1,
+            "estimate": 0.1564491537851238
+          },
+          {
+            "years": 8.183436002737851,
+            "risk_set": 119,
+            "approvals": 1,
+            "estimate": 0.16353781635835807
+          },
+          {
+            "years": 8.323066392881588,
+            "risk_set": 118,
+            "approvals": 1,
+            "estimate": 0.17062647893159233
+          },
+          {
+            "years": 8.632443531827516,
+            "risk_set": 100,
+            "approvals": 1,
+            "estimate": 0.17892021414227643
+          },
+          {
+            "years": 8.635181382614647,
+            "risk_set": 99,
+            "approvals": 1,
+            "estimate": 0.18721394935296043
+          },
+          {
+            "years": 9.125256673511293,
+            "risk_set": 95,
+            "approvals": 1,
+            "estimate": 0.19576959199135036
+          },
+          {
+            "years": 9.207392197125257,
+            "risk_set": 92,
+            "approvals": 1,
+            "estimate": 0.20451122686100964
+          },
+          {
+            "years": 9.796030116358658,
+            "risk_set": 74,
+            "approvals": 1,
+            "estimate": 0.2152610751466717
+          },
+          {
+            "years": 10.08624229979466,
+            "risk_set": 73,
+            "approvals": 1,
+            "estimate": 0.22601092343233375
+          },
+          {
+            "years": 10.392881587953456,
+            "risk_set": 54,
+            "approvals": 1,
+            "estimate": 0.24034405447988316
+          },
+          {
+            "years": 11.822039698836413,
+            "risk_set": 39,
+            "approvals": 1,
+            "estimate": 0.25982241205732204
+          },
+          {
+            "years": 13.711156741957563,
+            "risk_set": 19,
+            "approvals": 1,
+            "estimate": 0.2987791272121998
+          },
+          {
+            "years": 14.469541409993155,
+            "risk_set": 14,
+            "approvals": 1,
+            "estimate": 0.34886633241132836
+          }
+        ],
+        "horizons": [
+          {
+            "years": 3,
+            "estimate": 0.003215434083601254,
+            "unapproved_observed_through_h": 289,
+            "approvals_observed_within_h": 1,
+            "supported": true,
+            "earliest_entry_scenario": 0.0032679738562091387,
+            "latest_entry_scenario": 0.0031347962382445305,
+            "mature_entry_cohort_n": 290,
+            "mature_cohort_approvals_by_h": 1,
+            "mature_cohort_fraction": 0.0034482758620689655
+          },
+          {
+            "years": 5,
+            "estimate": 0.04627764908545062,
+            "unapproved_observed_through_h": 211,
+            "approvals_observed_within_h": 11,
+            "supported": true,
+            "earliest_entry_scenario": 0.028538734497267626,
+            "latest_entry_scenario": 0.07329059020172524,
+            "mature_entry_cohort_n": 222,
+            "mature_cohort_approvals_by_h": 11,
+            "mature_cohort_fraction": 0.04954954954954955
+          },
+          {
+            "years": 8,
+            "estimate": 0.14238997301487588,
+            "unapproved_observed_through_h": 122,
+            "approvals_observed_within_h": 28,
+            "supported": true,
+            "earliest_entry_scenario": 0.11667512678293268,
+            "latest_entry_scenario": 0.1534392899238275,
+            "mature_entry_cohort_n": 148,
+            "mature_cohort_approvals_by_h": 26,
+            "mature_cohort_fraction": 0.17567567567567569
+          },
+          {
+            "years": 10,
+            "estimate": 0.2152610751466717,
+            "unapproved_observed_through_h": 73,
+            "approvals_observed_within_h": 37,
+            "supported": true,
+            "earliest_entry_scenario": 0.21705270516938924,
+            "latest_entry_scenario": 0.22405540528780665,
+            "mature_entry_cohort_n": 100,
+            "mature_cohort_approvals_by_h": 27,
+            "mature_cohort_fraction": 0.27
+          },
+          {
+            "years": 12,
+            "estimate": 0.25982241205732204,
+            "unapproved_observed_through_h": 38,
+            "approvals_observed_within_h": 40,
+            "supported": true,
+            "earliest_entry_scenario": 0.23880124113690615,
+            "latest_entry_scenario": 0.25928921557401563,
+            "mature_entry_cohort_n": 53,
+            "mature_cohort_approvals_by_h": 15,
+            "mature_cohort_fraction": 0.2830188679245283
+          }
+        ],
+        "status_counts": {
+          "active": 127,
+          "approved": 42,
+          "failed": 116,
+          "unknown": 34
+        },
+        "observed_approved_fraction": 0.13166144200626959,
+        "members": [
+          "9mw3011",
+          "Alyftrek_fixed_combination",
+          "BB305",
+          "Trikafta_fixed_combination",
+          "a4250",
+          "aav9cln7",
+          "aavrh10arsa",
+          "aavrh10cln2",
+          "ab1001",
+          "abo101",
+          "abo102",
+          "abx1100",
+          "actus101",
+          "adx038",
+          "adx324",
+          "aes103",
+          "ag946",
+          "agt181",
+          "agt182",
+          "airdnase",
+          "alnhtt02",
+          "alnsod",
+          "alx009",
+          "alxn1850",
+          "amt130",
+          "amt162",
+          "amt191",
+          "aoc1001",
+          "aoc1044",
+          "ap101",
+          "apazunersen",
+          "apitegromab",
+          "appa02",
+          "arct032",
+          "arct810",
+          "aroenac",
+          "astrorx",
+          "at845",
+          "atb200",
+          "atgtx501",
+          "atidarsageneautotemcel",
+          "atx01",
+          "avalglucosidase",
+          "avoralstat",
+          "avrrd01",
+          "avrrd02",
+          "ax250",
+          "azd5634",
+          "bay1237592",
+          "bcx10013",
+          "bcx9930",
+          "beam101",
+          "berotralstat",
+          "bi3720931",
+          "bi443651",
+          "biib078",
+          "biib100",
+          "biib105",
+          "biib132",
+          "bivv003",
+          "blsm22",
+          "bmb101",
+          "bmn307",
+          "bmn331",
+          "bmn351",
+          "bmn701",
+          "bms986470",
+          "bn82451b",
+          "bocidelpar",
+          "branaplam",
+          "brl101",
+          "burlulipase",
+          "bvec",
+          "bx004a",
+          "can103",
+          "casimersen",
+          "cb280",
+          "cdx6114",
+          "cellavitahd",
+          "cerliponasealfa",
+          "chf6333",
+          "ciprocopan",
+          "cln301",
+          "cmtx101",
+          "cnp104",
+          "concizumab",
+          "crovalimab",
+          "cs101",
+          "csl889",
+          "cth120",
+          "cti1601",
+          "danicopan",
+          "dcrph1",
+          "deucrictibant",
+          "deutetrabenazine",
+          "dmpkrx",
+          "dnl126",
+          "dnl310",
+          "dnl747",
+          "donidalorsen",
+          "ds5141b",
+          "dt216",
+          "dtx301",
+          "dtx401",
+          "dyne101",
+          "dyne251",
+          "ea5",
+          "eb101",
+          "edit301",
+          "elivaldogeneautotemcel",
+          "en001",
+          "etavopivat",
+          "etd001",
+          "etx101",
+          "exg001307",
+          "ezutromid",
+          "fcx007",
+          "flt190",
+          "flt201",
+          "four_d310",
+          "frespaciguat",
+          "garadacimab",
+          "gb002",
+          "gc101",
+          "gc1111",
+          "gc1130a",
+          "gc301",
+          "gdc0134",
+          "genetherapy",
+          "geneticallycorrectedculturedepidermalautograftatmp",
+          "globinrestoredautologoushematopoieticstemcells",
+          "globinrestoredautologoushsc",
+          "glpg2222",
+          "glpg2451",
+          "glpg2737",
+          "glpg3067",
+          "gma301",
+          "gnr038",
+          "golodirsen",
+          "gs5737",
+          "gsk4172239d",
+          "hepastem",
+          "hg302",
+          "hmi102",
+          "hmi103",
+          "hrs5965",
+          "hs135",
+          "idua_lvv",
+          "imr687",
+          "inhaledsnsp113",
+          "ion283",
+          "ionisenacrx",
+          "ipl344",
+          "iptacopan",
+          "isis333611",
+          "isp001",
+          "itu512",
+          "jnt517",
+          "jr141",
+          "jr171",
+          "jr441",
+          "jr446",
+          "kar5585capsules",
+          "kb407nebulization",
+          "kp104",
+          "kvd824",
+          "lanadelumab",
+          "lanoracopan",
+          "leriglitazone",
+          "lp005",
+          "lpm3770164",
+          "ltp",
+          "lumasiran",
+          "lx2006",
+          "lym001",
+          "lysgm101",
+          "lyssaf302",
+          "mbf015",
+          "mim8",
+          "mk8892",
+          "mossagal",
+          "mp4co",
+          "mrna3745",
+          "mrt5005",
+          "n91115",
+          "navenibart",
+          "nedosiran_ph1",
+          "nggt002",
+          "ngn101",
+          "ngn401",
+          "nkg001",
+          "nktt120",
+          "nnc04420344a",
+          "nnz2591",
+          "nomacopan",
+          "np001sodiumchlorite",
+          "ntla2002",
+          "nulaceldrugproduct",
+          "nurown",
+          "nusinersen",
+          "obudanersen",
+          "onasemnogeneabeparvovec",
+          "ort247",
+          "osivelotor",
+          "otq923",
+          "pbgm01",
+          "pf06939926",
+          "pf07209326",
+          "pf07868489",
+          "pgnedodm1",
+          "pociredir",
+          "pol6014",
+          "pozelimab_cemdisiran_PNH_combination",
+          "pr001_gd2",
+          "pro045",
+          "pro053",
+          "prosetin",
+          "prx102",
+          "prx112",
+          "pti428",
+          "pti801",
+          "pti808",
+          "ptr01",
+          "ptw00210mgggel",
+          "pur118",
+          "pvt201",
+          "qbw251",
+          "qbw276",
+          "qr010",
+          "qrl101",
+          "qrl201",
+          "raav25naglu",
+          "ravulizumab",
+          "reldesemtiv",
+          "rg7800",
+          "rgx111",
+          "rhhns",
+          "risdiplam",
+          "rt001",
+          "rtx134",
+          "rugonersen",
+          "saer",
+          "saf301",
+          "sage718",
+          "salanersen",
+          "sanguinate",
+          "sar443809",
+          "sar443820",
+          "sat3247",
+          "sb318",
+          "sb913",
+          "sbc103",
+          "scd101",
+          "sebetralstat",
+          "sgt001",
+          "sgt003",
+          "shp623",
+          "sln124",
+          "sobi003",
+          "soticlestat",
+          "sp420",
+          "spg302",
+          "spk3006",
+          "spx101",
+          "srp1003",
+          "srp5051",
+          "srp9001",
+          "st400investigationalproduct",
+          "st920",
+          "suvodirsen",
+          "synb1618",
+          "tofersen",
+          "tominersen",
+          "troriluzole",
+          "tsha102",
+          "tt30",
+          "ttx381",
+          "turoctocogalfapegol",
+          "ux003",
+          "ux053",
+          "ux701",
+          "val1221",
+          "valoctocogeneroxaparvovec",
+          "vebeglogeneautotemcel",
+          "vemircopan",
+          "verenafusp",
+          "vesemnogenelantuparvovec",
+          "viltolarsen",
+          "vk0214",
+          "vo659",
+          "votoplam",
+          "voxelotor",
+          "vrg50635",
+          "vts270",
+          "vtx801",
+          "vx118",
+          "vx440",
+          "vx522mrnatherapy",
+          "vx659",
+          "vx670",
+          "vx828",
+          "wve003",
+          "wve004",
+          "wve120101",
+          "wve120102",
+          "wven531",
+          "zaltenibart",
+          "zilganersen",
+          "zilucoplan",
+          "zorevunersen",
+          "otl201",
+          "axoaavgm1",
+          "rgx181",
+          "pbkr03",
+          "tsha101",
+          "fbx101",
+          "tsha118",
+          "egt101",
+          "ctnsrd04"
+        ],
+        "unresolved_outcomes": [
+          "aes103",
+          "agt181",
+          "agt182",
+          "airdnase",
+          "bay1237592",
+          "bmn307",
+          "bn82451b",
+          "can103",
+          "cellavitahd",
+          "chf6333",
+          "ciprocopan",
+          "frespaciguat",
+          "gc1111",
+          "geneticallycorrectedculturedepidermalautograftatmp",
+          "globinrestoredautologoushsc",
+          "glpg2451",
+          "glpg2737",
+          "hs135",
+          "ipl344",
+          "mk8892",
+          "nktt120",
+          "ort247",
+          "prx112",
+          "ptw00210mgggel",
+          "saer",
+          "sanguinate",
+          "sar443809",
+          "scd101",
+          "shp623",
+          "sln124",
+          "verenafusp",
+          "pbkr03",
+          "tsha118",
+          "egt101"
+        ]
+      },
+      "recent_2015_2024": {
+        "n": 265,
+        "curve": [
+          {
+            "years": 2.302532511978097,
+            "risk_set": 257,
+            "approvals": 1,
+            "estimate": 0.0038910505836575737
+          },
+          {
+            "years": 4.314852840520191,
+            "risk_set": 197,
+            "approvals": 1,
+            "estimate": 0.008947441189831928
+          },
+          {
+            "years": 4.446269678302532,
+            "risk_set": 173,
+            "approvals": 1,
+            "estimate": 0.014676068697405231
+          },
+          {
+            "years": 4.59958932238193,
+            "risk_set": 170,
+            "approvals": 1,
+            "estimate": 0.02047209182271459
+          },
+          {
+            "years": 4.878850102669404,
+            "risk_set": 164,
+            "approvals": 1,
+            "estimate": 0.02644482297013706
+          },
+          {
+            "years": 4.971937029431896,
+            "risk_set": 163,
+            "approvals": 1,
+            "estimate": 0.03241755411755953
+          },
+          {
+            "years": 5.171800136892539,
+            "risk_set": 158,
+            "approvals": 1,
+            "estimate": 0.038541493648461045
+          },
+          {
+            "years": 5.281314168377824,
+            "risk_set": 156,
+            "approvals": 1,
+            "estimate": 0.04470468920199655
+          },
+          {
+            "years": 5.286789869952088,
+            "risk_set": 155,
+            "approvals": 1,
+            "estimate": 0.050867884755532056
+          },
+          {
+            "years": 5.423682409308693,
+            "risk_set": 144,
+            "approvals": 1,
+            "estimate": 0.05745908000028532
+          },
+          {
+            "years": 5.478439425051334,
+            "risk_set": 143,
+            "approvals": 1,
+            "estimate": 0.06405027524503859
+          },
+          {
+            "years": 6.8145106091718,
+            "risk_set": 106,
+            "approvals": 1,
+            "estimate": 0.07287998962951936
+          },
+          {
+            "years": 7.003422313483915,
+            "risk_set": 103,
+            "approvals": 1,
+            "estimate": 0.08188115477874736
+          },
+          {
+            "years": 7.115674195756331,
+            "risk_set": 98,
+            "approvals": 1,
+            "estimate": 0.0912497144238622
+          },
+          {
+            "years": 7.389459274469542,
+            "risk_set": 87,
+            "approvals": 1,
+            "estimate": 0.10169512000519709
+          },
+          {
+            "years": 7.742642026009582,
+            "risk_set": 83,
+            "approvals": 1,
+            "estimate": 0.11251807036658035
+          },
+          {
+            "years": 7.969883641341547,
+            "risk_set": 80,
+            "approvals": 1,
+            "estimate": 0.1236115944869981
+          },
+          {
+            "years": 7.991786447638604,
+            "risk_set": 79,
+            "approvals": 1,
+            "estimate": 0.13470511860741585
+          },
+          {
+            "years": 8.136892539356605,
+            "risk_set": 78,
+            "approvals": 1,
+            "estimate": 0.1457986427278336
+          },
+          {
+            "years": 8.183436002737851,
+            "risk_set": 76,
+            "approvals": 1,
+            "estimate": 0.15703813427088842
+          },
+          {
+            "years": 8.323066392881588,
+            "risk_set": 75,
+            "approvals": 1,
+            "estimate": 0.16827762581394323
+          },
+          {
+            "years": 8.632443531827516,
+            "risk_set": 57,
+            "approvals": 1,
+            "estimate": 0.18286924641369862
+          },
+          {
+            "years": 9.796030116358658,
+            "risk_set": 34,
+            "approvals": 1,
+            "estimate": 0.20690250387211928
+          },
+          {
+            "years": 10.08624229979466,
+            "risk_set": 33,
+            "approvals": 1,
+            "estimate": 0.23093576133053983
+          }
+        ],
+        "horizons": [
+          {
+            "years": 3,
+            "estimate": 0.0038910505836575737,
+            "unapproved_observed_through_h": 235,
+            "approvals_observed_within_h": 1,
+            "supported": true,
+            "earliest_entry_scenario": 0.003968253968253954,
+            "latest_entry_scenario": 0.0037735849056603765,
+            "mature_entry_cohort_n": 236,
+            "mature_cohort_approvals_by_h": 1,
+            "mature_cohort_fraction": 0.00423728813559322
+          },
+          {
+            "years": 5,
+            "estimate": 0.03241755411755953,
+            "unapproved_observed_through_h": 162,
+            "approvals_observed_within_h": 6,
+            "supported": true,
+            "earliest_entry_scenario": 0.014931247413054516,
+            "latest_entry_scenario": 0.04987860816429868,
+            "mature_entry_cohort_n": 168,
+            "mature_cohort_approvals_by_h": 6,
+            "mature_cohort_fraction": 0.03571428571428571
+          },
+          {
+            "years": 8,
+            "estimate": 0.13470511860741585,
+            "unapproved_observed_through_h": 78,
+            "approvals_observed_within_h": 18,
+            "supported": true,
+            "earliest_entry_scenario": 0.10214469233550583,
+            "latest_entry_scenario": 0.14313416144865743,
+            "mature_entry_cohort_n": 94,
+            "mature_cohort_approvals_by_h": 16,
+            "mature_cohort_fraction": 0.1702127659574468
+          },
+          {
+            "years": 10,
+            "estimate": 0.20690250387211928,
+            "unapproved_observed_through_h": 33,
+            "approvals_observed_within_h": 23,
+            "supported": true,
+            "earliest_entry_scenario": 0.20395706414783055,
+            "latest_entry_scenario": 0.23309681156657203,
+            "mature_entry_cohort_n": 46,
+            "mature_cohort_approvals_by_h": 13,
+            "mature_cohort_fraction": 0.2826086956521739
+          },
+          {
+            "years": 12,
+            "estimate": null,
+            "unapproved_observed_through_h": 0,
+            "approvals_observed_within_h": 24,
+            "supported": false,
+            "earliest_entry_scenario": null,
+            "latest_entry_scenario": null,
+            "mature_entry_cohort_n": 0,
+            "mature_cohort_approvals_by_h": 0,
+            "mature_cohort_fraction": null
+          }
+        ],
+        "status_counts": {
+          "active": 123,
+          "approved": 24,
+          "failed": 93,
+          "unknown": 25
+        },
+        "observed_approved_fraction": 0.09056603773584905,
+        "members": [
+          "9mw3011",
+          "Alyftrek_fixed_combination",
+          "Trikafta_fixed_combination",
+          "aav9cln7",
+          "ab1001",
+          "abo101",
+          "abo102",
+          "abx1100",
+          "actus101",
+          "adx038",
+          "adx324",
+          "ag946",
+          "agt181",
+          "agt182",
+          "airdnase",
+          "alnhtt02",
+          "alnsod",
+          "alx009",
+          "alxn1850",
+          "amt130",
+          "amt162",
+          "amt191",
+          "aoc1001",
+          "aoc1044",
+          "ap101",
+          "apazunersen",
+          "apitegromab",
+          "appa02",
+          "arct032",
+          "arct810",
+          "aroenac",
+          "astrorx",
+          "at845",
+          "atb200",
+          "atgtx501",
+          "atx01",
+          "avrrd01",
+          "avrrd02",
+          "ax250",
+          "azd5634",
+          "bay1237592",
+          "bcx10013",
+          "bcx9930",
+          "beam101",
+          "berotralstat",
+          "bi3720931",
+          "bi443651",
+          "biib078",
+          "biib100",
+          "biib105",
+          "biib132",
+          "bivv003",
+          "blsm22",
+          "bmb101",
+          "bmn307",
+          "bmn331",
+          "bmn351",
+          "bms986470",
+          "bocidelpar",
+          "branaplam",
+          "brl101",
+          "bvec",
+          "bx004a",
+          "can103",
+          "casimersen",
+          "cb280",
+          "cdx6114",
+          "cellavitahd",
+          "chf6333",
+          "ciprocopan",
+          "cln301",
+          "cmtx101",
+          "cnp104",
+          "crovalimab",
+          "cs101",
+          "csl889",
+          "cth120",
+          "cti1601",
+          "danicopan",
+          "dcrph1",
+          "deucrictibant",
+          "dnl126",
+          "dnl310",
+          "dnl747",
+          "donidalorsen",
+          "ds5141b",
+          "dt216",
+          "dtx301",
+          "dtx401",
+          "dyne101",
+          "dyne251",
+          "ea5",
+          "edit301",
+          "en001",
+          "etavopivat",
+          "etd001",
+          "etx101",
+          "exg001307",
+          "fcx007",
+          "flt190",
+          "flt201",
+          "four_d310",
+          "frespaciguat",
+          "garadacimab",
+          "gb002",
+          "gc101",
+          "gc1130a",
+          "gc301",
+          "gdc0134",
+          "genetherapy",
+          "geneticallycorrectedculturedepidermalautograftatmp",
+          "globinrestoredautologoushematopoieticstemcells",
+          "globinrestoredautologoushsc",
+          "glpg2222",
+          "glpg2451",
+          "glpg2737",
+          "glpg3067",
+          "gma301",
+          "gnr038",
+          "golodirsen",
+          "gsk4172239d",
+          "hg302",
+          "hmi102",
+          "hmi103",
+          "hrs5965",
+          "hs135",
+          "idua_lvv",
+          "imr687",
+          "inhaledsnsp113",
+          "ion283",
+          "ionisenacrx",
+          "iptacopan",
+          "isp001",
+          "itu512",
+          "jnt517",
+          "jr141",
+          "jr171",
+          "jr441",
+          "jr446",
+          "kar5585capsules",
+          "kb407nebulization",
+          "kp104",
+          "kvd824",
+          "lanoracopan",
+          "leriglitazone",
+          "lp005",
+          "lpm3770164",
+          "ltp",
+          "lumasiran",
+          "lx2006",
+          "lym001",
+          "lysgm101",
+          "lyssaf302",
+          "mbf015",
+          "mim8",
+          "mossagal",
+          "mrna3745",
+          "mrt5005",
+          "navenibart",
+          "nedosiran_ph1",
+          "nggt002",
+          "ngn101",
+          "ngn401",
+          "nkg001",
+          "nnc04420344a",
+          "nnz2591",
+          "nomacopan",
+          "ntla2002",
+          "nulaceldrugproduct",
+          "obudanersen",
+          "ort247",
+          "osivelotor",
+          "otq923",
+          "pbgm01",
+          "pf06939926",
+          "pf07209326",
+          "pf07868489",
+          "pgnedodm1",
+          "pociredir",
+          "pol6014",
+          "pozelimab_cemdisiran_PNH_combination",
+          "pr001_gd2",
+          "prosetin",
+          "pti428",
+          "pti801",
+          "pti808",
+          "ptr01",
+          "ptw00210mgggel",
+          "pvt201",
+          "qbw276",
+          "qr010",
+          "qrl101",
+          "qrl201",
+          "rgx111",
+          "risdiplam",
+          "rt001",
+          "rtx134",
+          "rugonersen",
+          "sage718",
+          "salanersen",
+          "sar443809",
+          "sar443820",
+          "sat3247",
+          "sb318",
+          "sb913",
+          "sbc103",
+          "scd101",
+          "sebetralstat",
+          "sgt001",
+          "sgt003",
+          "shp623",
+          "sln124",
+          "sobi003",
+          "spg302",
+          "spk3006",
+          "spx101",
+          "srp1003",
+          "srp5051",
+          "srp9001",
+          "st400investigationalproduct",
+          "st920",
+          "suvodirsen",
+          "synb1618",
+          "tofersen",
+          "tominersen",
+          "troriluzole",
+          "tsha102",
+          "ttx381",
+          "ux053",
+          "ux701",
+          "val1221",
+          "valoctocogeneroxaparvovec",
+          "vebeglogeneautotemcel",
+          "vemircopan",
+          "verenafusp",
+          "vesemnogenelantuparvovec",
+          "vk0214",
+          "vo659",
+          "votoplam",
+          "vrg50635",
+          "vtx801",
+          "vx118",
+          "vx440",
+          "vx522mrnatherapy",
+          "vx659",
+          "vx670",
+          "vx828",
+          "wve003",
+          "wve004",
+          "wve120101",
+          "wve120102",
+          "wven531",
+          "zaltenibart",
+          "zilganersen",
+          "zilucoplan",
+          "zorevunersen",
+          "otl201",
+          "axoaavgm1",
+          "rgx181",
+          "pbkr03",
+          "tsha101",
+          "fbx101",
+          "tsha118",
+          "egt101",
+          "ctnsrd04"
+        ],
+        "unresolved_outcomes": [
+          "agt181",
+          "agt182",
+          "airdnase",
+          "bay1237592",
+          "bmn307",
+          "can103",
+          "cellavitahd",
+          "chf6333",
+          "ciprocopan",
+          "frespaciguat",
+          "geneticallycorrectedculturedepidermalautograftatmp",
+          "globinrestoredautologoushsc",
+          "glpg2451",
+          "glpg2737",
+          "hs135",
+          "ort247",
+          "ptw00210mgggel",
+          "sar443809",
+          "scd101",
+          "shp623",
+          "sln124",
+          "verenafusp",
+          "pbkr03",
+          "tsha118",
+          "egt101"
+        ]
+      },
+      "recent_2020_2024": {
+        "n": 151,
+        "curve": [
+          {
+            "years": 5.171800136892539,
+            "risk_set": 50,
+            "approvals": 1,
+            "estimate": 0.020000000000000018
+          },
+          {
+            "years": 5.478439425051334,
+            "risk_set": 38,
+            "approvals": 1,
+            "estimate": 0.04578947368421049
+          }
+        ],
+        "horizons": [
+          {
+            "years": 3,
+            "estimate": 0.0,
+            "unapproved_observed_through_h": 122,
+            "approvals_observed_within_h": 0,
+            "supported": true,
+            "earliest_entry_scenario": 0.0,
+            "latest_entry_scenario": 0.0,
+            "mature_entry_cohort_n": 122,
+            "mature_cohort_approvals_by_h": 0,
+            "mature_cohort_fraction": 0.0
+          },
+          {
+            "years": 5,
+            "estimate": 0.0,
+            "unapproved_observed_through_h": 54,
+            "approvals_observed_within_h": 0,
+            "supported": true,
+            "earliest_entry_scenario": 0.0,
+            "latest_entry_scenario": 0.017857142857142905,
+            "mature_entry_cohort_n": 54,
+            "mature_cohort_approvals_by_h": 0,
+            "mature_cohort_fraction": 0.0
+          },
+          {
+            "years": 8,
+            "estimate": null,
+            "unapproved_observed_through_h": 0,
+            "approvals_observed_within_h": 2,
+            "supported": false,
+            "earliest_entry_scenario": null,
+            "latest_entry_scenario": null,
+            "mature_entry_cohort_n": 0,
+            "mature_cohort_approvals_by_h": 0,
+            "mature_cohort_fraction": null
+          },
+          {
+            "years": 10,
+            "estimate": null,
+            "unapproved_observed_through_h": 0,
+            "approvals_observed_within_h": 2,
+            "supported": false,
+            "earliest_entry_scenario": null,
+            "latest_entry_scenario": null,
+            "mature_entry_cohort_n": 0,
+            "mature_cohort_approvals_by_h": 0,
+            "mature_cohort_fraction": null
+          },
+          {
+            "years": 12,
+            "estimate": null,
+            "unapproved_observed_through_h": 0,
+            "approvals_observed_within_h": 2,
+            "supported": false,
+            "earliest_entry_scenario": null,
+            "latest_entry_scenario": null,
+            "mature_entry_cohort_n": 0,
+            "mature_cohort_approvals_by_h": 0,
+            "mature_cohort_fraction": null
+          }
+        ],
+        "status_counts": {
+          "active": 100,
+          "failed": 38,
+          "unknown": 11,
+          "approved": 2
+        },
+        "observed_approved_fraction": 0.013245033112582781,
+        "members": [
+          "9mw3011",
+          "aav9cln7",
+          "ab1001",
+          "abx1100",
+          "adx038",
+          "adx324",
+          "ag946",
+          "alnhtt02",
+          "alnsod",
+          "alxn1850",
+          "amt130",
+          "amt162",
+          "amt191",
+          "aoc1001",
+          "aoc1044",
+          "apazunersen",
+          "appa02",
+          "arct032",
+          "arct810",
+          "aroenac",
+          "at845",
+          "atx01",
+          "avrrd02",
+          "bcx10013",
+          "bcx9930",
+          "beam101",
+          "bi3720931",
+          "biib105",
+          "biib132",
+          "bmb101",
+          "bmn307",
+          "bmn331",
+          "bmn351",
+          "bms986470",
+          "brl101",
+          "bx004a",
+          "can103",
+          "cb280",
+          "ciprocopan",
+          "cmtx101",
+          "cnp104",
+          "cs101",
+          "csl889",
+          "cth120",
+          "dnl126",
+          "dnl310",
+          "dt216",
+          "dyne101",
+          "dyne251",
+          "ea5",
+          "edit301",
+          "en001",
+          "etd001",
+          "etx101",
+          "exg001307",
+          "flt201",
+          "four_d310",
+          "gc101",
+          "gc1130a",
+          "gc301",
+          "genetherapy",
+          "globinrestoredautologoushematopoieticstemcells",
+          "globinrestoredautologoushsc",
+          "gma301",
+          "gnr038",
+          "gsk4172239d",
+          "hg302",
+          "hmi103",
+          "hrs5965",
+          "hs135",
+          "ion283",
+          "isp001",
+          "itu512",
+          "jnt517",
+          "jr171",
+          "jr441",
+          "jr446",
+          "kb407nebulization",
+          "kp104",
+          "lanoracopan",
+          "lp005",
+          "lpm3770164",
+          "ltp",
+          "lx2006",
+          "lym001",
+          "lysgm101",
+          "mbf015",
+          "mim8",
+          "mrna3745",
+          "navenibart",
+          "nggt002",
+          "ngn101",
+          "ngn401",
+          "nkg001",
+          "nnc04420344a",
+          "nnz2591",
+          "ntla2002",
+          "nulaceldrugproduct",
+          "obudanersen",
+          "ort247",
+          "osivelotor",
+          "otq923",
+          "pbgm01",
+          "pf07209326",
+          "pf07868489",
+          "pgnedodm1",
+          "pociredir",
+          "prosetin",
+          "pvt201",
+          "qrl101",
+          "qrl201",
+          "rgx111",
+          "rtx134",
+          "rugonersen",
+          "salanersen",
+          "sar443809",
+          "sar443820",
+          "sat3247",
+          "sgt003",
+          "sln124",
+          "spg302",
+          "spk3006",
+          "srp1003",
+          "st920",
+          "tsha102",
+          "ttx381",
+          "ux053",
+          "ux701",
+          "vebeglogeneautotemcel",
+          "verenafusp",
+          "vesemnogenelantuparvovec",
+          "vk0214",
+          "vo659",
+          "votoplam",
+          "vrg50635",
+          "vtx801",
+          "vx118",
+          "vx522mrnatherapy",
+          "vx670",
+          "vx828",
+          "wve003",
+          "wve004",
+          "wven531",
+          "zaltenibart",
+          "zilganersen",
+          "zorevunersen",
+          "rgx181",
+          "pbkr03",
+          "tsha101",
+          "fbx101",
+          "tsha118"
+        ],
+        "unresolved_outcomes": [
+          "bmn307",
+          "can103",
+          "ciprocopan",
+          "globinrestoredautologoushsc",
+          "hs135",
+          "ort247",
+          "sar443809",
+          "sln124",
+          "verenafusp",
+          "pbkr03",
+          "tsha118"
+        ]
+      }
+    },
+    "S2_CNS": {
+      "label": "Within selected panel: CNS disease",
+      "all_2010_2024": {
+        "n": 107,
+        "curve": [
+          {
+            "years": 3.8193018480492813,
+            "risk_set": 89,
+            "approvals": 1,
+            "estimate": 0.011235955056179803
+          },
+          {
+            "years": 4.59958932238193,
+            "risk_set": 74,
+            "approvals": 1,
+            "estimate": 0.02459763133920434
+          },
+          {
+            "years": 4.892539356605065,
+            "risk_set": 70,
+            "approvals": 1,
+            "estimate": 0.03853195089150141
+          },
+          {
+            "years": 5.171800136892539,
+            "risk_set": 67,
+            "approvals": 1,
+            "estimate": 0.0528822202811805
+          },
+          {
+            "years": 5.253935660506502,
+            "risk_set": 66,
+            "approvals": 1,
+            "estimate": 0.0672324896708596
+          },
+          {
+            "years": 5.478439425051334,
+            "risk_set": 60,
+            "approvals": 2,
+            "estimate": 0.09832474001516422
+          },
+          {
+            "years": 6.8145106091718,
+            "risk_set": 48,
+            "approvals": 1,
+            "estimate": 0.11710964126484835
+          },
+          {
+            "years": 8.323066392881588,
+            "risk_set": 37,
+            "approvals": 1,
+            "estimate": 0.14097154285228486
+          },
+          {
+            "years": 9.207392197125257,
+            "risk_set": 31,
+            "approvals": 1,
+            "estimate": 0.16868213824414657
+          },
+          {
+            "years": 10.08624229979466,
+            "risk_set": 25,
+            "approvals": 1,
+            "estimate": 0.20193485271438072
+          },
+          {
+            "years": 13.711156741957563,
+            "risk_set": 7,
+            "approvals": 1,
+            "estimate": 0.3159441594694692
+          }
+        ],
+        "horizons": [
+          {
+            "years": 3,
+            "estimate": 0.0,
+            "unapproved_observed_through_h": 97,
+            "approvals_observed_within_h": 0,
+            "supported": true,
+            "earliest_entry_scenario": 0.0,
+            "latest_entry_scenario": 0.0,
+            "mature_entry_cohort_n": 97,
+            "mature_cohort_approvals_by_h": 0,
+            "mature_cohort_fraction": 0.0
+          },
+          {
+            "years": 5,
+            "estimate": 0.03853195089150141,
+            "unapproved_observed_through_h": 69,
+            "approvals_observed_within_h": 3,
+            "supported": true,
+            "earliest_entry_scenario": 0.011627906976744207,
+            "latest_entry_scenario": 0.0787462044474666,
+            "mature_entry_cohort_n": 72,
+            "mature_cohort_approvals_by_h": 3,
+            "mature_cohort_fraction": 0.041666666666666664
+          },
+          {
+            "years": 8,
+            "estimate": 0.11710964126484835,
+            "unapproved_observed_through_h": 38,
+            "approvals_observed_within_h": 8,
+            "supported": true,
+            "earliest_entry_scenario": 0.12168403386878501,
+            "latest_entry_scenario": 0.11258818061062104,
+            "mature_entry_cohort_n": 44,
+            "mature_cohort_approvals_by_h": 6,
+            "mature_cohort_fraction": 0.13636363636363635
+          },
+          {
+            "years": 10,
+            "estimate": 0.16868213824414657,
+            "unapproved_observed_through_h": 25,
+            "approvals_observed_within_h": 10,
+            "supported": true,
+            "earliest_entry_scenario": 0.17371513000564742,
+            "latest_entry_scenario": 0.20054864833895236,
+            "mature_entry_cohort_n": 32,
+            "mature_cohort_approvals_by_h": 7,
+            "mature_cohort_fraction": 0.21875
+          },
+          {
+            "years": 12,
+            "estimate": 0.20193485271438072,
+            "unapproved_observed_through_h": 15,
+            "approvals_observed_within_h": 11,
+            "supported": true,
+            "earliest_entry_scenario": 0.20814366625541203,
+            "latest_entry_scenario": 0.20054864833895236,
+            "mature_entry_cohort_n": 20,
+            "mature_cohort_approvals_by_h": 5,
+            "mature_cohort_fraction": 0.25
+          }
+        ],
+        "status_counts": {
+          "active": 53,
+          "failed": 35,
+          "approved": 12,
+          "unknown": 7
+        },
+        "observed_approved_fraction": 0.11214953271028037,
+        "members": [
+          "aav9cln7",
+          "aavrh10arsa",
+          "aavrh10cln2",
+          "ab1001",
+          "abo101",
+          "abo102",
+          "alnhtt02",
+          "alnsod",
+          "amt130",
+          "amt162",
+          "ap101",
+          "apazunersen",
+          "apitegromab",
+          "astrorx",
+          "atgtx501",
+          "atidarsageneautotemcel",
+          "ax250",
+          "biib078",
+          "biib100",
+          "biib105",
+          "biib132",
+          "bmb101",
+          "bn82451b",
+          "branaplam",
+          "cellavitahd",
+          "cerliponasealfa",
+          "cln301",
+          "cth120",
+          "cti1601",
+          "deutetrabenazine",
+          "dnl126",
+          "dnl310",
+          "dnl747",
+          "dt216",
+          "elivaldogeneautotemcel",
+          "etx101",
+          "exg001307",
+          "gc101",
+          "gc1130a",
+          "gdc0134",
+          "idua_lvv",
+          "ion283",
+          "ipl344",
+          "isis333611",
+          "jr141",
+          "jr441",
+          "jr446",
+          "leriglitazone",
+          "lpm3770164",
+          "lysgm101",
+          "lyssaf302",
+          "mbf015",
+          "ngn101",
+          "ngn401",
+          "nkg001",
+          "nnz2591",
+          "np001sodiumchlorite",
+          "nurown",
+          "nusinersen",
+          "obudanersen",
+          "onasemnogeneabeparvovec",
+          "ort247",
+          "pbgm01",
+          "pr001_gd2",
+          "prosetin",
+          "qrl101",
+          "qrl201",
+          "raav25naglu",
+          "reldesemtiv",
+          "rg7800",
+          "rhhns",
+          "risdiplam",
+          "rt001",
+          "rugonersen",
+          "saf301",
+          "sage718",
+          "salanersen",
+          "sar443820",
+          "sbc103",
+          "sobi003",
+          "soticlestat",
+          "spg302",
+          "tofersen",
+          "tominersen",
+          "troriluzole",
+          "tsha102",
+          "ttx381",
+          "vesemnogenelantuparvovec",
+          "vk0214",
+          "vo659",
+          "votoplam",
+          "vrg50635",
+          "vts270",
+          "wve003",
+          "wve004",
+          "wve120101",
+          "wve120102",
+          "zilganersen",
+          "zorevunersen",
+          "otl201",
+          "axoaavgm1",
+          "rgx181",
+          "pbkr03",
+          "tsha101",
+          "fbx101",
+          "tsha118",
+          "egt101"
+        ],
+        "unresolved_outcomes": [
+          "bn82451b",
+          "cellavitahd",
+          "ipl344",
+          "ort247",
+          "pbkr03",
+          "tsha118",
+          "egt101"
+        ]
+      },
+      "recent_2015_2024": {
+        "n": 87,
+        "curve": [
+          {
+            "years": 4.59958932238193,
+            "risk_set": 55,
+            "approvals": 1,
+            "estimate": 0.018181818181818188
+          },
+          {
+            "years": 5.171800136892539,
+            "risk_set": 49,
+            "approvals": 1,
+            "estimate": 0.03821892393320969
+          },
+          {
+            "years": 5.478439425051334,
+            "risk_set": 43,
+            "approvals": 1,
+            "estimate": 0.06058592570220489
+          },
+          {
+            "years": 6.8145106091718,
+            "risk_set": 32,
+            "approvals": 1,
+            "estimate": 0.08994261552401095
+          },
+          {
+            "years": 8.323066392881588,
+            "risk_set": 21,
+            "approvals": 1,
+            "estimate": 0.13327868145143906
+          },
+          {
+            "years": 10.08624229979466,
+            "risk_set": 10,
+            "approvals": 1,
+            "estimate": 0.21995081330629518
+          }
+        ],
+        "horizons": [
+          {
+            "years": 3,
+            "estimate": 0.0,
+            "unapproved_observed_through_h": 77,
+            "approvals_observed_within_h": 0,
+            "supported": true,
+            "earliest_entry_scenario": 0.0,
+            "latest_entry_scenario": 0.0,
+            "mature_entry_cohort_n": 77,
+            "mature_cohort_approvals_by_h": 0,
+            "mature_cohort_fraction": 0.0
+          },
+          {
+            "years": 5,
+            "estimate": 0.018181818181818188,
+            "unapproved_observed_through_h": 51,
+            "approvals_observed_within_h": 1,
+            "supported": true,
+            "earliest_entry_scenario": 0.0,
+            "latest_entry_scenario": 0.033653846153846145,
+            "mature_entry_cohort_n": 52,
+            "mature_cohort_approvals_by_h": 1,
+            "mature_cohort_fraction": 0.019230769230769232
+          },
+          {
+            "years": 8,
+            "estimate": 0.08994261552401095,
+            "unapproved_observed_through_h": 22,
+            "approvals_observed_within_h": 4,
+            "supported": true,
+            "earliest_entry_scenario": 0.09217391304347822,
+            "latest_entry_scenario": 0.08423394787031147,
+            "mature_entry_cohort_n": 24,
+            "mature_cohort_approvals_by_h": 2,
+            "mature_cohort_fraction": 0.08333333333333333
+          },
+          {
+            "years": 10,
+            "estimate": 0.13327868145143906,
+            "unapproved_observed_through_h": 10,
+            "approvals_observed_within_h": 5,
+            "supported": true,
+            "earliest_entry_scenario": 0.1316446124763705,
+            "latest_entry_scenario": 0.224292285254852,
+            "mature_entry_cohort_n": 12,
+            "mature_cohort_approvals_by_h": 2,
+            "mature_cohort_fraction": 0.16666666666666666
+          },
+          {
+            "years": 12,
+            "estimate": null,
+            "unapproved_observed_through_h": 0,
+            "approvals_observed_within_h": 6,
+            "supported": false,
+            "earliest_entry_scenario": null,
+            "latest_entry_scenario": null,
+            "mature_entry_cohort_n": 0,
+            "mature_cohort_approvals_by_h": 0,
+            "mature_cohort_fraction": null
+          }
+        ],
+        "status_counts": {
+          "active": 50,
+          "approved": 6,
+          "failed": 26,
+          "unknown": 5
+        },
+        "observed_approved_fraction": 0.06896551724137931,
+        "members": [
+          "aav9cln7",
+          "ab1001",
+          "abo101",
+          "abo102",
+          "alnhtt02",
+          "alnsod",
+          "amt130",
+          "amt162",
+          "ap101",
+          "apazunersen",
+          "apitegromab",
+          "astrorx",
+          "atgtx501",
+          "ax250",
+          "biib078",
+          "biib100",
+          "biib105",
+          "biib132",
+          "bmb101",
+          "branaplam",
+          "cellavitahd",
+          "cln301",
+          "cth120",
+          "cti1601",
+          "dnl126",
+          "dnl310",
+          "dnl747",
+          "dt216",
+          "etx101",
+          "exg001307",
+          "gc101",
+          "gc1130a",
+          "gdc0134",
+          "idua_lvv",
+          "ion283",
+          "jr141",
+          "jr441",
+          "jr446",
+          "leriglitazone",
+          "lpm3770164",
+          "lysgm101",
+          "lyssaf302",
+          "mbf015",
+          "ngn101",
+          "ngn401",
+          "nkg001",
+          "nnz2591",
+          "obudanersen",
+          "ort247",
+          "pbgm01",
+          "pr001_gd2",
+          "prosetin",
+          "qrl101",
+          "qrl201",
+          "risdiplam",
+          "rt001",
+          "rugonersen",
+          "sage718",
+          "salanersen",
+          "sar443820",
+          "sbc103",
+          "sobi003",
+          "spg302",
+          "tofersen",
+          "tominersen",
+          "troriluzole",
+          "tsha102",
+          "ttx381",
+          "vesemnogenelantuparvovec",
+          "vk0214",
+          "vo659",
+          "votoplam",
+          "vrg50635",
+          "wve003",
+          "wve004",
+          "wve120101",
+          "wve120102",
+          "zilganersen",
+          "zorevunersen",
+          "otl201",
+          "axoaavgm1",
+          "rgx181",
+          "pbkr03",
+          "tsha101",
+          "fbx101",
+          "tsha118",
+          "egt101"
+        ],
+        "unresolved_outcomes": [
+          "cellavitahd",
+          "ort247",
+          "pbkr03",
+          "tsha118",
+          "egt101"
+        ]
+      },
+      "recent_2020_2024": {
+        "n": 54,
+        "curve": [
+          {
+            "years": 5.171800136892539,
+            "risk_set": 17,
+            "approvals": 1,
+            "estimate": 0.05882352941176472
+          },
+          {
+            "years": 5.478439425051334,
+            "risk_set": 11,
+            "approvals": 1,
+            "estimate": 0.14438502673796794
+          }
+        ],
+        "horizons": [
+          {
+            "years": 3,
+            "estimate": 0.0,
+            "unapproved_observed_through_h": 44,
+            "approvals_observed_within_h": 0,
+            "supported": true,
+            "earliest_entry_scenario": 0.0,
+            "latest_entry_scenario": 0.0,
+            "mature_entry_cohort_n": 44,
+            "mature_cohort_approvals_by_h": 0,
+            "mature_cohort_fraction": 0.0
+          },
+          {
+            "years": 5,
+            "estimate": 0.0,
+            "unapproved_observed_through_h": 19,
+            "approvals_observed_within_h": 0,
+            "supported": true,
+            "earliest_entry_scenario": 0.0,
+            "latest_entry_scenario": 0.050000000000000044,
+            "mature_entry_cohort_n": 19,
+            "mature_cohort_approvals_by_h": 0,
+            "mature_cohort_fraction": 0.0
+          },
+          {
+            "years": 8,
+            "estimate": null,
+            "unapproved_observed_through_h": 0,
+            "approvals_observed_within_h": 2,
+            "supported": false,
+            "earliest_entry_scenario": null,
+            "latest_entry_scenario": null,
+            "mature_entry_cohort_n": 0,
+            "mature_cohort_approvals_by_h": 0,
+            "mature_cohort_fraction": null
+          },
+          {
+            "years": 10,
+            "estimate": null,
+            "unapproved_observed_through_h": 0,
+            "approvals_observed_within_h": 2,
+            "supported": false,
+            "earliest_entry_scenario": null,
+            "latest_entry_scenario": null,
+            "mature_entry_cohort_n": 0,
+            "mature_cohort_approvals_by_h": 0,
+            "mature_cohort_fraction": null
+          },
+          {
+            "years": 12,
+            "estimate": null,
+            "unapproved_observed_through_h": 0,
+            "approvals_observed_within_h": 2,
+            "supported": false,
+            "earliest_entry_scenario": null,
+            "latest_entry_scenario": null,
+            "mature_entry_cohort_n": 0,
+            "mature_cohort_approvals_by_h": 0,
+            "mature_cohort_fraction": null
+          }
+        ],
+        "status_counts": {
+          "active": 38,
+          "failed": 11,
+          "approved": 2,
+          "unknown": 3
+        },
+        "observed_approved_fraction": 0.037037037037037035,
+        "members": [
+          "aav9cln7",
+          "ab1001",
+          "alnhtt02",
+          "alnsod",
+          "amt130",
+          "amt162",
+          "apazunersen",
+          "biib105",
+          "biib132",
+          "bmb101",
+          "cth120",
+          "dnl126",
+          "dnl310",
+          "dt216",
+          "etx101",
+          "exg001307",
+          "gc101",
+          "gc1130a",
+          "ion283",
+          "jr441",
+          "jr446",
+          "lpm3770164",
+          "lysgm101",
+          "mbf015",
+          "ngn101",
+          "ngn401",
+          "nkg001",
+          "nnz2591",
+          "obudanersen",
+          "ort247",
+          "pbgm01",
+          "prosetin",
+          "qrl101",
+          "qrl201",
+          "rugonersen",
+          "salanersen",
+          "sar443820",
+          "spg302",
+          "tsha102",
+          "ttx381",
+          "vesemnogenelantuparvovec",
+          "vk0214",
+          "vo659",
+          "votoplam",
+          "vrg50635",
+          "wve003",
+          "wve004",
+          "zilganersen",
+          "zorevunersen",
+          "rgx181",
+          "pbkr03",
+          "tsha101",
+          "fbx101",
+          "tsha118"
+        ],
+        "unresolved_outcomes": [
+          "ort247",
+          "pbkr03",
+          "tsha118"
+        ]
+      }
+    },
+    "S3_CNS_genetic_medicine": {
+      "label": "CNS + genetic medicine",
+      "all_2010_2024": {
+        "n": 59,
+        "curve": [
+          {
+            "years": 4.892539356605065,
+            "risk_set": 37,
+            "approvals": 1,
+            "estimate": 0.027027027027026973
+          },
+          {
+            "years": 5.171800136892539,
+            "risk_set": 34,
+            "approvals": 1,
+            "estimate": 0.055643879173290944
+          },
+          {
+            "years": 5.478439425051334,
+            "risk_set": 29,
+            "approvals": 1,
+            "estimate": 0.08820788333972918
+          },
+          {
+            "years": 6.8145106091718,
+            "risk_set": 22,
+            "approvals": 1,
+            "estimate": 0.12965297955155963
+          },
+          {
+            "years": 9.207392197125257,
+            "risk_set": 12,
+            "approvals": 1,
+            "estimate": 0.20218189792226304
+          },
+          {
+            "years": 10.08624229979466,
+            "risk_set": 9,
+            "approvals": 1,
+            "estimate": 0.2908283537086783
+          },
+          {
+            "years": 13.711156741957563,
+            "risk_set": 4,
+            "approvals": 1,
+            "estimate": 0.46812126528150877
+          }
+        ],
+        "horizons": [
+          {
+            "years": 3,
+            "estimate": 0.0,
+            "unapproved_observed_through_h": 52,
+            "approvals_observed_within_h": 0,
+            "supported": true,
+            "earliest_entry_scenario": 0.0,
+            "latest_entry_scenario": 0.0,
+            "mature_entry_cohort_n": 52,
+            "mature_cohort_approvals_by_h": 0,
+            "mature_cohort_fraction": 0.0
+          },
+          {
+            "years": 5,
+            "estimate": 0.027027027027026973,
+            "unapproved_observed_through_h": 36,
+            "approvals_observed_within_h": 1,
+            "supported": true,
+            "earliest_entry_scenario": 0.0,
+            "latest_entry_scenario": 0.0831918505942274,
+            "mature_entry_cohort_n": 37,
+            "mature_cohort_approvals_by_h": 1,
+            "mature_cohort_fraction": 0.02702702702702703
+          },
+          {
+            "years": 8,
+            "estimate": 0.12965297955155963,
+            "unapproved_observed_through_h": 15,
+            "approvals_observed_within_h": 4,
+            "supported": true,
+            "earliest_entry_scenario": 0.1314338235294117,
+            "latest_entry_scenario": 0.12305307448143488,
+            "mature_entry_cohort_n": 18,
+            "mature_cohort_approvals_by_h": 3,
+            "mature_cohort_fraction": 0.16666666666666666
+          },
+          {
+            "years": 10,
+            "estimate": 0.20218189792226304,
+            "unapproved_observed_through_h": 9,
+            "approvals_observed_within_h": 5,
+            "supported": true,
+            "earliest_entry_scenario": 0.21829044117647045,
+            "latest_entry_scenario": 0.28545065328116925,
+            "mature_entry_cohort_n": 13,
+            "mature_cohort_approvals_by_h": 4,
+            "mature_cohort_fraction": 0.3076923076923077
+          },
+          {
+            "years": 12,
+            "estimate": 0.2908283537086783,
+            "unapproved_observed_through_h": 6,
+            "approvals_observed_within_h": 6,
+            "supported": true,
+            "earliest_entry_scenario": 0.3051470588235293,
+            "latest_entry_scenario": 0.28545065328116925,
+            "mature_entry_cohort_n": 9,
+            "mature_cohort_approvals_by_h": 3,
+            "mature_cohort_fraction": 0.3333333333333333
+          }
+        ],
+        "status_counts": {
+          "active": 29,
+          "failed": 20,
+          "approved": 7,
+          "unknown": 3
+        },
+        "observed_approved_fraction": 0.11864406779661017,
+        "members": [
+          "aav9cln7",
+          "aavrh10arsa",
+          "aavrh10cln2",
+          "ab1001",
+          "abo101",
+          "abo102",
+          "alnhtt02",
+          "alnsod",
+          "amt130",
+          "amt162",
+          "apazunersen",
+          "atgtx501",
+          "atidarsageneautotemcel",
+          "biib078",
+          "biib105",
+          "biib132",
+          "cln301",
+          "elivaldogeneautotemcel",
+          "etx101",
+          "exg001307",
+          "gc101",
+          "idua_lvv",
+          "ion283",
+          "isis333611",
+          "lysgm101",
+          "lyssaf302",
+          "ngn101",
+          "ngn401",
+          "nkg001",
+          "nusinersen",
+          "obudanersen",
+          "onasemnogeneabeparvovec",
+          "pbgm01",
+          "pr001_gd2",
+          "qrl201",
+          "raav25naglu",
+          "rugonersen",
+          "saf301",
+          "salanersen",
+          "tofersen",
+          "tominersen",
+          "tsha102",
+          "ttx381",
+          "vesemnogenelantuparvovec",
+          "vo659",
+          "wve003",
+          "wve004",
+          "wve120101",
+          "wve120102",
+          "zilganersen",
+          "zorevunersen",
+          "otl201",
+          "axoaavgm1",
+          "rgx181",
+          "pbkr03",
+          "tsha101",
+          "fbx101",
+          "tsha118",
+          "egt101"
+        ],
+        "unresolved_outcomes": [
+          "pbkr03",
+          "tsha118",
+          "egt101"
+        ]
+      },
+      "recent_2015_2024": {
+        "n": 50,
+        "curve": [
+          {
+            "years": 5.171800136892539,
+            "risk_set": 26,
+            "approvals": 1,
+            "estimate": 0.038461538461538436
+          },
+          {
+            "years": 6.8145106091718,
+            "risk_set": 15,
+            "approvals": 1,
+            "estimate": 0.10256410256410253
+          },
+          {
+            "years": 10.08624229979466,
+            "risk_set": 3,
+            "approvals": 1,
+            "estimate": 0.4017094017094016
+          }
+        ],
+        "horizons": [
+          {
+            "years": 3,
+            "estimate": 0.0,
+            "unapproved_observed_through_h": 43,
+            "approvals_observed_within_h": 0,
+            "supported": true,
+            "earliest_entry_scenario": 0.0,
+            "latest_entry_scenario": 0.0,
+            "mature_entry_cohort_n": 43,
+            "mature_cohort_approvals_by_h": 0,
+            "mature_cohort_fraction": 0.0
+          },
+          {
+            "years": 5,
+            "estimate": 0.0,
+            "unapproved_observed_through_h": 28,
+            "approvals_observed_within_h": 0,
+            "supported": true,
+            "earliest_entry_scenario": 0.0,
+            "latest_entry_scenario": 0.03448275862068961,
+            "mature_entry_cohort_n": 28,
+            "mature_cohort_approvals_by_h": 0,
+            "mature_cohort_fraction": 0.0
+          },
+          {
+            "years": 8,
+            "estimate": 0.10256410256410253,
+            "unapproved_observed_through_h": 8,
+            "approvals_observed_within_h": 2,
+            "supported": true,
+            "earliest_entry_scenario": 0.10256410256410253,
+            "latest_entry_scenario": 0.09482758620689646,
+            "mature_entry_cohort_n": 9,
+            "mature_cohort_approvals_by_h": 1,
+            "mature_cohort_fraction": 0.1111111111111111
+          },
+          {
+            "years": 10,
+            "estimate": 0.10256410256410253,
+            "unapproved_observed_through_h": 3,
+            "approvals_observed_within_h": 2,
+            "supported": true,
+            "earliest_entry_scenario": 0.10256410256410253,
+            "latest_entry_scenario": 0.39655172413793094,
+            "mature_entry_cohort_n": 4,
+            "mature_cohort_approvals_by_h": 1,
+            "mature_cohort_fraction": 0.25
+          },
+          {
+            "years": 12,
+            "estimate": null,
+            "unapproved_observed_through_h": 0,
+            "approvals_observed_within_h": 3,
+            "supported": false,
+            "earliest_entry_scenario": null,
+            "latest_entry_scenario": null,
+            "mature_entry_cohort_n": 0,
+            "mature_cohort_approvals_by_h": 0,
+            "mature_cohort_fraction": null
+          }
+        ],
+        "status_counts": {
+          "active": 29,
+          "approved": 3,
+          "failed": 15,
+          "unknown": 3
+        },
+        "observed_approved_fraction": 0.06,
+        "members": [
+          "aav9cln7",
+          "ab1001",
+          "abo101",
+          "abo102",
+          "alnhtt02",
+          "alnsod",
+          "amt130",
+          "amt162",
+          "apazunersen",
+          "atgtx501",
+          "biib078",
+          "biib105",
+          "biib132",
+          "cln301",
+          "etx101",
+          "exg001307",
+          "gc101",
+          "idua_lvv",
+          "ion283",
+          "lysgm101",
+          "lyssaf302",
+          "ngn101",
+          "ngn401",
+          "nkg001",
+          "obudanersen",
+          "pbgm01",
+          "pr001_gd2",
+          "qrl201",
+          "rugonersen",
+          "salanersen",
+          "tofersen",
+          "tominersen",
+          "tsha102",
+          "ttx381",
+          "vesemnogenelantuparvovec",
+          "vo659",
+          "wve003",
+          "wve004",
+          "wve120101",
+          "wve120102",
+          "zilganersen",
+          "zorevunersen",
+          "otl201",
+          "axoaavgm1",
+          "rgx181",
+          "pbkr03",
+          "tsha101",
+          "fbx101",
+          "tsha118",
+          "egt101"
+        ],
+        "unresolved_outcomes": [
+          "pbkr03",
+          "tsha118",
+          "egt101"
+        ]
+      },
+      "recent_2020_2024": {
+        "n": 35,
+        "curve": [
+          {
+            "years": 5.171800136892539,
+            "risk_set": 11,
+            "approvals": 1,
+            "estimate": 0.09090909090909094
+          }
+        ],
+        "horizons": [
+          {
+            "years": 3,
+            "estimate": 0.0,
+            "unapproved_observed_through_h": 28,
+            "approvals_observed_within_h": 0,
+            "supported": true,
+            "earliest_entry_scenario": 0.0,
+            "latest_entry_scenario": 0.0,
+            "mature_entry_cohort_n": 28,
+            "mature_cohort_approvals_by_h": 0,
+            "mature_cohort_fraction": 0.0
+          },
+          {
+            "years": 5,
+            "estimate": 0.0,
+            "unapproved_observed_through_h": 13,
+            "approvals_observed_within_h": 0,
+            "supported": true,
+            "earliest_entry_scenario": 0.0,
+            "latest_entry_scenario": 0.0714285714285714,
+            "mature_entry_cohort_n": 13,
+            "mature_cohort_approvals_by_h": 0,
+            "mature_cohort_fraction": 0.0
+          },
+          {
+            "years": 8,
+            "estimate": null,
+            "unapproved_observed_through_h": 0,
+            "approvals_observed_within_h": 1,
+            "supported": false,
+            "earliest_entry_scenario": null,
+            "latest_entry_scenario": null,
+            "mature_entry_cohort_n": 0,
+            "mature_cohort_approvals_by_h": 0,
+            "mature_cohort_fraction": null
+          },
+          {
+            "years": 10,
+            "estimate": null,
+            "unapproved_observed_through_h": 0,
+            "approvals_observed_within_h": 1,
+            "supported": false,
+            "earliest_entry_scenario": null,
+            "latest_entry_scenario": null,
+            "mature_entry_cohort_n": 0,
+            "mature_cohort_approvals_by_h": 0,
+            "mature_cohort_fraction": null
+          },
+          {
+            "years": 12,
+            "estimate": null,
+            "unapproved_observed_through_h": 0,
+            "approvals_observed_within_h": 1,
+            "supported": false,
+            "earliest_entry_scenario": null,
+            "latest_entry_scenario": null,
+            "mature_entry_cohort_n": 0,
+            "mature_cohort_approvals_by_h": 0,
+            "mature_cohort_fraction": null
+          }
+        ],
+        "status_counts": {
+          "active": 24,
+          "failed": 8,
+          "approved": 1,
+          "unknown": 2
+        },
+        "observed_approved_fraction": 0.02857142857142857,
+        "members": [
+          "aav9cln7",
+          "ab1001",
+          "alnhtt02",
+          "alnsod",
+          "amt130",
+          "amt162",
+          "apazunersen",
+          "biib105",
+          "biib132",
+          "etx101",
+          "exg001307",
+          "gc101",
+          "ion283",
+          "lysgm101",
+          "ngn101",
+          "ngn401",
+          "nkg001",
+          "obudanersen",
+          "pbgm01",
+          "qrl201",
+          "rugonersen",
+          "salanersen",
+          "tsha102",
+          "ttx381",
+          "vesemnogenelantuparvovec",
+          "vo659",
+          "wve003",
+          "wve004",
+          "zilganersen",
+          "zorevunersen",
+          "rgx181",
+          "pbkr03",
+          "tsha101",
+          "fbx101",
+          "tsha118"
+        ],
+        "unresolved_outcomes": [
+          "pbkr03",
+          "tsha118"
+        ]
+      }
+    },
+    "S4_CNS_ASO": {
+      "label": "CNS + genetic medicine + ASO",
+      "all_2010_2024": {
+        "n": 20,
+        "curve": [
+          {
+            "years": 5.171800136892539,
+            "risk_set": 13,
+            "approvals": 1,
+            "estimate": 0.07692307692307687
+          },
+          {
+            "years": 5.478439425051334,
+            "risk_set": 11,
+            "approvals": 1,
+            "estimate": 0.16083916083916083
+          },
+          {
+            "years": 6.8145106091718,
+            "risk_set": 6,
+            "approvals": 1,
+            "estimate": 0.3006993006993006
+          }
+        ],
+        "horizons": [
+          {
+            "years": 3,
+            "estimate": 0.0,
+            "unapproved_observed_through_h": 19,
+            "approvals_observed_within_h": 0,
+            "supported": true,
+            "earliest_entry_scenario": 0.0,
+            "latest_entry_scenario": 0.0,
+            "mature_entry_cohort_n": 19,
+            "mature_cohort_approvals_by_h": 0,
+            "mature_cohort_fraction": 0.0
+          },
+          {
+            "years": 5,
+            "estimate": 0.0,
+            "unapproved_observed_through_h": 14,
+            "approvals_observed_within_h": 0,
+            "supported": true,
+            "earliest_entry_scenario": 0.0,
+            "latest_entry_scenario": 0.1428571428571428,
+            "mature_entry_cohort_n": 14,
+            "mature_cohort_approvals_by_h": 0,
+            "mature_cohort_fraction": 0.0
+          },
+          {
+            "years": 8,
+            "estimate": 0.3006993006993006,
+            "unapproved_observed_through_h": 5,
+            "approvals_observed_within_h": 3,
+            "supported": true,
+            "earliest_entry_scenario": 0.3006993006993006,
+            "latest_entry_scenario": 0.26530612244897944,
+            "mature_entry_cohort_n": 7,
+            "mature_cohort_approvals_by_h": 2,
+            "mature_cohort_fraction": 0.2857142857142857
+          },
+          {
+            "years": 10,
+            "estimate": 0.3006993006993006,
+            "unapproved_observed_through_h": 2,
+            "approvals_observed_within_h": 3,
+            "supported": true,
+            "earliest_entry_scenario": 0.3006993006993006,
+            "latest_entry_scenario": 0.26530612244897944,
+            "mature_entry_cohort_n": 4,
+            "mature_cohort_approvals_by_h": 2,
+            "mature_cohort_fraction": 0.5
+          },
+          {
+            "years": 12,
+            "estimate": 0.3006993006993006,
+            "unapproved_observed_through_h": 1,
+            "approvals_observed_within_h": 3,
+            "supported": true,
+            "earliest_entry_scenario": 0.3006993006993006,
+            "latest_entry_scenario": 0.26530612244897944,
+            "mature_entry_cohort_n": 2,
+            "mature_cohort_approvals_by_h": 1,
+            "mature_cohort_fraction": 0.5
+          }
+        ],
+        "status_counts": {
+          "failed": 9,
+          "active": 8,
+          "approved": 3
+        },
+        "observed_approved_fraction": 0.15,
+        "members": [
+          "apazunersen",
+          "biib078",
+          "biib105",
+          "biib132",
+          "ion283",
+          "isis333611",
+          "nusinersen",
+          "obudanersen",
+          "qrl201",
+          "rugonersen",
+          "salanersen",
+          "tofersen",
+          "tominersen",
+          "vo659",
+          "wve003",
+          "wve004",
+          "wve120101",
+          "wve120102",
+          "zilganersen",
+          "zorevunersen"
+        ],
+        "unresolved_outcomes": []
+      },
+      "recent_2015_2024": {
+        "n": 18,
+        "curve": [
+          {
+            "years": 5.171800136892539,
+            "risk_set": 11,
+            "approvals": 1,
+            "estimate": 0.09090909090909094
+          },
+          {
+            "years": 6.8145106091718,
+            "risk_set": 5,
+            "approvals": 1,
+            "estimate": 0.2727272727272727
+          }
+        ],
+        "horizons": [
+          {
+            "years": 3,
+            "estimate": 0.0,
+            "unapproved_observed_through_h": 17,
+            "approvals_observed_within_h": 0,
+            "supported": true,
+            "earliest_entry_scenario": 0.0,
+            "latest_entry_scenario": 0.0,
+            "mature_entry_cohort_n": 17,
+            "mature_cohort_approvals_by_h": 0,
+            "mature_cohort_fraction": 0.0
+          },
+          {
+            "years": 5,
+            "estimate": 0.0,
+            "unapproved_observed_through_h": 12,
+            "approvals_observed_within_h": 0,
+            "supported": true,
+            "earliest_entry_scenario": 0.0,
+            "latest_entry_scenario": 0.08333333333333337,
+            "mature_entry_cohort_n": 12,
+            "mature_cohort_approvals_by_h": 0,
+            "mature_cohort_fraction": 0.0
+          },
+          {
+            "years": 8,
+            "estimate": 0.2727272727272727,
+            "unapproved_observed_through_h": 4,
+            "approvals_observed_within_h": 2,
+            "supported": true,
+            "earliest_entry_scenario": 0.2727272727272727,
+            "latest_entry_scenario": 0.23611111111111116,
+            "mature_entry_cohort_n": 5,
+            "mature_cohort_approvals_by_h": 1,
+            "mature_cohort_fraction": 0.2
+          },
+          {
+            "years": 10,
+            "estimate": 0.2727272727272727,
+            "unapproved_observed_through_h": 1,
+            "approvals_observed_within_h": 2,
+            "supported": true,
+            "earliest_entry_scenario": 0.2727272727272727,
+            "latest_entry_scenario": 0.23611111111111116,
+            "mature_entry_cohort_n": 2,
+            "mature_cohort_approvals_by_h": 1,
+            "mature_cohort_fraction": 0.5
+          },
+          {
+            "years": 12,
+            "estimate": null,
+            "unapproved_observed_through_h": 0,
+            "approvals_observed_within_h": 2,
+            "supported": false,
+            "earliest_entry_scenario": null,
+            "latest_entry_scenario": null,
+            "mature_entry_cohort_n": 0,
+            "mature_cohort_approvals_by_h": 0,
+            "mature_cohort_fraction": null
+          }
+        ],
+        "status_counts": {
+          "failed": 8,
+          "active": 8,
+          "approved": 2
+        },
+        "observed_approved_fraction": 0.1111111111111111,
+        "members": [
+          "apazunersen",
+          "biib078",
+          "biib105",
+          "biib132",
+          "ion283",
+          "obudanersen",
+          "qrl201",
+          "rugonersen",
+          "salanersen",
+          "tofersen",
+          "tominersen",
+          "vo659",
+          "wve003",
+          "wve004",
+          "wve120101",
+          "wve120102",
+          "zilganersen",
+          "zorevunersen"
+        ],
+        "unresolved_outcomes": []
+      },
+      "recent_2020_2024": {
+        "n": 13,
+        "curve": [
+          {
+            "years": 5.171800136892539,
+            "risk_set": 6,
+            "approvals": 1,
+            "estimate": 0.16666666666666663
+          }
+        ],
+        "horizons": [
+          {
+            "years": 3,
+            "estimate": 0.0,
+            "unapproved_observed_through_h": 12,
+            "approvals_observed_within_h": 0,
+            "supported": true,
+            "earliest_entry_scenario": 0.0,
+            "latest_entry_scenario": 0.0,
+            "mature_entry_cohort_n": 12,
+            "mature_cohort_approvals_by_h": 0,
+            "mature_cohort_fraction": 0.0
+          },
+          {
+            "years": 5,
+            "estimate": 0.0,
+            "unapproved_observed_through_h": 7,
+            "approvals_observed_within_h": 0,
+            "supported": true,
+            "earliest_entry_scenario": 0.0,
+            "latest_entry_scenario": 0.1428571428571428,
+            "mature_entry_cohort_n": 7,
+            "mature_cohort_approvals_by_h": 0,
+            "mature_cohort_fraction": 0.0
+          },
+          {
+            "years": 8,
+            "estimate": null,
+            "unapproved_observed_through_h": 0,
+            "approvals_observed_within_h": 1,
+            "supported": false,
+            "earliest_entry_scenario": null,
+            "latest_entry_scenario": null,
+            "mature_entry_cohort_n": 0,
+            "mature_cohort_approvals_by_h": 0,
+            "mature_cohort_fraction": null
+          },
+          {
+            "years": 10,
+            "estimate": null,
+            "unapproved_observed_through_h": 0,
+            "approvals_observed_within_h": 1,
+            "supported": false,
+            "earliest_entry_scenario": null,
+            "latest_entry_scenario": null,
+            "mature_entry_cohort_n": 0,
+            "mature_cohort_approvals_by_h": 0,
+            "mature_cohort_fraction": null
+          },
+          {
+            "years": 12,
+            "estimate": null,
+            "unapproved_observed_through_h": 0,
+            "approvals_observed_within_h": 1,
+            "supported": false,
+            "earliest_entry_scenario": null,
+            "latest_entry_scenario": null,
+            "mature_entry_cohort_n": 0,
+            "mature_cohort_approvals_by_h": 0,
+            "mature_cohort_fraction": null
+          }
+        ],
+        "status_counts": {
+          "failed": 4,
+          "active": 8,
+          "approved": 1
+        },
+        "observed_approved_fraction": 0.07692307692307693,
+        "members": [
+          "apazunersen",
+          "biib105",
+          "biib132",
+          "ion283",
+          "obudanersen",
+          "qrl201",
+          "rugonersen",
+          "salanersen",
+          "vo659",
+          "wve003",
+          "wve004",
+          "zilganersen",
+          "zorevunersen"
+        ],
+        "unresolved_outcomes": []
+      }
+    },
+    "S5_CNS_IT_ASO": {
+      "label": "Above + intrathecal administration",
+      "all_2010_2024": {
+        "n": 20,
+        "curve": [
+          {
+            "years": 5.171800136892539,
+            "risk_set": 13,
+            "approvals": 1,
+            "estimate": 0.07692307692307687
+          },
+          {
+            "years": 5.478439425051334,
+            "risk_set": 11,
+            "approvals": 1,
+            "estimate": 0.16083916083916083
+          },
+          {
+            "years": 6.8145106091718,
+            "risk_set": 6,
+            "approvals": 1,
+            "estimate": 0.3006993006993006
+          }
+        ],
+        "horizons": [
+          {
+            "years": 3,
+            "estimate": 0.0,
+            "unapproved_observed_through_h": 19,
+            "approvals_observed_within_h": 0,
+            "supported": true,
+            "earliest_entry_scenario": 0.0,
+            "latest_entry_scenario": 0.0,
+            "mature_entry_cohort_n": 19,
+            "mature_cohort_approvals_by_h": 0,
+            "mature_cohort_fraction": 0.0
+          },
+          {
+            "years": 5,
+            "estimate": 0.0,
+            "unapproved_observed_through_h": 14,
+            "approvals_observed_within_h": 0,
+            "supported": true,
+            "earliest_entry_scenario": 0.0,
+            "latest_entry_scenario": 0.1428571428571428,
+            "mature_entry_cohort_n": 14,
+            "mature_cohort_approvals_by_h": 0,
+            "mature_cohort_fraction": 0.0
+          },
+          {
+            "years": 8,
+            "estimate": 0.3006993006993006,
+            "unapproved_observed_through_h": 5,
+            "approvals_observed_within_h": 3,
+            "supported": true,
+            "earliest_entry_scenario": 0.3006993006993006,
+            "latest_entry_scenario": 0.26530612244897944,
+            "mature_entry_cohort_n": 7,
+            "mature_cohort_approvals_by_h": 2,
+            "mature_cohort_fraction": 0.2857142857142857
+          },
+          {
+            "years": 10,
+            "estimate": 0.3006993006993006,
+            "unapproved_observed_through_h": 2,
+            "approvals_observed_within_h": 3,
+            "supported": true,
+            "earliest_entry_scenario": 0.3006993006993006,
+            "latest_entry_scenario": 0.26530612244897944,
+            "mature_entry_cohort_n": 4,
+            "mature_cohort_approvals_by_h": 2,
+            "mature_cohort_fraction": 0.5
+          },
+          {
+            "years": 12,
+            "estimate": 0.3006993006993006,
+            "unapproved_observed_through_h": 1,
+            "approvals_observed_within_h": 3,
+            "supported": true,
+            "earliest_entry_scenario": 0.3006993006993006,
+            "latest_entry_scenario": 0.26530612244897944,
+            "mature_entry_cohort_n": 2,
+            "mature_cohort_approvals_by_h": 1,
+            "mature_cohort_fraction": 0.5
+          }
+        ],
+        "status_counts": {
+          "failed": 9,
+          "active": 8,
+          "approved": 3
+        },
+        "observed_approved_fraction": 0.15,
+        "members": [
+          "apazunersen",
+          "biib078",
+          "biib105",
+          "biib132",
+          "ion283",
+          "isis333611",
+          "nusinersen",
+          "obudanersen",
+          "qrl201",
+          "rugonersen",
+          "salanersen",
+          "tofersen",
+          "tominersen",
+          "vo659",
+          "wve003",
+          "wve004",
+          "wve120101",
+          "wve120102",
+          "zilganersen",
+          "zorevunersen"
+        ],
+        "unresolved_outcomes": []
+      },
+      "recent_2015_2024": {
+        "n": 18,
+        "curve": [
+          {
+            "years": 5.171800136892539,
+            "risk_set": 11,
+            "approvals": 1,
+            "estimate": 0.09090909090909094
+          },
+          {
+            "years": 6.8145106091718,
+            "risk_set": 5,
+            "approvals": 1,
+            "estimate": 0.2727272727272727
+          }
+        ],
+        "horizons": [
+          {
+            "years": 3,
+            "estimate": 0.0,
+            "unapproved_observed_through_h": 17,
+            "approvals_observed_within_h": 0,
+            "supported": true,
+            "earliest_entry_scenario": 0.0,
+            "latest_entry_scenario": 0.0,
+            "mature_entry_cohort_n": 17,
+            "mature_cohort_approvals_by_h": 0,
+            "mature_cohort_fraction": 0.0
+          },
+          {
+            "years": 5,
+            "estimate": 0.0,
+            "unapproved_observed_through_h": 12,
+            "approvals_observed_within_h": 0,
+            "supported": true,
+            "earliest_entry_scenario": 0.0,
+            "latest_entry_scenario": 0.08333333333333337,
+            "mature_entry_cohort_n": 12,
+            "mature_cohort_approvals_by_h": 0,
+            "mature_cohort_fraction": 0.0
+          },
+          {
+            "years": 8,
+            "estimate": 0.2727272727272727,
+            "unapproved_observed_through_h": 4,
+            "approvals_observed_within_h": 2,
+            "supported": true,
+            "earliest_entry_scenario": 0.2727272727272727,
+            "latest_entry_scenario": 0.23611111111111116,
+            "mature_entry_cohort_n": 5,
+            "mature_cohort_approvals_by_h": 1,
+            "mature_cohort_fraction": 0.2
+          },
+          {
+            "years": 10,
+            "estimate": 0.2727272727272727,
+            "unapproved_observed_through_h": 1,
+            "approvals_observed_within_h": 2,
+            "supported": true,
+            "earliest_entry_scenario": 0.2727272727272727,
+            "latest_entry_scenario": 0.23611111111111116,
+            "mature_entry_cohort_n": 2,
+            "mature_cohort_approvals_by_h": 1,
+            "mature_cohort_fraction": 0.5
+          },
+          {
+            "years": 12,
+            "estimate": null,
+            "unapproved_observed_through_h": 0,
+            "approvals_observed_within_h": 2,
+            "supported": false,
+            "earliest_entry_scenario": null,
+            "latest_entry_scenario": null,
+            "mature_entry_cohort_n": 0,
+            "mature_cohort_approvals_by_h": 0,
+            "mature_cohort_fraction": null
+          }
+        ],
+        "status_counts": {
+          "failed": 8,
+          "active": 8,
+          "approved": 2
+        },
+        "observed_approved_fraction": 0.1111111111111111,
+        "members": [
+          "apazunersen",
+          "biib078",
+          "biib105",
+          "biib132",
+          "ion283",
+          "obudanersen",
+          "qrl201",
+          "rugonersen",
+          "salanersen",
+          "tofersen",
+          "tominersen",
+          "vo659",
+          "wve003",
+          "wve004",
+          "wve120101",
+          "wve120102",
+          "zilganersen",
+          "zorevunersen"
+        ],
+        "unresolved_outcomes": []
+      },
+      "recent_2020_2024": {
+        "n": 13,
+        "curve": [
+          {
+            "years": 5.171800136892539,
+            "risk_set": 6,
+            "approvals": 1,
+            "estimate": 0.16666666666666663
+          }
+        ],
+        "horizons": [
+          {
+            "years": 3,
+            "estimate": 0.0,
+            "unapproved_observed_through_h": 12,
+            "approvals_observed_within_h": 0,
+            "supported": true,
+            "earliest_entry_scenario": 0.0,
+            "latest_entry_scenario": 0.0,
+            "mature_entry_cohort_n": 12,
+            "mature_cohort_approvals_by_h": 0,
+            "mature_cohort_fraction": 0.0
+          },
+          {
+            "years": 5,
+            "estimate": 0.0,
+            "unapproved_observed_through_h": 7,
+            "approvals_observed_within_h": 0,
+            "supported": true,
+            "earliest_entry_scenario": 0.0,
+            "latest_entry_scenario": 0.1428571428571428,
+            "mature_entry_cohort_n": 7,
+            "mature_cohort_approvals_by_h": 0,
+            "mature_cohort_fraction": 0.0
+          },
+          {
+            "years": 8,
+            "estimate": null,
+            "unapproved_observed_through_h": 0,
+            "approvals_observed_within_h": 1,
+            "supported": false,
+            "earliest_entry_scenario": null,
+            "latest_entry_scenario": null,
+            "mature_entry_cohort_n": 0,
+            "mature_cohort_approvals_by_h": 0,
+            "mature_cohort_fraction": null
+          },
+          {
+            "years": 10,
+            "estimate": null,
+            "unapproved_observed_through_h": 0,
+            "approvals_observed_within_h": 1,
+            "supported": false,
+            "earliest_entry_scenario": null,
+            "latest_entry_scenario": null,
+            "mature_entry_cohort_n": 0,
+            "mature_cohort_approvals_by_h": 0,
+            "mature_cohort_fraction": null
+          },
+          {
+            "years": 12,
+            "estimate": null,
+            "unapproved_observed_through_h": 0,
+            "approvals_observed_within_h": 1,
+            "supported": false,
+            "earliest_entry_scenario": null,
+            "latest_entry_scenario": null,
+            "mature_entry_cohort_n": 0,
+            "mature_cohort_approvals_by_h": 0,
+            "mature_cohort_fraction": null
+          }
+        ],
+        "status_counts": {
+          "failed": 4,
+          "active": 8,
+          "approved": 1
+        },
+        "observed_approved_fraction": 0.07692307692307693,
+        "members": [
+          "apazunersen",
+          "biib105",
+          "biib132",
+          "ion283",
+          "obudanersen",
+          "qrl201",
+          "rugonersen",
+          "salanersen",
+          "vo659",
+          "wve003",
+          "wve004",
+          "zilganersen",
+          "zorevunersen"
+        ],
+        "unresolved_outcomes": []
+      }
+    },
+    "S6_restoration": {
+      "label": "Above + deficient-protein restoration",
+      "all_2010_2024": {
+        "n": 7,
+        "curve": [
+          {
+            "years": 5.478439425051334,
+            "risk_set": 4,
+            "approvals": 1,
+            "estimate": 0.25
+          }
+        ],
+        "horizons": [
+          {
+            "years": 3,
+            "estimate": 0.0,
+            "unapproved_observed_through_h": 7,
+            "approvals_observed_within_h": 0,
+            "supported": true,
+            "earliest_entry_scenario": 0.0,
+            "latest_entry_scenario": 0.0,
+            "mature_entry_cohort_n": 7,
+            "mature_cohort_approvals_by_h": 0,
+            "mature_cohort_fraction": 0.0
+          },
+          {
+            "years": 5,
+            "estimate": 0.0,
+            "unapproved_observed_through_h": 4,
+            "approvals_observed_within_h": 0,
+            "supported": true,
+            "earliest_entry_scenario": 0.0,
+            "latest_entry_scenario": 0.25,
+            "mature_entry_cohort_n": 4,
+            "mature_cohort_approvals_by_h": 0,
+            "mature_cohort_fraction": 0.0
+          },
+          {
+            "years": 8,
+            "estimate": null,
+            "unapproved_observed_through_h": 0,
+            "approvals_observed_within_h": 1,
+            "supported": false,
+            "earliest_entry_scenario": null,
+            "latest_entry_scenario": null,
+            "mature_entry_cohort_n": 1,
+            "mature_cohort_approvals_by_h": 1,
+            "mature_cohort_fraction": 1.0
+          },
+          {
+            "years": 10,
+            "estimate": null,
+            "unapproved_observed_through_h": 0,
+            "approvals_observed_within_h": 1,
+            "supported": false,
+            "earliest_entry_scenario": null,
+            "latest_entry_scenario": null,
+            "mature_entry_cohort_n": 1,
+            "mature_cohort_approvals_by_h": 1,
+            "mature_cohort_fraction": 1.0
+          },
+          {
+            "years": 12,
+            "estimate": null,
+            "unapproved_observed_through_h": 0,
+            "approvals_observed_within_h": 1,
+            "supported": false,
+            "earliest_entry_scenario": null,
+            "latest_entry_scenario": null,
+            "mature_entry_cohort_n": 1,
+            "mature_cohort_approvals_by_h": 1,
+            "mature_cohort_fraction": 1.0
+          }
+        ],
+        "status_counts": {
+          "failed": 1,
+          "approved": 1,
+          "active": 5
+        },
+        "observed_approved_fraction": 0.14285714285714285,
+        "members": [
+          "apazunersen",
+          "nusinersen",
+          "obudanersen",
+          "qrl201",
+          "rugonersen",
+          "salanersen",
+          "zorevunersen"
+        ],
+        "unresolved_outcomes": []
+      },
+      "recent_2015_2024": {
+        "n": 6,
+        "curve": [],
+        "horizons": [
+          {
+            "years": 3,
+            "estimate": 0.0,
+            "unapproved_observed_through_h": 6,
+            "approvals_observed_within_h": 0,
+            "supported": true,
+            "earliest_entry_scenario": 0.0,
+            "latest_entry_scenario": 0.0,
+            "mature_entry_cohort_n": 6,
+            "mature_cohort_approvals_by_h": 0,
+            "mature_cohort_fraction": 0.0
+          },
+          {
+            "years": 5,
+            "estimate": 0.0,
+            "unapproved_observed_through_h": 3,
+            "approvals_observed_within_h": 0,
+            "supported": true,
+            "earliest_entry_scenario": 0.0,
+            "latest_entry_scenario": 0.0,
+            "mature_entry_cohort_n": 3,
+            "mature_cohort_approvals_by_h": 0,
+            "mature_cohort_fraction": 0.0
+          },
+          {
+            "years": 8,
+            "estimate": null,
+            "unapproved_observed_through_h": 0,
+            "approvals_observed_within_h": 0,
+            "supported": false,
+            "earliest_entry_scenario": null,
+            "latest_entry_scenario": null,
+            "mature_entry_cohort_n": 0,
+            "mature_cohort_approvals_by_h": 0,
+            "mature_cohort_fraction": null
+          },
+          {
+            "years": 10,
+            "estimate": null,
+            "unapproved_observed_through_h": 0,
+            "approvals_observed_within_h": 0,
+            "supported": false,
+            "earliest_entry_scenario": null,
+            "latest_entry_scenario": null,
+            "mature_entry_cohort_n": 0,
+            "mature_cohort_approvals_by_h": 0,
+            "mature_cohort_fraction": null
+          },
+          {
+            "years": 12,
+            "estimate": null,
+            "unapproved_observed_through_h": 0,
+            "approvals_observed_within_h": 0,
+            "supported": false,
+            "earliest_entry_scenario": null,
+            "latest_entry_scenario": null,
+            "mature_entry_cohort_n": 0,
+            "mature_cohort_approvals_by_h": 0,
+            "mature_cohort_fraction": null
+          }
+        ],
+        "status_counts": {
+          "failed": 1,
+          "active": 5
+        },
+        "observed_approved_fraction": 0.0,
+        "members": [
+          "apazunersen",
+          "obudanersen",
+          "qrl201",
+          "rugonersen",
+          "salanersen",
+          "zorevunersen"
+        ],
+        "unresolved_outcomes": []
+      },
+      "recent_2020_2024": {
+        "n": 6,
+        "curve": [],
+        "horizons": [
+          {
+            "years": 3,
+            "estimate": 0.0,
+            "unapproved_observed_through_h": 6,
+            "approvals_observed_within_h": 0,
+            "supported": true,
+            "earliest_entry_scenario": 0.0,
+            "latest_entry_scenario": 0.0,
+            "mature_entry_cohort_n": 6,
+            "mature_cohort_approvals_by_h": 0,
+            "mature_cohort_fraction": 0.0
+          },
+          {
+            "years": 5,
+            "estimate": 0.0,
+            "unapproved_observed_through_h": 3,
+            "approvals_observed_within_h": 0,
+            "supported": true,
+            "earliest_entry_scenario": 0.0,
+            "latest_entry_scenario": 0.0,
+            "mature_entry_cohort_n": 3,
+            "mature_cohort_approvals_by_h": 0,
+            "mature_cohort_fraction": 0.0
+          },
+          {
+            "years": 8,
+            "estimate": null,
+            "unapproved_observed_through_h": 0,
+            "approvals_observed_within_h": 0,
+            "supported": false,
+            "earliest_entry_scenario": null,
+            "latest_entry_scenario": null,
+            "mature_entry_cohort_n": 0,
+            "mature_cohort_approvals_by_h": 0,
+            "mature_cohort_fraction": null
+          },
+          {
+            "years": 10,
+            "estimate": null,
+            "unapproved_observed_through_h": 0,
+            "approvals_observed_within_h": 0,
+            "supported": false,
+            "earliest_entry_scenario": null,
+            "latest_entry_scenario": null,
+            "mature_entry_cohort_n": 0,
+            "mature_cohort_approvals_by_h": 0,
+            "mature_cohort_fraction": null
+          },
+          {
+            "years": 12,
+            "estimate": null,
+            "unapproved_observed_through_h": 0,
+            "approvals_observed_within_h": 0,
+            "supported": false,
+            "earliest_entry_scenario": null,
+            "latest_entry_scenario": null,
+            "mature_entry_cohort_n": 0,
+            "mature_cohort_approvals_by_h": 0,
+            "mature_cohort_fraction": null
+          }
+        ],
+        "status_counts": {
+          "failed": 1,
+          "active": 5
+        },
+        "observed_approved_fraction": 0.0,
+        "members": [
+          "apazunersen",
+          "obudanersen",
+          "qrl201",
+          "rugonersen",
+          "salanersen",
+          "zorevunersen"
+        ],
+        "unresolved_outcomes": []
+      }
+    },
+    "S7_closest": {
+      "label": "Above + closest neurodevelopmental rationale",
+      "all_2010_2024": {
+        "n": 4,
+        "curve": [],
+        "horizons": [
+          {
+            "years": 3,
+            "estimate": 0.0,
+            "unapproved_observed_through_h": 4,
+            "approvals_observed_within_h": 0,
+            "supported": true,
+            "earliest_entry_scenario": 0.0,
+            "latest_entry_scenario": 0.0,
+            "mature_entry_cohort_n": 4,
+            "mature_cohort_approvals_by_h": 0,
+            "mature_cohort_fraction": 0.0
+          },
+          {
+            "years": 5,
+            "estimate": 0.0,
+            "unapproved_observed_through_h": 3,
+            "approvals_observed_within_h": 0,
+            "supported": true,
+            "earliest_entry_scenario": 0.0,
+            "latest_entry_scenario": 0.0,
+            "mature_entry_cohort_n": 3,
+            "mature_cohort_approvals_by_h": 0,
+            "mature_cohort_fraction": 0.0
+          },
+          {
+            "years": 8,
+            "estimate": null,
+            "unapproved_observed_through_h": 0,
+            "approvals_observed_within_h": 0,
+            "supported": false,
+            "earliest_entry_scenario": null,
+            "latest_entry_scenario": null,
+            "mature_entry_cohort_n": 0,
+            "mature_cohort_approvals_by_h": 0,
+            "mature_cohort_fraction": null
+          },
+          {
+            "years": 10,
+            "estimate": null,
+            "unapproved_observed_through_h": 0,
+            "approvals_observed_within_h": 0,
+            "supported": false,
+            "earliest_entry_scenario": null,
+            "latest_entry_scenario": null,
+            "mature_entry_cohort_n": 0,
+            "mature_cohort_approvals_by_h": 0,
+            "mature_cohort_fraction": null
+          },
+          {
+            "years": 12,
+            "estimate": null,
+            "unapproved_observed_through_h": 0,
+            "approvals_observed_within_h": 0,
+            "supported": false,
+            "earliest_entry_scenario": null,
+            "latest_entry_scenario": null,
+            "mature_entry_cohort_n": 0,
+            "mature_cohort_approvals_by_h": 0,
+            "mature_cohort_fraction": null
+          }
+        ],
+        "status_counts": {
+          "failed": 1,
+          "active": 3
+        },
+        "observed_approved_fraction": 0.0,
+        "members": [
+          "apazunersen",
+          "obudanersen",
+          "rugonersen",
+          "zorevunersen"
+        ],
+        "unresolved_outcomes": []
+      },
+      "recent_2015_2024": {
+        "n": 4,
+        "curve": [],
+        "horizons": [
+          {
+            "years": 3,
+            "estimate": 0.0,
+            "unapproved_observed_through_h": 4,
+            "approvals_observed_within_h": 0,
+            "supported": true,
+            "earliest_entry_scenario": 0.0,
+            "latest_entry_scenario": 0.0,
+            "mature_entry_cohort_n": 4,
+            "mature_cohort_approvals_by_h": 0,
+            "mature_cohort_fraction": 0.0
+          },
+          {
+            "years": 5,
+            "estimate": 0.0,
+            "unapproved_observed_through_h": 3,
+            "approvals_observed_within_h": 0,
+            "supported": true,
+            "earliest_entry_scenario": 0.0,
+            "latest_entry_scenario": 0.0,
+            "mature_entry_cohort_n": 3,
+            "mature_cohort_approvals_by_h": 0,
+            "mature_cohort_fraction": 0.0
+          },
+          {
+            "years": 8,
+            "estimate": null,
+            "unapproved_observed_through_h": 0,
+            "approvals_observed_within_h": 0,
+            "supported": false,
+            "earliest_entry_scenario": null,
+            "latest_entry_scenario": null,
+            "mature_entry_cohort_n": 0,
+            "mature_cohort_approvals_by_h": 0,
+            "mature_cohort_fraction": null
+          },
+          {
+            "years": 10,
+            "estimate": null,
+            "unapproved_observed_through_h": 0,
+            "approvals_observed_within_h": 0,
+            "supported": false,
+            "earliest_entry_scenario": null,
+            "latest_entry_scenario": null,
+            "mature_entry_cohort_n": 0,
+            "mature_cohort_approvals_by_h": 0,
+            "mature_cohort_fraction": null
+          },
+          {
+            "years": 12,
+            "estimate": null,
+            "unapproved_observed_through_h": 0,
+            "approvals_observed_within_h": 0,
+            "supported": false,
+            "earliest_entry_scenario": null,
+            "latest_entry_scenario": null,
+            "mature_entry_cohort_n": 0,
+            "mature_cohort_approvals_by_h": 0,
+            "mature_cohort_fraction": null
+          }
+        ],
+        "status_counts": {
+          "failed": 1,
+          "active": 3
+        },
+        "observed_approved_fraction": 0.0,
+        "members": [
+          "apazunersen",
+          "obudanersen",
+          "rugonersen",
+          "zorevunersen"
+        ],
+        "unresolved_outcomes": []
+      },
+      "recent_2020_2024": {
+        "n": 4,
+        "curve": [],
+        "horizons": [
+          {
+            "years": 3,
+            "estimate": 0.0,
+            "unapproved_observed_through_h": 4,
+            "approvals_observed_within_h": 0,
+            "supported": true,
+            "earliest_entry_scenario": 0.0,
+            "latest_entry_scenario": 0.0,
+            "mature_entry_cohort_n": 4,
+            "mature_cohort_approvals_by_h": 0,
+            "mature_cohort_fraction": 0.0
+          },
+          {
+            "years": 5,
+            "estimate": 0.0,
+            "unapproved_observed_through_h": 3,
+            "approvals_observed_within_h": 0,
+            "supported": true,
+            "earliest_entry_scenario": 0.0,
+            "latest_entry_scenario": 0.0,
+            "mature_entry_cohort_n": 3,
+            "mature_cohort_approvals_by_h": 0,
+            "mature_cohort_fraction": 0.0
+          },
+          {
+            "years": 8,
+            "estimate": null,
+            "unapproved_observed_through_h": 0,
+            "approvals_observed_within_h": 0,
+            "supported": false,
+            "earliest_entry_scenario": null,
+            "latest_entry_scenario": null,
+            "mature_entry_cohort_n": 0,
+            "mature_cohort_approvals_by_h": 0,
+            "mature_cohort_fraction": null
+          },
+          {
+            "years": 10,
+            "estimate": null,
+            "unapproved_observed_through_h": 0,
+            "approvals_observed_within_h": 0,
+            "supported": false,
+            "earliest_entry_scenario": null,
+            "latest_entry_scenario": null,
+            "mature_entry_cohort_n": 0,
+            "mature_cohort_approvals_by_h": 0,
+            "mature_cohort_fraction": null
+          },
+          {
+            "years": 12,
+            "estimate": null,
+            "unapproved_observed_through_h": 0,
+            "approvals_observed_within_h": 0,
+            "supported": false,
+            "earliest_entry_scenario": null,
+            "latest_entry_scenario": null,
+            "mature_entry_cohort_n": 0,
+            "mature_cohort_approvals_by_h": 0,
+            "mature_cohort_fraction": null
+          }
+        ],
+        "status_counts": {
+          "failed": 1,
+          "active": 3
+        },
+        "observed_approved_fraction": 0.0,
+        "members": [
+          "apazunersen",
+          "obudanersen",
+          "rugonersen",
+          "zorevunersen"
+        ],
+        "unresolved_outcomes": []
+      }
+    }
+  },
+  "classification_changes": [
+    {
+      "cluster": "ap101",
+      "change": "include in CNS without inherited-genetic restriction",
+      "indications": [
+        "ALS"
+      ]
+    },
+    {
+      "cluster": "astrorx",
+      "change": "include in CNS without inherited-genetic restriction",
+      "indications": [
+        "ALS"
+      ]
+    },
+    {
+      "cluster": "biib100",
+      "change": "include in CNS without inherited-genetic restriction",
+      "indications": [
+        "ALS"
+      ]
+    },
+    {
+      "cluster": "biib105",
+      "change": "include in CNS without inherited-genetic restriction",
+      "indications": [
+        "ALS"
+      ]
+    },
+    {
+      "cluster": "biib105",
+      "change": "ASO and intrathecal classification explicitly audited outside prior genetic-CNS set",
+      "deficient_protein_restoration": false,
+      "sources": [
+        "sources/pos_completion/als_history_BIIB105.json",
+        "sources/programme_histories_467_2026-12-01/disclosures/biib105_stop.meta.json"
+      ]
+    },
+    {
+      "cluster": "dnl747",
+      "change": "include in CNS without inherited-genetic restriction",
+      "indications": [
+        "ALS"
+      ]
+    },
+    {
+      "cluster": "gdc0134",
+      "change": "include in CNS without inherited-genetic restriction",
+      "indications": [
+        "ALS"
+      ]
+    },
+    {
+      "cluster": "ipl344",
+      "change": "include in CNS without inherited-genetic restriction",
+      "indications": [
+        "ALS"
+      ]
+    },
+    {
+      "cluster": "np001sodiumchlorite",
+      "change": "include in CNS without inherited-genetic restriction",
+      "indications": [
+        "ALS"
+      ]
+    },
+    {
+      "cluster": "nurown",
+      "change": "include in CNS without inherited-genetic restriction",
+      "indications": [
+        "ALS"
+      ]
+    },
+    {
+      "cluster": "ort247",
+      "change": "include in CNS without inherited-genetic restriction",
+      "indications": [
+        "ALS"
+      ]
+    },
+    {
+      "cluster": "prosetin",
+      "change": "include in CNS without inherited-genetic restriction",
+      "indications": [
+        "ALS"
+      ]
+    },
+    {
+      "cluster": "qrl101",
+      "change": "include in CNS without inherited-genetic restriction",
+      "indications": [
+        "ALS"
+      ]
+    },
+    {
+      "cluster": "qrl201",
+      "change": "include in CNS without inherited-genetic restriction",
+      "indications": [
+        "ALS"
+      ]
+    },
+    {
+      "cluster": "qrl201",
+      "change": "ASO and intrathecal classification explicitly audited outside prior genetic-CNS set",
+      "deficient_protein_restoration": true,
+      "sources": [
+        "sources/pos_completion/als_history_QRL-201.json",
+        "sources/programme_histories_467_2026-12-01/disclosures/qrl201_2024_nonconf.meta.json"
+      ]
+    },
+    {
+      "cluster": "sar443820",
+      "change": "include in CNS without inherited-genetic restriction",
+      "indications": [
+        "ALS"
+      ]
+    },
+    {
+      "cluster": "spg302",
+      "change": "include in CNS without inherited-genetic restriction",
+      "indications": [
+        "ALS"
+      ]
+    },
+    {
+      "cluster": "ttx381",
+      "change": "include in CNS without inherited-genetic restriction",
+      "indications": [
+        "NCL"
+      ]
+    },
+    {
+      "cluster": "vrg50635",
+      "change": "include in CNS without inherited-genetic restriction",
+      "indications": [
+        "ALS"
+      ]
+    },
+    {
+      "cluster": "vts270",
+      "change": "include in CNS without inherited-genetic restriction",
+      "indications": [
+        "Niemann-Pick C1"
+      ]
+    }
+  ],
+  "legacy_replication": [
+    {
+      "tier": "F1_selected_rare",
+      "n": 319,
+      "exact_numerical_reproduction": true
+    },
+    {
+      "tier": "F2_genetic_CNS",
+      "n": 89,
+      "exact_numerical_reproduction": true
+    },
+    {
+      "tier": "F3_genetic_medicine",
+      "n": 56,
+      "exact_numerical_reproduction": true
+    },
+    {
+      "tier": "F4_intrathecal_ASO",
+      "n": 18,
+      "exact_numerical_reproduction": true
+    },
+    {
+      "tier": "F5_protein_restoration",
+      "n": 6,
+      "exact_numerical_reproduction": true
+    },
+    {
+      "tier": "F6_closest_neurodevelopmental",
+      "n": 4,
+      "exact_numerical_reproduction": true
+    }
+  ]
+}

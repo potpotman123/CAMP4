@@ -1,0 +1,72 @@
+467-record history consolidation and qualified PoS funnel rerun
+1 December 2026 | Frozen outcome cutoff: 16 November 2026
+
+What is complete, and what is not
+All 467 input stop records now have a manually scoped focal drug and indication history assignment. They consolidate to 375 history containers across 316 focal names, removing 92 repeated records within the same scope. These are not 375 validated independent drug–indication samples. The expanded all-drugs/all-rare denominator and a BIO-style phase-transition calculation remain unfinished.
+
+The selected 319-molecule panel has been rerun with CNS replacing the inherited-genetic-CNS filter. No stop-enriched records were appended to that denominator. All six historical layers reproduce exactly before changing the CNS/modality masks. The new estimates below are conditional finite-horizon reference statistics, not an independently calibrated preclinical lifetime PoS for CMP-002.
+
+Consolidation and evidence coverage
+• 235 single named-indication histories; 87 mixed/basket scopes; 13 overlapping parents; 19 formulation/combination/non-originator scopes; 21 unresolved identities or therapeutic intents. The categories are workload dispositions, not exclusions from the master inventory.
+• 27 all-status registry batches, 28 fully paginated responses, 6,568 distinct query-hit trials. Including earlier original stop versions yields 6,599 unique indexed trials; 6,459 have a cached version on or before the cutoff. Post-cutoff versions remain visible but cannot supply frozen outcome evidence.
+• 307 histories have a dated, positive-enrollment candidate. Only 264 satisfy an explicit actual-start label as well. The difference is largely older records with missing start-type metadata. Discarding those would create documentation-era bias. None of these minima automatically establish the first dose or the first indication-specific patient.
+• 38 histories have zero enrollment or explicit no-dosing language in their own located stop records and no positive-enrollment candidate recovered in that scope. They require exposure adjudication; this does not prove nobody ever received the molecule elsewhere.
+• All 19 later-start alert groups reviewed; two additional controls preserve the known ABO101 transfer and reject an apparent bipolar-depression/MDD restart. Another 18 groups with ongoing labels in previously started studies were reviewed. These two alert sets overlap and must not be summed into a number of restarts.
+• All 199,342 inventory candidate pairs and 350,769 original source rows preserved. Focal-drug alias matching links 2,200 pairs for discovery. Comparator/background medicines from the same trial no longer acquire the focal drug’s stop history. Two exact scoped activity updates were accepted: esreboxetine–fibromyalgia and filgotinib–ankylosing spondylitis. No clinical-entry or phase-ready promotions were made automatically.
+
+What the restart checks actually changed
+Esreboxetine: the issuer confirms AXS14 is esreboxetine and FORWARD Phase III dosing by January15,2026. This is a same-molecule fibromyalgia restart. Do not start a fresh molecule clock, and do not apply the restart to postherpetic neuralgia.
+https://www.axsome.com/news/axsome-therapeutics-initiates-forward-phase-3-trial-of-axs-1-12646
+
+Dalcetrapib: DalCor’s dated disclosure and DAL302 trial support continued development in genotype-enriched post-ACS patients after the old Roche history. This does not establish approval or revive every lipid/COVID indication in the vendor catalogue.
+https://dalcorpharma.com/press-releases/dalcor-pharmaceuticals-announces-dal-gene-2-confirmatory-trial-and-closing-of-series-d-financing-round/
+
+ABO101: retain the previously corrected active status for Sangrail/SNG101, the original Abeona MPSIIIB asset. Arbor’s same-code PH1 drug is different. A 2022 Abeona stop cannot overwrite a later documented same-molecule transfer.
+Filgotinib: NCT05785611 includes a radiographic axSpA/ankylosing-spondylitis arm and actual enrollment under the later sponsor. Activity is registry-supported, not an approval assertion.
+Sym004/futuximab+modotuximab: a later Servier trial confirms restart/continuation, but that trial subsequently terminated. Later start is not synonymous with currently active.
+False-positive controls: JHL1101 in rituximab synonym lists does not prove that biosimilar was used; academic generic-drug research does not necessarily revive the original commercial formulation; a safety follow-up or benefit-access rollover does not establish a renewed registration programme; a newly listed but not-yet-recruiting trial does not establish dosing.
+Camlipixant: GSK’s July17,2026 release stops refractory-chronic-cough development while IBS development continues. The vendor Cough/Common cold label is broader than RCC, so this scoped evidence is retained without asserting an outcome for all cough or the ER formulation.
+https://www.gsk.com/en-gb/media/press-releases/gsk-provides-an-update-on-calm-1-and-calm-2-phase-iii-trials/
+
+Clinical-entry checks
+First enrollment, first dose, first disease-specific exposure, phase entry and restart are separate events. AVR-RD02 has a May2019 registry study start but its first Gaucher type1 dose was announced in July2020. HMI103 enrollment began June2022; first dosing was announced in January2023, while prior 31-week follow-up points to late2022. The announcement year must not be substituted mechanically for the dosing year. The nine matched selected-panel histories retain their earlier adjudicated entry intervals; contradictory/less precise newer records are logged, not used to silently change the time origin.
+JCAR015 has a cancelled zero-enrollment protocol but another trial with actual enrollment, so it did enter humans. SHP648 reports two enrolled participants but explicitly no drug dosing. VYHTT01’s zero-enrollment withdrawal is not rescued by a distinct next-generation vector. WVE004’s ALS/FTD basket cannot generate two independently dated samples without cohort-level exposure evidence. Voxelotor’s IPF stop cannot alter the selected SCD approval outcome.
+
+Qualified selected-panel rerun
+Layer | N | Approved / failed / active / unknown | Observed approved/N | Ten-year estimate | Nonapproved and still observed at 10 years
+Selected rare-disease panel; not all rare diseases | 319 | 42/116/127/34 | 13.2% | 21.5% | 73
+Within selected panel: CNS disease | 107 | 12/35/53/7 | 11.2% | 16.9% | 25
+CNS + genetic medicine | 59 | 7/20/29/3 | 11.9% | 20.2% | 9
+CNS + genetic medicine + ASO | 20 | 3/9/8/0 | 15.0% | 30.1% | 2
+Above + intrathecal administration | 20 | 3/9/8/0 | 15.0% | 30.1% | 2
+Above + deficient-protein restoration | 7 | 1/1/5/0 | 14.3% | not supported | 0
+Above + closest neurodevelopmental rationale | 4 | 0/1/3/0 | 0.0% | not supported | 0
+
+CNS adds 16 non-inherited ALS programmes plus one NCL and one Niemann-Pick C1 programme: 89 becomes107. BIIB105 and QRL201 were outside the prior genetic-CNS ASO classification list. Their ASO/intrathecal attributes are now explicitly checked, producing20 rather than18. QRL201 restores STMN2 protein, so the broad restoration tier becomes7; adult ALS remains outside the four closest developmental peers. All20 ASOs in this selected CNS set are intrathecal, so the additional route filter does not reduce N. This is not evidence that every CNS ASO is intrathecal.
+
+The20 CNS/IT ASOs: apazunersen, biib078, biib105, biib132, ion283, isis333611, nusinersen, obudanersen, qrl201, rugonersen, salanersen, tofersen, tominersen, vo659, wve003, wve004, wve120101, wve120102, zilganersen, zorevunersen.
+The seven restoration peers: apazunersen, nusinersen, obudanersen, qrl201, rugonersen, salanersen, zorevunersen.
+The four closest peers: apazunersen, obudanersen, rugonersen, zorevunersen.
+
+Interpretation for Needham’s25%
+The broad CNS figure falls from20.1% for genetic CNS to16.9% for CNS without the genetic restriction. This illustrates sensitivity to peer definitions; it does not show that removing the genetic requirement causally changes success. The ASO result is30.1%, versus three approvals/20=15% observed to date. Administrative censoring, not extra approvals, creates the difference. Only two nonapproved observations reach ten years in that layer. An equal-weight blend of these nested layers would count much of the same evidence repeatedly.
+For entrants from2015 onward, ten-year estimates are20.7% selected rare,13.3% CNS,10.3% CNS genetic medicine and27.3% CNS/IT ASO; the ASO tail has just one observation. No2020-onward layer supports a ten-year horizon. These recent-cohort views are saved to show uncertainty, not to claim a robust downward trend.
+The mature-entry-only comparator gives27/100=27.0% for the selected rare panel and7/32=21.9% for CNS by year10. For CNS/IT ASO it is2/4=50%, an uninformative tiny cohort. Every entrant old enough to reach ten years is counted, including early failures; no selection on surviving to year10. The four closest peers have no mature ten-year entrants.
+None of these figures validates25% for an undosed CMP002 programme. They concern already-clinical, purposively selected candidates with heterogeneous entry proxies. The stricter developmental restoration group remains immature. This release also cannot test whether Alzheimer explains the broader neurology penalty: the selected panel has no Alzheimer cohort.
+
+Outstanding work and model-entry decision
+Current disposition remains unresolved after historical stop evidence for362of375 containers. This does NOT mean362records lack information: their identity/scope, source statements, trial links and dated-study candidates are now organized. It means a historical sponsor stop, current trial label, or earliest retrieved trial is insufficient to assert final global programme status and first exposure. Thirteen containers have inherited or newly supported scoped dispositions. No claim is made that all375were fully adjudicated.
+The auditable histories, two scoped inventory corrections, entry-date conflicts and CNS/modality corrections can enter the research database now. The 467-record batch cannot enter the probability denominator by itself: it was selected for stop language. Balanced active/completed/approved discovery, canonical molecule–indication resolution, first-entry ascertainment and regulator-confirmed indication outcomes remain necessary before the all-drugs/all-rare rates or BIO-style transition LOA can be computed. Phase I/II labels and study completion dates have not been fabricated into transitions.
+An additional web search for every unresolved history would be expensive and often yield weaker proxies. This pass therefore stops at the documented evidence boundary, preserves the remaining flags and completes the independent selected-panel rerun. The next high-value expansion is balanced denominator coverage plus dated stage-event adjudication, not appending more failed trials to this selected sample.
+
+Files and reproducibility
+data/programme_histories_467_2026-12-01/programme_history_cards.json:375 scoped history records, review notes and source links.
+trial_to_history_map.json and manual_identity_scope_*.txt:every one of467input records and human mapping provenance.
+history_event_ledger.jsonl.gz:study-enrollment observations and historical stop statements; no automatic terminal failures or transitions.
+restart_adjudications.json / continuation_adjudications.json:all restart and current-label conflict reviews.
+primary_disclosure_adjudications.json / selected_peer_clock_audit.json:primary evidence and matched-peer clock decisions.
+full_inventory_history_overlay.jsonl.gz / accepted_inventory_updates.json:all199342pairs and the two scoped corrections. Earlier releases remain unchanged.
+selected_panel_rerun.json / selected_panel_rerun_observations.json:every new funnel member, all horizons, entry-date scenarios, recent-entry cohorts and mature-entry comparisons.
+sources/programme_histories_467_2026-12-01/:raw registry responses, exact request metadata, company-source retrieval results and explicitly labeled web-only readings. Seven of12direct disclosure requests succeeded; five were blocked. No OCR, paid access, new directSEC request or parallel agents.
+Offline build: consolidate_467_histories.py prepare; consolidate_467_histories.py fetch (uses complete cache); index_467_registry_histories.py; finalize_467_histories.py; rerun_selected_cns_funnel_2026_12_01.py. Human review inputs and supplemental aliases are versioned. No old builder or frozen output is overwritten.
+Validation: complete input conservation, exact legacy-curve reproduction, nested new filters, frozen cutoff, no-dose/type3Gaucher/JCAR015 controls, known restart preservation, source hashes and two-only status updates. Passing checks verify transformation consistency, not population representativeness.

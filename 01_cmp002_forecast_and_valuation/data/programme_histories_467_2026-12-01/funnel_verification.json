@@ -1,0 +1,16 @@
+{
+  "passed": true,
+  "checks": [
+    "all six legacy layers exactly reproduced",
+    "all new layers nested",
+    "319 observations and42approvals preserved",
+    "no historical dates/statuses altered",
+    "no stop-selected samples appended",
+    "mature entry comparator includes every eligible old entrant"
+  ],
+  "input_sha256": {
+    "data/evaluate_primary_followup/observations.json": "d68b50d49140475eae6552dd588294291ec08e39f5ce2e7b778bcc0b29e0ba7b",
+    "data/evaluate_primary_followup/funnel_results.json": "254fcf1424b88599bea3583592047238ba60b55d686db023e1438080bc66afb4",
+    "scripts/rerun_selected_cns_funnel_2026_12_01.py": "b52467b7ee0f97ac14750777f87723a8291d7314e2bd4d83af405733e6597e82"
+  }
+}
