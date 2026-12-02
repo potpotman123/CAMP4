@@ -1,0 +1,21 @@
+{
+  "parameters": {
+    "filter.advanced": "AREA[StudyType]INTERVENTIONAL",
+    "pageSize": 1000,
+    "countTotal": "true",
+    "format": "json",
+    "sort": "NCTId:asc",
+    "fields": "NCTId,NCTIdAlias,OrgStudyId,BriefTitle,OfficialTitle,StatusModule,LeadSponsor,Collaborator,ConditionsModule,StudyType,Phase,DesignPrimaryPurpose,EnrollmentInfo,ArmGroupLabel,ArmGroupType,InterventionType,InterventionName,InterventionOtherName,InterventionArmGroupLabel,IsFdaRegulatedDrug,ConditionBrowseModule,InterventionBrowseModule"
+  },
+  "limits": {
+    "max_pages": 550,
+    "max_decoded_bytes": 1500000000,
+    "min_seconds_between_requests": 0.6,
+    "requests_per_page_max": 2,
+    "no_disease_or_modality_or_geography_filter": true
+  },
+  "prepared_before_fetch": true,
+  "cutoff_for_later_adjudication": "2026-11-16",
+  "coverage": "all registered interventional trials; all development statuses",
+  "limitations": "Includes devices/behavioural/other interventions for later eligibility review. Registry coverage is not worldwide programme completeness. Unknown status is not programme failure. Trial records are not adjudicated drug-indication programmes or a PoS denominator."
+}

@@ -1,0 +1,110 @@
+Full-inventory execution specification | 1 December 2026
+
+Question: What remains between the entire 199,342-candidate Evaluate inventory
+and an outcome-neutral, nested drug-indication PoS cohort? Replace the prior
+failure-queue-first work order with inventory-wide evidence coverage.
+
+Unit and clocks
+Every one of the 350,769 source rows and 199,342 vendor-product/indication
+candidates is preserved. These are not already 199,342 independent programmes.
+Primary ultimate unit remains canonical molecule x development indication;
+uncertainty must cluster by molecule. Candidate ingredient families are not
+automatically accepted canonical programmes. FDA outcome cutoff remains
+16 November 2026; proposed inception window remains 2010-2024.
+
+Two estimands remain distinct: BIO-style multiplication of resolved phase
+transition probabilities in a calendar window, and cumulative FDA approval by
+time since indication clinical entry. The first does not require universal
+first-ever dosing dates, but does require properly scoped phase episodes,
+advancements and programme-level suspensions. The second requires inception
+and observation dates. Neither equals preclinical lifetime PoS for CMP-002.
+
+Sources and access
+1. Frozen full Evaluate export and prior accepted evidence, reused locally.
+2. One outcome-unrestricted ClinicalTrials.gov metadata census via public API,
+   rather than 199,342 searches. All interventional studies, no phase, disease,
+   company, date, country or status filter. Up to 550 pages / 1.5 GB decoded;
+   pages cached and hashed; stop on 403/429, pagination/count mismatch or cap.
+   Only protocol identifiers, title, status/dates, phase/enrollment, sponsor,
+   disease, drug aliases, arm assignments and derived ontology terms. No
+   patient data, investigator contact fields, trial results tables or OCR.
+3. Orphanet/INSERM June 2026 public structured alignment and epidemiology
+   releases (CC BY 4.0), two downloads. Disease synonyms and prevalence types
+   are preserved. Orphanet reference membership is an explicit sensitivity
+   definition; it is not automatically US prevalence <200,000.
+4. Existing frozen 16 November Drugs@FDA bulk snapshot. Product-level matching
+   supplies regulatory leads; it does not establish approval in every disease.
+   Exact vendor indication dates are joined to FDA application/action dates,
+   submission classes, and label/letter/review URLs. ANDA applications are
+   excluded from that matching action queue; no document is downloaded or OCRed.
+   Even a matching labeling action is not automatically indication approval.
+
+Transformations
+Classify the 853 indication labels once, not per candidate. Exact normalized
+names, explicit synonym mappings and ambiguity flags; no generic substring
+matching or implicit parent-to-subtype substitution. Psychiatric disorders,
+peripheral neuromuscular disorders and ambiguous systemic/CNS conditions remain
+separate from the CNS-primary-disease filter. The genetic-etiology restriction
+is removed. Malignant-disease text screening is distinct from supportive care.
+
+Rarity: separate validated US, Europe and worldwide point-prevalence classes.
+Do not convert annual incidence, birth prevalence or counts of published cases
+into living prevalence. Conflicting geographic classes => unresolved. A class-
+only numeric zero is missing average, not zero prevalence. Classes at most
+5/10,000 are a conservative US screen (under 200,000 for population below
+400 million); Europe threshold-boundary ambiguity is flagged. Worldwide
+prevalence is a geographic proxy. Broad labels can hide both rare and common
+subtypes. A disease absent from Orphanet is not thereby nonrare.
+
+Identity: group identical complete ingredient expressions only for vendor
+small-molecule-chemistry entities. Preserve salts, combinations, biologics,
+biosimilars, constructs and formulations as unresolved where needed. Save
+membership and source rows. This mechanical family is useful for discovery,
+not permission to mix originator and reformulation histories. Transfer prior
+audited ASO annotations to named sodium salts only, not global salt stripping.
+
+Trial linkage: inverted exact intervention-name/other-name index, not titles
+or all-drug x all-condition multiplication. Preserve shared aliases and
+conflicting identities. Explicit comparator-only roles cannot supply focal
+drug phase entry. A single experimental drug per experimental arm, uniquely
+matched disease, industry lead sponsorship, positive actual enrollment,
+actual start and pre-cutoff source version supply strict review candidates.
+Trials explicitly described as healthy-volunteer/subject studies in the title
+are retained as molecule-level evidence but cannot automatically establish
+indication-specific entry, even when the condition field names a disease.
+Mixed phases remain mixed. Missing legacy start-date type and broader
+enrollment evidence are retained in a separate inclusive view. No-hit is not
+failure, absence of clinical exposure, or an exclusion.
+
+Sources updated after cutoff remain in the index and missingness counts; they
+do not automatically enter strict as-of-cutoff phase anchors. This can favor
+older reporting patterns and cannot be treated as representative by itself.
+Earliest observed trial is not automatically first-ever indication entry.
+Phase-I healthy-volunteer studies cannot be copied into every later indication.
+Phase-II-first indication development cannot silently become Phase-I entry.
+
+Nested filters
+All eligible clinical drug-indication programmes -> all rare diseases including
+oncology -> non-oncology rare -> CNS -> gene/RNA-directed modality -> ASO ->
+intrathecal -> deficient-protein restoration -> closest neurodevelopmental
+rationale. Separately, all CNS branches directly from all drugs, including
+Alzheimer and non-Alzheimer comparisons. Preserve pass / fail / unknown at
+each filter. Show catalogue screening counts separately from adjudicated n.
+
+Acceptance and stopping rules
+Reconcile all source membership, hash pages, deduplicate NCT IDs, reconcile
+reported totals, enforce nested masks, and inspect a deterministic stratified
+sample including no-match and non-approval records. Preserve prior approvals,
+failures and restarts. Generate an all-candidate history master, disease and
+identity crosswalks, dated phase-advancement candidates, coverage and missing-
+evidence queues. Do not output a new PoS from current statuses, a subset with
+easy documentation, trial stops, or product-level FDA matches. If programme-
+level failures/indication approvals remain unascertained, state exactly what
+is incomplete. Expanding discovery cannot substitute for those outcome data.
+
+Why this route
+Local normalization and one API index scale with records/aliases, not with
+199,342 individual research searches. Structured references avoid mass OCR.
+Primary programme-event adjudication remains the expensive step. Complete
+historical vendor events would reduce that work much more than faster
+computers or additional copies of the same current-status inventory.

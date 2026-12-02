@@ -1,0 +1,2566 @@
+{
+  "scope": "20 source-linked cases reviewed across strict and non-strict strata; other20 no-link records inspected for queue coverage only, no external validation claimed",
+  "independently_validated_global_accuracy": false,
+  "reviewed": [
+    {
+      "candidate_pair_id": "EV-100585-2642b13a8231",
+      "review_note": "Sildenafil family link to sublingual formulation; already-approved-indication flag present. Not new molecule-indication entry and not a new PoS observation.",
+      "record_at_review": {
+        "accepted_current_status": null,
+        "accepted_scoped_history_id": null,
+        "aso": false,
+        "broad_indication": false,
+        "candidate_ingredient_disease_family": "ING-6677f44979e72aa0|IND-2642b13a8231bde1",
+        "candidate_pair_id": "EV-100585-2642b13a8231",
+        "canonical_programme_id": null,
+        "closest_ndd_mechanism": null,
+        "cns": false,
+        "entry_view_ready": false,
+        "evidence_grade": "inventory-wide candidate normalization; not a fully adjudicated programme",
+        "gene_rna": false,
+        "identity_family_size": 35,
+        "indication_id": "IND-2642b13a8231bde1",
+        "intrathecal": null,
+        "names": [
+          "Sildenafil Citrate"
+        ],
+        "oncology": false,
+        "orphanet_reference": null,
+        "phase_view_ready": false,
+        "protein_restoration": null,
+        "rare_eu": null,
+        "rare_us": null,
+        "rare_worldwide_proxy": null,
+        "raw_ww_statuses": [
+          "Abandoned - Approved",
+          "Disposed - Marketed",
+          "Marketed",
+          "Pre-filing (generics)",
+          "Transferred (M&A) - Marketed",
+          "Withdrawn"
+        ],
+        "regulatory_product_match_count": 55,
+        "scope_lane": "generic_path_review",
+        "source_rows": [
+          641,
+          8446,
+          10287,
+          16441,
+          25297,
+          26866,
+          39715,
+          45915,
+          49575,
+          53151,
+          53550,
+          68640,
+          75157,
+          75421,
+          76284,
+          80764,
+          80787,
+          81510,
+          85374,
+          87004,
+          94514,
+          95563,
+          95766,
+          96649,
+          96997,
+          98717,
+          99860,
+          104166,
+          107067,
+          107216,
+          110635,
+          111015,
+          111661,
+          111848,
+          112740,
+          113903,
+          119526,
+          126409,
+          128149,
+          128599,
+          129565,
+          133519,
+          133826,
+          136247,
+          139298,
+          139429,
+          140587,
+          141524,
+          141711,
+          143401,
+          157021,
+          157658,
+          157665,
+          160468,
+          170217,
+          172183,
+          180323,
+          180435,
+          181167,
+          181627,
+          183079,
+          183347,
+          186255,
+          186888,
+          200353,
+          200512,
+          207872,
+          209066,
+          211377,
+          211420,
+          216990,
+          219273,
+          219445,
+          219841,
+          225762,
+          230426,
+          231676,
+          234760,
+          239996,
+          281291,
+          298729,
+          306510
+        ],
+        "vendor_clinical_signal": true,
+        "vendor_flags": [
+          "generic_status_signal",
+          "clinical_or_market_status_signal",
+          "multiple_date_values",
+          "shared_alias_across_vendor_ids",
+          "shared_generic_expression_across_vendor_ids",
+          "transfer_or_disposal_present"
+        ],
+        "vendor_indication": "Erectile dysfunction",
+        "vendor_indication_approval_dates": [
+          "2012-03-07",
+          "2012-11-06",
+          "2013-02-28",
+          "2015-11-18",
+          "2016-03-09",
+          "2019-03-22"
+        ],
+        "vendor_product_id": "100585",
+        "earliest_FDA_product_approval_candidate": "1998-03-27",
+        "first_anchor_after_product_approval": true,
+        "first_anchor_after_vendor_indication_approval": true,
+        "registry_product_trial_count": 313,
+        "registry_unique_product_trial_count": 180,
+        "registry_indication_link_count": 36,
+        "registry_strict_phase_anchor_count": 1,
+        "registry_inclusive_positive_enrollment_count": 2,
+        "observed_entry_window": "2010_2024_observed",
+        "first_strict_observed_trial": {
+          "nct_id": "NCT03510338",
+          "start": {
+            "date": "2018-05-08",
+            "type": "ACTUAL"
+          },
+          "phases": [
+            "PHASE1"
+          ],
+          "source_file": "sources/full_inventory_2026-12-01/registry/page_0217.json.gz",
+          "source_pointer": "/studies/352"
+        },
+        "earliest_phase_anchors": {
+          "1": {
+            "nct_id": "NCT03510338",
+            "start": {
+              "date": "2018-05-08",
+              "type": "ACTUAL"
+            },
+            "source_file": "sources/full_inventory_2026-12-01/registry/page_0217.json.gz",
+            "source_pointer": "/studies/352"
+          }
+        },
+        "remaining_gates": [
+          "canonical molecule and exact development-indication scope",
+          "first-ever entry versus reformulation/repurposing",
+          "FDA registration intent",
+          "indication-specific approval or programme-level failure; unresolved retained"
+        ]
+      },
+      "primary_evidence_read": {
+        "family": "ING-6677f44979e72aa0",
+        "indication_id": "IND-2642b13a8231bde1",
+        "nct_id": "NCT03510338",
+        "source_file": "sources/full_inventory_2026-12-01/registry/page_0217.json.gz",
+        "source_pointer": "/studies/352",
+        "matched_aliases": [
+          "n4s001"
+        ],
+        "intervention": "Sublingual sildenafil",
+        "unique_family_match": true,
+        "experimental": true,
+        "comparator_only": false,
+        "monotherapy_experimental_arm": true,
+        "single_disease_scope": true,
+        "phases": [
+          "PHASE1"
+        ],
+        "start": {
+          "date": "2018-05-08",
+          "type": "ACTUAL"
+        },
+        "start_bounds": [
+          "2018-05-08",
+          "2018-05-08"
+        ],
+        "enrollment": {
+          "count": 12,
+          "type": "ACTUAL"
+        },
+        "overall_status": "COMPLETED",
+        "why_stopped": null,
+        "lead_sponsor": {
+          "name": "N4 Pharma UK Ltd.",
+          "class": "INDUSTRY"
+        },
+        "industry_lead": true,
+        "bioequivalence": false,
+        "source_version_pre_cutoff": true,
+        "positive_enrollment_candidate": true,
+        "inclusive_positive_enrollment_candidate": true,
+        "strict_phase_anchor_candidate": true,
+        "phase_number": 1,
+        "current_trial_status_is_programme_outcome": false
+      }
+    },
+    {
+      "candidate_pair_id": "EV-14882-dd5cccabb286",
+      "review_note": "Mesalamine family link to Shire SPD476/MMX study, not proof this Salofalk listing was the tested formulation. 2005 observed date precedes inception window.",
+      "record_at_review": {
+        "accepted_current_status": null,
+        "accepted_scoped_history_id": null,
+        "aso": false,
+        "broad_indication": false,
+        "candidate_ingredient_disease_family": "ING-190f1ebc5370471e|IND-dd5cccabb2866641",
+        "candidate_pair_id": "EV-14882-dd5cccabb286",
+        "canonical_programme_id": null,
+        "closest_ndd_mechanism": null,
+        "cns": false,
+        "entry_view_ready": false,
+        "evidence_grade": "inventory-wide candidate normalization; not a fully adjudicated programme",
+        "gene_rna": false,
+        "identity_family_size": 23,
+        "indication_id": "IND-dd5cccabb2866641",
+        "intrathecal": null,
+        "names": [
+          "Salofalk"
+        ],
+        "oncology": false,
+        "orphanet_reference": null,
+        "phase_view_ready": false,
+        "protein_restoration": null,
+        "rare_eu": null,
+        "rare_us": null,
+        "rare_worldwide_proxy": null,
+        "raw_ww_statuses": [
+          "Marketed",
+          "Transferred (M&A) - Marketed"
+        ],
+        "regulatory_product_match_count": 45,
+        "scope_lane": "clinical_history_required",
+        "source_rows": [
+          74727,
+          88957,
+          99437,
+          109633,
+          133591,
+          219635,
+          266861
+        ],
+        "vendor_clinical_signal": true,
+        "vendor_flags": [
+          "clinical_or_market_status_signal",
+          "shared_alias_across_vendor_ids",
+          "shared_generic_expression_across_vendor_ids",
+          "transfer_or_disposal_present"
+        ],
+        "vendor_indication": "Ulcerative colitis",
+        "vendor_indication_approval_dates": [],
+        "vendor_product_id": "14882",
+        "earliest_FDA_product_approval_candidate": "1987-12-24",
+        "first_anchor_after_product_approval": true,
+        "first_anchor_after_vendor_indication_approval": false,
+        "registry_product_trial_count": 118,
+        "registry_unique_product_trial_count": 105,
+        "registry_indication_link_count": 44,
+        "registry_strict_phase_anchor_count": 6,
+        "registry_inclusive_positive_enrollment_count": 19,
+        "observed_entry_window": "pre_2010_observed",
+        "first_strict_observed_trial": {
+          "nct_id": "NCT00151892",
+          "start": {
+            "date": "2005-04-08",
+            "type": "ACTUAL"
+          },
+          "phases": [
+            "PHASE3"
+          ],
+          "source_file": "sources/full_inventory_2026-12-01/registry/page_0014.json.gz",
+          "source_pointer": "/studies/514"
+        },
+        "earliest_phase_anchors": {
+          "3": {
+            "nct_id": "NCT00151892",
+            "start": {
+              "date": "2005-04-08",
+              "type": "ACTUAL"
+            },
+            "source_file": "sources/full_inventory_2026-12-01/registry/page_0014.json.gz",
+            "source_pointer": "/studies/514"
+          },
+          "4": {
+            "nct_id": "NCT00446849",
+            "start": {
+              "date": "2007-05-01",
+              "type": "ACTUAL"
+            },
+            "source_file": "sources/full_inventory_2026-12-01/registry/page_0033.json.gz",
+            "source_pointer": "/studies/345"
+          }
+        },
+        "remaining_gates": [
+          "canonical molecule and exact development-indication scope",
+          "first-ever entry versus reformulation/repurposing",
+          "FDA registration intent",
+          "indication-specific approval or programme-level failure; unresolved retained"
+        ]
+      },
+      "primary_evidence_read": {
+        "family": "ING-190f1ebc5370471e",
+        "indication_id": "IND-dd5cccabb2866641",
+        "nct_id": "NCT00151892",
+        "source_file": "sources/full_inventory_2026-12-01/registry/page_0014.json.gz",
+        "source_pointer": "/studies/514",
+        "matched_aliases": [
+          "lialda",
+          "mesalamine",
+          "mesalazine",
+          "spd476"
+        ],
+        "intervention": "SPD476",
+        "unique_family_match": true,
+        "experimental": true,
+        "comparator_only": false,
+        "monotherapy_experimental_arm": true,
+        "single_disease_scope": true,
+        "phases": [
+          "PHASE3"
+        ],
+        "start": {
+          "date": "2005-04-08",
+          "type": "ACTUAL"
+        },
+        "start_bounds": [
+          "2005-04-08",
+          "2005-04-08"
+        ],
+        "enrollment": {
+          "count": 829,
+          "type": "ACTUAL"
+        },
+        "overall_status": "COMPLETED",
+        "why_stopped": null,
+        "lead_sponsor": {
+          "name": "Shire",
+          "class": "INDUSTRY"
+        },
+        "industry_lead": true,
+        "bioequivalence": false,
+        "source_version_pre_cutoff": true,
+        "positive_enrollment_candidate": true,
+        "inclusive_positive_enrollment_candidate": true,
+        "strict_phase_anchor_candidate": true,
+        "phase_number": 3,
+        "current_trial_status_is_programme_outcome": false
+      }
+    },
+    {
+      "candidate_pair_id": "EV-49565-f07f012027c0",
+      "review_note": "IV methylnaltrexone POI trial supports family-level historical clinical exposure in 2006. NRL011 product/formulation equivalence remains unadjudicated.",
+      "record_at_review": {
+        "accepted_current_status": null,
+        "accepted_scoped_history_id": null,
+        "aso": false,
+        "broad_indication": false,
+        "candidate_ingredient_disease_family": "ING-f316813c02b21248|IND-f07f012027c0d540",
+        "candidate_pair_id": "EV-49565-f07f012027c0",
+        "canonical_programme_id": null,
+        "closest_ndd_mechanism": null,
+        "cns": false,
+        "entry_view_ready": false,
+        "evidence_grade": "inventory-wide candidate normalization; not a fully adjudicated programme",
+        "gene_rna": false,
+        "identity_family_size": 4,
+        "indication_id": "IND-f07f012027c0d540",
+        "intrathecal": null,
+        "names": [
+          "NRL 011"
+        ],
+        "oncology": false,
+        "orphanet_reference": null,
+        "phase_view_ready": false,
+        "protein_restoration": null,
+        "rare_eu": null,
+        "rare_us": null,
+        "rare_worldwide_proxy": null,
+        "raw_ww_statuses": [
+          "Abandoned - Unclassified"
+        ],
+        "regulatory_product_match_count": 4,
+        "scope_lane": "clinical_exposure_unknown",
+        "source_rows": [
+          105609
+        ],
+        "vendor_clinical_signal": false,
+        "vendor_flags": [
+          "shared_alias_across_vendor_ids",
+          "shared_generic_expression_across_vendor_ids"
+        ],
+        "vendor_indication": "Post-operative ileus (POI)",
+        "vendor_indication_approval_dates": [],
+        "vendor_product_id": "49565",
+        "earliest_FDA_product_approval_candidate": "2008-04-24",
+        "first_anchor_after_product_approval": false,
+        "first_anchor_after_vendor_indication_approval": false,
+        "registry_product_trial_count": 37,
+        "registry_unique_product_trial_count": 37,
+        "registry_indication_link_count": 1,
+        "registry_strict_phase_anchor_count": 1,
+        "registry_inclusive_positive_enrollment_count": 1,
+        "observed_entry_window": "pre_2010_observed",
+        "first_strict_observed_trial": {
+          "nct_id": "NCT00401375",
+          "start": {
+            "date": "2006-10-31",
+            "type": "ACTUAL"
+          },
+          "phases": [
+            "PHASE3"
+          ],
+          "source_file": "sources/full_inventory_2026-12-01/registry/page_0030.json.gz",
+          "source_pointer": "/studies/373"
+        },
+        "earliest_phase_anchors": {
+          "3": {
+            "nct_id": "NCT00401375",
+            "start": {
+              "date": "2006-10-31",
+              "type": "ACTUAL"
+            },
+            "source_file": "sources/full_inventory_2026-12-01/registry/page_0030.json.gz",
+            "source_pointer": "/studies/373"
+          }
+        },
+        "remaining_gates": [
+          "canonical molecule and exact development-indication scope",
+          "first-ever entry versus reformulation/repurposing",
+          "FDA registration intent",
+          "indication-specific approval or programme-level failure; unresolved retained"
+        ]
+      },
+      "primary_evidence_read": {
+        "family": "ING-f316813c02b21248",
+        "indication_id": "IND-f07f012027c0d540",
+        "nct_id": "NCT00401375",
+        "source_file": "sources/full_inventory_2026-12-01/registry/page_0030.json.gz",
+        "source_pointer": "/studies/373",
+        "matched_aliases": [
+          "mntx"
+        ],
+        "intervention": "Methylnaltrexone",
+        "unique_family_match": true,
+        "experimental": true,
+        "comparator_only": false,
+        "monotherapy_experimental_arm": true,
+        "single_disease_scope": true,
+        "phases": [
+          "PHASE3"
+        ],
+        "start": {
+          "date": "2006-10-31",
+          "type": "ACTUAL"
+        },
+        "start_bounds": [
+          "2006-10-31",
+          "2006-10-31"
+        ],
+        "enrollment": {
+          "count": 524,
+          "type": "ACTUAL"
+        },
+        "overall_status": "COMPLETED",
+        "why_stopped": null,
+        "lead_sponsor": {
+          "name": "Bausch Health Americas, Inc.",
+          "class": "INDUSTRY"
+        },
+        "industry_lead": true,
+        "bioequivalence": false,
+        "source_version_pre_cutoff": true,
+        "positive_enrollment_candidate": true,
+        "inclusive_positive_enrollment_candidate": true,
+        "strict_phase_anchor_candidate": true,
+        "phase_number": 3,
+        "current_trial_status_is_programme_outcome": false
+      }
+    },
+    {
+      "candidate_pair_id": "EV-7453-2642b13a8231",
+      "review_note": "Nasal sildenafil listing matched a sublingual sildenafil trial at ingredient-family level. This is not a product-specific trial link.",
+      "record_at_review": {
+        "accepted_current_status": null,
+        "accepted_scoped_history_id": null,
+        "aso": false,
+        "broad_indication": false,
+        "candidate_ingredient_disease_family": "ING-6677f44979e72aa0|IND-2642b13a8231bde1",
+        "candidate_pair_id": "EV-7453-2642b13a8231",
+        "canonical_programme_id": null,
+        "closest_ndd_mechanism": null,
+        "cns": false,
+        "entry_view_ready": false,
+        "evidence_grade": "inventory-wide candidate normalization; not a fully adjudicated programme",
+        "gene_rna": false,
+        "identity_family_size": 35,
+        "indication_id": "IND-2642b13a8231bde1",
+        "intrathecal": null,
+        "names": [
+          "Nasal sildenafil"
+        ],
+        "oncology": false,
+        "orphanet_reference": null,
+        "phase_view_ready": false,
+        "protein_restoration": null,
+        "rare_eu": null,
+        "rare_us": null,
+        "rare_worldwide_proxy": null,
+        "raw_ww_statuses": [
+          "Abandoned - Pre-clinical"
+        ],
+        "regulatory_product_match_count": 55,
+        "scope_lane": "clinical_exposure_unknown",
+        "source_rows": [
+          1580
+        ],
+        "vendor_clinical_signal": false,
+        "vendor_flags": [
+          "only_nonclinical_status_signal",
+          "shared_alias_across_vendor_ids",
+          "shared_generic_expression_across_vendor_ids"
+        ],
+        "vendor_indication": "Erectile dysfunction",
+        "vendor_indication_approval_dates": [],
+        "vendor_product_id": "7453",
+        "earliest_FDA_product_approval_candidate": "1998-03-27",
+        "first_anchor_after_product_approval": true,
+        "first_anchor_after_vendor_indication_approval": false,
+        "registry_product_trial_count": 313,
+        "registry_unique_product_trial_count": 180,
+        "registry_indication_link_count": 36,
+        "registry_strict_phase_anchor_count": 1,
+        "registry_inclusive_positive_enrollment_count": 2,
+        "observed_entry_window": "2010_2024_observed",
+        "first_strict_observed_trial": {
+          "nct_id": "NCT03510338",
+          "start": {
+            "date": "2018-05-08",
+            "type": "ACTUAL"
+          },
+          "phases": [
+            "PHASE1"
+          ],
+          "source_file": "sources/full_inventory_2026-12-01/registry/page_0217.json.gz",
+          "source_pointer": "/studies/352"
+        },
+        "earliest_phase_anchors": {
+          "1": {
+            "nct_id": "NCT03510338",
+            "start": {
+              "date": "2018-05-08",
+              "type": "ACTUAL"
+            },
+            "source_file": "sources/full_inventory_2026-12-01/registry/page_0217.json.gz",
+            "source_pointer": "/studies/352"
+          }
+        },
+        "remaining_gates": [
+          "canonical molecule and exact development-indication scope",
+          "first-ever entry versus reformulation/repurposing",
+          "FDA registration intent",
+          "indication-specific approval or programme-level failure; unresolved retained"
+        ]
+      },
+      "primary_evidence_read": {
+        "family": "ING-6677f44979e72aa0",
+        "indication_id": "IND-2642b13a8231bde1",
+        "nct_id": "NCT03510338",
+        "source_file": "sources/full_inventory_2026-12-01/registry/page_0217.json.gz",
+        "source_pointer": "/studies/352",
+        "matched_aliases": [
+          "n4s001"
+        ],
+        "intervention": "Sublingual sildenafil",
+        "unique_family_match": true,
+        "experimental": true,
+        "comparator_only": false,
+        "monotherapy_experimental_arm": true,
+        "single_disease_scope": true,
+        "phases": [
+          "PHASE1"
+        ],
+        "start": {
+          "date": "2018-05-08",
+          "type": "ACTUAL"
+        },
+        "start_bounds": [
+          "2018-05-08",
+          "2018-05-08"
+        ],
+        "enrollment": {
+          "count": 12,
+          "type": "ACTUAL"
+        },
+        "overall_status": "COMPLETED",
+        "why_stopped": null,
+        "lead_sponsor": {
+          "name": "N4 Pharma UK Ltd.",
+          "class": "INDUSTRY"
+        },
+        "industry_lead": true,
+        "bioequivalence": false,
+        "source_version_pre_cutoff": true,
+        "positive_enrollment_candidate": true,
+        "inclusive_positive_enrollment_candidate": true,
+        "strict_phase_anchor_candidate": true,
+        "phase_number": 1,
+        "current_trial_status_is_programme_outcome": false
+      }
+    },
+    {
+      "candidate_pair_id": "EV-66570-2a8452dd6878",
+      "review_note": "EG12014 versus Herceptin experimental/comparator roles distinguish biosimilar development from originator. Pair eligibility and FDA outcome still require adjudication.",
+      "record_at_review": {
+        "accepted_current_status": null,
+        "accepted_scoped_history_id": null,
+        "aso": false,
+        "broad_indication": false,
+        "candidate_ingredient_disease_family": "VENDOR-66570|IND-2a8452dd6878e8a4",
+        "candidate_pair_id": "EV-66570-2a8452dd6878",
+        "canonical_programme_id": null,
+        "closest_ndd_mechanism": null,
+        "cns": false,
+        "entry_view_ready": false,
+        "evidence_grade": "inventory-wide candidate normalization; not a fully adjudicated programme",
+        "gene_rna": false,
+        "identity_family_size": 1,
+        "indication_id": "IND-2a8452dd6878e8a4",
+        "intrathecal": null,
+        "names": [
+          "Herwenda"
+        ],
+        "oncology": true,
+        "orphanet_reference": null,
+        "phase_view_ready": false,
+        "protein_restoration": null,
+        "rare_eu": null,
+        "rare_us": null,
+        "rare_worldwide_proxy": null,
+        "raw_ww_statuses": [
+          "Marketed",
+          "Phase III"
+        ],
+        "regulatory_product_match_count": 1,
+        "scope_lane": "clinical_history_required",
+        "source_rows": [
+          231467,
+          255284,
+          305854
+        ],
+        "vendor_clinical_signal": true,
+        "vendor_flags": [
+          "clinical_or_market_status_signal",
+          "shared_alias_across_vendor_ids",
+          "shared_generic_expression_across_vendor_ids"
+        ],
+        "vendor_indication": "Breast cancer",
+        "vendor_indication_approval_dates": [],
+        "vendor_product_id": "66570",
+        "earliest_FDA_product_approval_candidate": "1998-09-25",
+        "first_anchor_after_product_approval": true,
+        "first_anchor_after_vendor_indication_approval": false,
+        "registry_product_trial_count": 705,
+        "registry_unique_product_trial_count": 2,
+        "registry_indication_link_count": 279,
+        "registry_strict_phase_anchor_count": 1,
+        "registry_inclusive_positive_enrollment_count": 1,
+        "observed_entry_window": "2010_2024_observed",
+        "first_strict_observed_trial": {
+          "nct_id": "NCT03433313",
+          "start": {
+            "date": "2018-10-16",
+            "type": "ACTUAL"
+          },
+          "phases": [
+            "PHASE3"
+          ],
+          "source_file": "sources/full_inventory_2026-12-01/registry/page_0212.json.gz",
+          "source_pointer": "/studies/836"
+        },
+        "earliest_phase_anchors": {
+          "3": {
+            "nct_id": "NCT03433313",
+            "start": {
+              "date": "2018-10-16",
+              "type": "ACTUAL"
+            },
+            "source_file": "sources/full_inventory_2026-12-01/registry/page_0212.json.gz",
+            "source_pointer": "/studies/836"
+          }
+        },
+        "remaining_gates": [
+          "canonical molecule and exact development-indication scope",
+          "first-ever entry versus reformulation/repurposing",
+          "FDA registration intent",
+          "indication-specific approval or programme-level failure; unresolved retained"
+        ]
+      },
+      "primary_evidence_read": {
+        "family": "VENDOR-66570",
+        "indication_id": "IND-2a8452dd6878e8a4",
+        "nct_id": "NCT03433313",
+        "source_file": "sources/full_inventory_2026-12-01/registry/page_0212.json.gz",
+        "source_pointer": "/studies/836",
+        "matched_aliases": [
+          "eg12014"
+        ],
+        "intervention": "EG12014",
+        "unique_family_match": true,
+        "experimental": true,
+        "comparator_only": false,
+        "monotherapy_experimental_arm": true,
+        "single_disease_scope": true,
+        "phases": [
+          "PHASE3"
+        ],
+        "start": {
+          "date": "2018-10-16",
+          "type": "ACTUAL"
+        },
+        "start_bounds": [
+          "2018-10-16",
+          "2018-10-16"
+        ],
+        "enrollment": {
+          "count": 807,
+          "type": "ACTUAL"
+        },
+        "overall_status": "COMPLETED",
+        "why_stopped": null,
+        "lead_sponsor": {
+          "name": "EirGenix, Inc.",
+          "class": "INDUSTRY"
+        },
+        "industry_lead": true,
+        "bioequivalence": false,
+        "source_version_pre_cutoff": true,
+        "positive_enrollment_candidate": true,
+        "inclusive_positive_enrollment_candidate": true,
+        "strict_phase_anchor_candidate": true,
+        "phase_number": 3,
+        "current_trial_status_is_programme_outcome": false
+      }
+    },
+    {
+      "candidate_pair_id": "EV-208684-035d6962b3c7",
+      "review_note": "Ribupatide obesity Phase II actual start 2026-03-04 is outside proposed 2010-2024 inception window; first observed is not proven first ever.",
+      "record_at_review": {
+        "accepted_current_status": null,
+        "accepted_scoped_history_id": null,
+        "aso": false,
+        "broad_indication": false,
+        "candidate_ingredient_disease_family": "VENDOR-208684|IND-035d6962b3c70c02",
+        "candidate_pair_id": "EV-208684-035d6962b3c7",
+        "canonical_programme_id": null,
+        "closest_ndd_mechanism": null,
+        "cns": false,
+        "entry_view_ready": false,
+        "evidence_grade": "inventory-wide candidate normalization; not a fully adjudicated programme",
+        "gene_rna": false,
+        "identity_family_size": 1,
+        "indication_id": "IND-035d6962b3c70c02",
+        "intrathecal": null,
+        "names": [
+          "Ribupatide"
+        ],
+        "oncology": false,
+        "orphanet_reference": null,
+        "phase_view_ready": false,
+        "protein_restoration": null,
+        "rare_eu": null,
+        "rare_us": null,
+        "rare_worldwide_proxy": null,
+        "raw_ww_statuses": [
+          "Filed",
+          "Phase III"
+        ],
+        "regulatory_product_match_count": 0,
+        "scope_lane": "clinical_history_required",
+        "source_rows": [
+          264140,
+          318610
+        ],
+        "vendor_clinical_signal": true,
+        "vendor_flags": [
+          "clinical_or_market_status_signal",
+          "shared_alias_across_vendor_ids",
+          "shared_generic_expression_across_vendor_ids"
+        ],
+        "vendor_indication": "Obesity",
+        "vendor_indication_approval_dates": [],
+        "vendor_product_id": "208684",
+        "earliest_FDA_product_approval_candidate": null,
+        "first_anchor_after_product_approval": false,
+        "first_anchor_after_vendor_indication_approval": false,
+        "registry_product_trial_count": 20,
+        "registry_unique_product_trial_count": 6,
+        "registry_indication_link_count": 5,
+        "registry_strict_phase_anchor_count": 1,
+        "registry_inclusive_positive_enrollment_count": 2,
+        "observed_entry_window": "2025_plus_or_boundary",
+        "first_strict_observed_trial": {
+          "nct_id": "NCT07458269",
+          "start": {
+            "date": "2026-03-04",
+            "type": "ACTUAL"
+          },
+          "phases": [
+            "PHASE2"
+          ],
+          "source_file": "sources/full_inventory_2026-12-01/registry/page_0439.json.gz",
+          "source_pointer": "/studies/843"
+        },
+        "earliest_phase_anchors": {
+          "2": {
+            "nct_id": "NCT07458269",
+            "start": {
+              "date": "2026-03-04",
+              "type": "ACTUAL"
+            },
+            "source_file": "sources/full_inventory_2026-12-01/registry/page_0439.json.gz",
+            "source_pointer": "/studies/843"
+          }
+        },
+        "remaining_gates": [
+          "canonical molecule and exact development-indication scope",
+          "first-ever entry versus reformulation/repurposing",
+          "FDA registration intent",
+          "indication-specific approval or programme-level failure; unresolved retained"
+        ]
+      },
+      "primary_evidence_read": {
+        "family": "VENDOR-208684",
+        "indication_id": "IND-035d6962b3c70c02",
+        "nct_id": "NCT07458269",
+        "source_file": "sources/full_inventory_2026-12-01/registry/page_0439.json.gz",
+        "source_pointer": "/studies/843",
+        "matched_aliases": [
+          "kai9531",
+          "ribupatide"
+        ],
+        "intervention": "Ribupatide",
+        "unique_family_match": true,
+        "experimental": true,
+        "comparator_only": false,
+        "monotherapy_experimental_arm": true,
+        "single_disease_scope": true,
+        "phases": [
+          "PHASE2"
+        ],
+        "start": {
+          "date": "2026-03-04",
+          "type": "ACTUAL"
+        },
+        "start_bounds": [
+          "2026-03-04",
+          "2026-03-04"
+        ],
+        "enrollment": {
+          "count": 264,
+          "type": "ACTUAL"
+        },
+        "overall_status": "ACTIVE_NOT_RECRUITING",
+        "why_stopped": null,
+        "lead_sponsor": {
+          "name": "Kailera",
+          "class": "INDUSTRY"
+        },
+        "industry_lead": true,
+        "bioequivalence": false,
+        "source_version_pre_cutoff": true,
+        "positive_enrollment_candidate": true,
+        "inclusive_positive_enrollment_candidate": true,
+        "strict_phase_anchor_candidate": true,
+        "phase_number": 2,
+        "current_trial_status_is_programme_outcome": false
+      }
+    },
+    {
+      "candidate_pair_id": "EV-197-b456613800be",
+      "review_note": "Abatacept psoriatic arthritis Phase III trial supports a same-disease later phase. Cannot infer Phase I start or first product approval from this trial.",
+      "record_at_review": {
+        "accepted_current_status": null,
+        "accepted_scoped_history_id": null,
+        "aso": false,
+        "broad_indication": false,
+        "candidate_ingredient_disease_family": "VENDOR-197|IND-b456613800be8414",
+        "candidate_pair_id": "EV-197-b456613800be",
+        "canonical_programme_id": null,
+        "closest_ndd_mechanism": null,
+        "cns": false,
+        "entry_view_ready": false,
+        "evidence_grade": "inventory-wide candidate normalization; not a fully adjudicated programme",
+        "gene_rna": false,
+        "identity_family_size": 1,
+        "indication_id": "IND-b456613800be8414",
+        "intrathecal": null,
+        "names": [
+          "Orencia"
+        ],
+        "oncology": false,
+        "orphanet_reference": null,
+        "phase_view_ready": false,
+        "protein_restoration": null,
+        "rare_eu": null,
+        "rare_us": null,
+        "rare_worldwide_proxy": null,
+        "raw_ww_statuses": [
+          "Abandoned - Phase II",
+          "Marketed"
+        ],
+        "regulatory_product_match_count": 1,
+        "scope_lane": "clinical_history_required",
+        "source_rows": [
+          15221,
+          65306,
+          197783
+        ],
+        "vendor_clinical_signal": true,
+        "vendor_flags": [
+          "clinical_or_market_status_signal",
+          "shared_alias_across_vendor_ids",
+          "shared_generic_expression_across_vendor_ids"
+        ],
+        "vendor_indication": "Arthritis, psoriatic",
+        "vendor_indication_approval_dates": [
+          "2017-06-30"
+        ],
+        "vendor_product_id": "197",
+        "earliest_FDA_product_approval_candidate": "2005-12-23",
+        "first_anchor_after_product_approval": true,
+        "first_anchor_after_vendor_indication_approval": false,
+        "registry_product_trial_count": 164,
+        "registry_unique_product_trial_count": 107,
+        "registry_indication_link_count": 4,
+        "registry_strict_phase_anchor_count": 1,
+        "registry_inclusive_positive_enrollment_count": 1,
+        "observed_entry_window": "2010_2024_observed",
+        "first_strict_observed_trial": {
+          "nct_id": "NCT01860976",
+          "start": {
+            "date": "2013-06-17",
+            "type": "ACTUAL"
+          },
+          "phases": [
+            "PHASE3"
+          ],
+          "source_file": "sources/full_inventory_2026-12-01/registry/page_0118.json.gz",
+          "source_pointer": "/studies/810"
+        },
+        "earliest_phase_anchors": {
+          "3": {
+            "nct_id": "NCT01860976",
+            "start": {
+              "date": "2013-06-17",
+              "type": "ACTUAL"
+            },
+            "source_file": "sources/full_inventory_2026-12-01/registry/page_0118.json.gz",
+            "source_pointer": "/studies/810"
+          }
+        },
+        "remaining_gates": [
+          "canonical molecule and exact development-indication scope",
+          "first-ever entry versus reformulation/repurposing",
+          "FDA registration intent",
+          "indication-specific approval or programme-level failure; unresolved retained"
+        ]
+      },
+      "primary_evidence_read": {
+        "family": "VENDOR-197",
+        "indication_id": "IND-b456613800be8414",
+        "nct_id": "NCT01860976",
+        "source_file": "sources/full_inventory_2026-12-01/registry/page_0118.json.gz",
+        "source_pointer": "/studies/810",
+        "matched_aliases": [
+          "abatacept",
+          "orencia"
+        ],
+        "intervention": "Abatacept",
+        "unique_family_match": true,
+        "experimental": true,
+        "comparator_only": false,
+        "monotherapy_experimental_arm": true,
+        "single_disease_scope": true,
+        "phases": [
+          "PHASE3"
+        ],
+        "start": {
+          "date": "2013-06-17",
+          "type": "ACTUAL"
+        },
+        "start_bounds": [
+          "2013-06-17",
+          "2013-06-17"
+        ],
+        "enrollment": {
+          "count": 489,
+          "type": "ACTUAL"
+        },
+        "overall_status": "COMPLETED",
+        "why_stopped": null,
+        "lead_sponsor": {
+          "name": "Bristol-Myers Squibb",
+          "class": "INDUSTRY"
+        },
+        "industry_lead": true,
+        "bioequivalence": false,
+        "source_version_pre_cutoff": true,
+        "positive_enrollment_candidate": true,
+        "inclusive_positive_enrollment_candidate": true,
+        "strict_phase_anchor_candidate": true,
+        "phase_number": 3,
+        "current_trial_status_is_programme_outcome": false
+      }
+    },
+    {
+      "candidate_pair_id": "EV-61874-df3594c631c8",
+      "review_note": "BAT2206 biosimilar trial condition says psoriasis but title explicitly says healthy subjects. Added global healthy-title flag and removed from strict indication-entry anchors; retained molecule-level evidence.",
+      "record_at_review": {
+        "accepted_current_status": null,
+        "accepted_scoped_history_id": null,
+        "aso": false,
+        "broad_indication": false,
+        "candidate_ingredient_disease_family": "VENDOR-61874|IND-df3594c631c8e555",
+        "candidate_pair_id": "EV-61874-df3594c631c8",
+        "canonical_programme_id": null,
+        "closest_ndd_mechanism": null,
+        "cns": false,
+        "entry_view_ready": false,
+        "evidence_grade": "inventory-wide candidate normalization; not a fully adjudicated programme",
+        "gene_rna": false,
+        "identity_family_size": 1,
+        "indication_id": "IND-df3594c631c8e555",
+        "intrathecal": null,
+        "names": [
+          "Starjemza"
+        ],
+        "oncology": false,
+        "orphanet_reference": null,
+        "phase_view_ready": false,
+        "protein_restoration": null,
+        "rare_eu": null,
+        "rare_us": null,
+        "rare_worldwide_proxy": null,
+        "raw_ww_statuses": [
+          "Marketed",
+          "Phase III",
+          "Pre-clinical"
+        ],
+        "regulatory_product_match_count": 3,
+        "scope_lane": "clinical_history_required",
+        "source_rows": [
+          207014,
+          270764,
+          317601,
+          318786,
+          320791,
+          324789
+        ],
+        "vendor_clinical_signal": true,
+        "vendor_flags": [
+          "clinical_or_market_status_signal",
+          "shared_alias_across_vendor_ids",
+          "shared_generic_expression_across_vendor_ids"
+        ],
+        "vendor_indication": "Psoriasis",
+        "vendor_indication_approval_dates": [
+          "2025-05-22"
+        ],
+        "vendor_product_id": "61874",
+        "earliest_FDA_product_approval_candidate": "2009-09-25",
+        "first_anchor_after_product_approval": true,
+        "first_anchor_after_vendor_indication_approval": false,
+        "registry_product_trial_count": 96,
+        "registry_unique_product_trial_count": 2,
+        "registry_indication_link_count": 25,
+        "registry_strict_phase_anchor_count": 1,
+        "registry_inclusive_positive_enrollment_count": 1,
+        "observed_entry_window": "2010_2024_observed",
+        "first_strict_observed_trial": {
+          "nct_id": "NCT04371185",
+          "start": {
+            "date": "2020-08-08",
+            "type": "ACTUAL"
+          },
+          "phases": [
+            "PHASE1"
+          ],
+          "source_file": "sources/full_inventory_2026-12-01/registry/page_0266.json.gz",
+          "source_pointer": "/studies/752"
+        },
+        "earliest_phase_anchors": {
+          "1": {
+            "nct_id": "NCT04371185",
+            "start": {
+              "date": "2020-08-08",
+              "type": "ACTUAL"
+            },
+            "source_file": "sources/full_inventory_2026-12-01/registry/page_0266.json.gz",
+            "source_pointer": "/studies/752"
+          }
+        },
+        "remaining_gates": [
+          "canonical molecule and exact development-indication scope",
+          "first-ever entry versus reformulation/repurposing",
+          "FDA registration intent",
+          "indication-specific approval or programme-level failure; unresolved retained"
+        ]
+      },
+      "primary_evidence_read": {
+        "family": "VENDOR-61874",
+        "indication_id": "IND-df3594c631c8e555",
+        "nct_id": "NCT04371185",
+        "source_file": "sources/full_inventory_2026-12-01/registry/page_0266.json.gz",
+        "source_pointer": "/studies/752",
+        "matched_aliases": [
+          "bat2206"
+        ],
+        "intervention": "BAT2206",
+        "unique_family_match": true,
+        "experimental": true,
+        "comparator_only": false,
+        "monotherapy_experimental_arm": true,
+        "single_disease_scope": true,
+        "phases": [
+          "PHASE1"
+        ],
+        "start": {
+          "date": "2020-08-08",
+          "type": "ACTUAL"
+        },
+        "start_bounds": [
+          "2020-08-08",
+          "2020-08-08"
+        ],
+        "enrollment": {
+          "count": 270,
+          "type": "ACTUAL"
+        },
+        "overall_status": "COMPLETED",
+        "why_stopped": null,
+        "lead_sponsor": {
+          "name": "Bio-Thera Solutions",
+          "class": "INDUSTRY"
+        },
+        "industry_lead": true,
+        "bioequivalence": false,
+        "source_version_pre_cutoff": true,
+        "positive_enrollment_candidate": true,
+        "inclusive_positive_enrollment_candidate": true,
+        "strict_phase_anchor_candidate": true,
+        "phase_number": 1,
+        "current_trial_status_is_programme_outcome": false
+      }
+    },
+    {
+      "candidate_pair_id": "EV-5827-fbc82faaff50",
+      "review_note": "AC0010MA NSCLC Phase I with actual enrollment supports an observed clinical-stage candidate; US registration intent/FDA outcome unresolved.",
+      "record_at_review": {
+        "accepted_current_status": null,
+        "accepted_scoped_history_id": null,
+        "aso": false,
+        "broad_indication": false,
+        "candidate_ingredient_disease_family": "ING-3368a9903854309b|IND-fbc82faaff50ed3d",
+        "candidate_pair_id": "EV-5827-fbc82faaff50",
+        "canonical_programme_id": null,
+        "closest_ndd_mechanism": null,
+        "cns": false,
+        "entry_view_ready": false,
+        "evidence_grade": "inventory-wide candidate normalization; not a fully adjudicated programme",
+        "gene_rna": false,
+        "identity_family_size": 1,
+        "indication_id": "IND-fbc82faaff50ed3d",
+        "intrathecal": null,
+        "names": [
+          "Fujovee"
+        ],
+        "oncology": true,
+        "orphanet_reference": null,
+        "phase_view_ready": false,
+        "protein_restoration": null,
+        "rare_eu": null,
+        "rare_us": null,
+        "rare_worldwide_proxy": null,
+        "raw_ww_statuses": [
+          "Phase III",
+          "Transferred (M&A) - Phase III"
+        ],
+        "regulatory_product_match_count": 0,
+        "scope_lane": "clinical_history_required",
+        "source_rows": [
+          243213,
+          252757,
+          292441,
+          345847,
+          345949
+        ],
+        "vendor_clinical_signal": true,
+        "vendor_flags": [
+          "clinical_or_market_status_signal",
+          "transfer_or_disposal_present"
+        ],
+        "vendor_indication": "Non-small cell lung cancer (NSCLC)",
+        "vendor_indication_approval_dates": [],
+        "vendor_product_id": "5827",
+        "earliest_FDA_product_approval_candidate": null,
+        "first_anchor_after_product_approval": false,
+        "first_anchor_after_vendor_indication_approval": false,
+        "registry_product_trial_count": 12,
+        "registry_unique_product_trial_count": 12,
+        "registry_indication_link_count": 3,
+        "registry_strict_phase_anchor_count": 1,
+        "registry_inclusive_positive_enrollment_count": 1,
+        "observed_entry_window": "2010_2024_observed",
+        "first_strict_observed_trial": {
+          "nct_id": "NCT02448251",
+          "start": {
+            "date": "2015-05",
+            "type": "ACTUAL"
+          },
+          "phases": [
+            "PHASE1"
+          ],
+          "source_file": "sources/full_inventory_2026-12-01/registry/page_0154.json.gz",
+          "source_pointer": "/studies/419"
+        },
+        "earliest_phase_anchors": {
+          "1": {
+            "nct_id": "NCT02448251",
+            "start": {
+              "date": "2015-05",
+              "type": "ACTUAL"
+            },
+            "source_file": "sources/full_inventory_2026-12-01/registry/page_0154.json.gz",
+            "source_pointer": "/studies/419"
+          }
+        },
+        "remaining_gates": [
+          "canonical molecule and exact development-indication scope",
+          "first-ever entry versus reformulation/repurposing",
+          "FDA registration intent",
+          "indication-specific approval or programme-level failure; unresolved retained"
+        ]
+      },
+      "primary_evidence_read": {
+        "family": "ING-3368a9903854309b",
+        "indication_id": "IND-fbc82faaff50ed3d",
+        "nct_id": "NCT02448251",
+        "source_file": "sources/full_inventory_2026-12-01/registry/page_0154.json.gz",
+        "source_pointer": "/studies/419",
+        "matched_aliases": [
+          "ac0010ma"
+        ],
+        "intervention": "AC0010MA",
+        "unique_family_match": true,
+        "experimental": true,
+        "comparator_only": false,
+        "monotherapy_experimental_arm": true,
+        "single_disease_scope": true,
+        "phases": [
+          "PHASE1"
+        ],
+        "start": {
+          "date": "2015-05",
+          "type": "ACTUAL"
+        },
+        "start_bounds": [
+          "2015-05-01",
+          "2015-05-31"
+        ],
+        "enrollment": {
+          "count": 28,
+          "type": "ACTUAL"
+        },
+        "overall_status": "TERMINATED",
+        "why_stopped": null,
+        "lead_sponsor": {
+          "name": "ACEA Therapeutics, Inc.",
+          "class": "INDUSTRY"
+        },
+        "industry_lead": true,
+        "bioequivalence": false,
+        "source_version_pre_cutoff": true,
+        "positive_enrollment_candidate": true,
+        "inclusive_positive_enrollment_candidate": true,
+        "strict_phase_anchor_candidate": true,
+        "phase_number": 1,
+        "current_trial_status_is_programme_outcome": false
+      }
+    },
+    {
+      "candidate_pair_id": "EV-5784-51fb019d7178",
+      "review_note": "PF06291874 same named agent/type2 diabetes Phase I actual enrollment supports stage candidate; no programme outcome inferred.",
+      "record_at_review": {
+        "accepted_current_status": null,
+        "accepted_scoped_history_id": null,
+        "aso": false,
+        "broad_indication": false,
+        "candidate_ingredient_disease_family": "VENDOR-5784|IND-51fb019d71781d69",
+        "candidate_pair_id": "EV-5784-51fb019d7178",
+        "canonical_programme_id": null,
+        "closest_ndd_mechanism": null,
+        "cns": false,
+        "entry_view_ready": false,
+        "evidence_grade": "inventory-wide candidate normalization; not a fully adjudicated programme",
+        "gene_rna": false,
+        "identity_family_size": 1,
+        "indication_id": "IND-51fb019d71781d69",
+        "intrathecal": null,
+        "names": [
+          "PF-06291874"
+        ],
+        "oncology": false,
+        "orphanet_reference": null,
+        "phase_view_ready": false,
+        "protein_restoration": null,
+        "rare_eu": null,
+        "rare_us": null,
+        "rare_worldwide_proxy": null,
+        "raw_ww_statuses": [
+          "Abandoned - Phase II"
+        ],
+        "regulatory_product_match_count": 0,
+        "scope_lane": "clinical_history_required",
+        "source_rows": [
+          234807
+        ],
+        "vendor_clinical_signal": true,
+        "vendor_flags": [
+          "clinical_or_market_status_signal"
+        ],
+        "vendor_indication": "Diabetes, type 2",
+        "vendor_indication_approval_dates": [],
+        "vendor_product_id": "5784",
+        "earliest_FDA_product_approval_candidate": null,
+        "first_anchor_after_product_approval": false,
+        "first_anchor_after_vendor_indication_approval": false,
+        "registry_product_trial_count": 4,
+        "registry_unique_product_trial_count": 4,
+        "registry_indication_link_count": 2,
+        "registry_strict_phase_anchor_count": 1,
+        "registry_inclusive_positive_enrollment_count": 2,
+        "observed_entry_window": "2010_2024_observed",
+        "first_strict_observed_trial": {
+          "nct_id": "NCT01856595",
+          "start": {
+            "date": "2013-05-13",
+            "type": "ACTUAL"
+          },
+          "phases": [
+            "PHASE1"
+          ],
+          "source_file": "sources/full_inventory_2026-12-01/registry/page_0118.json.gz",
+          "source_pointer": "/studies/567"
+        },
+        "earliest_phase_anchors": {
+          "1": {
+            "nct_id": "NCT01856595",
+            "start": {
+              "date": "2013-05-13",
+              "type": "ACTUAL"
+            },
+            "source_file": "sources/full_inventory_2026-12-01/registry/page_0118.json.gz",
+            "source_pointer": "/studies/567"
+          }
+        },
+        "remaining_gates": [
+          "canonical molecule and exact development-indication scope",
+          "first-ever entry versus reformulation/repurposing",
+          "FDA registration intent",
+          "indication-specific approval or programme-level failure; unresolved retained"
+        ]
+      },
+      "primary_evidence_read": {
+        "family": "VENDOR-5784",
+        "indication_id": "IND-51fb019d71781d69",
+        "nct_id": "NCT01856595",
+        "source_file": "sources/full_inventory_2026-12-01/registry/page_0118.json.gz",
+        "source_pointer": "/studies/567",
+        "matched_aliases": [
+          "pf06291874"
+        ],
+        "intervention": "PF-06291874",
+        "unique_family_match": true,
+        "experimental": true,
+        "comparator_only": false,
+        "monotherapy_experimental_arm": true,
+        "single_disease_scope": true,
+        "phases": [
+          "PHASE1"
+        ],
+        "start": {
+          "date": "2013-05-13",
+          "type": "ACTUAL"
+        },
+        "start_bounds": [
+          "2013-05-13",
+          "2013-05-13"
+        ],
+        "enrollment": {
+          "count": 117,
+          "type": "ACTUAL"
+        },
+        "overall_status": "COMPLETED",
+        "why_stopped": null,
+        "lead_sponsor": {
+          "name": "Pfizer",
+          "class": "INDUSTRY"
+        },
+        "industry_lead": true,
+        "bioequivalence": false,
+        "source_version_pre_cutoff": true,
+        "positive_enrollment_candidate": true,
+        "inclusive_positive_enrollment_candidate": true,
+        "strict_phase_anchor_candidate": true,
+        "phase_number": 1,
+        "current_trial_status_is_programme_outcome": false
+      }
+    },
+    {
+      "candidate_pair_id": "EV-3565-d8fc46496cea",
+      "review_note": "Academic multidrug-resistant TB combination trial, mixed Phase II/III. Not silently multiplied into two transitions or treated as originator ethionamide development.",
+      "record_at_review": {
+        "accepted_current_status": null,
+        "accepted_scoped_history_id": null,
+        "aso": false,
+        "broad_indication": false,
+        "candidate_ingredient_disease_family": "ING-87707b89cf841443|IND-d8fc46496cea7a2c",
+        "candidate_pair_id": "EV-3565-d8fc46496cea",
+        "canonical_programme_id": null,
+        "closest_ndd_mechanism": null,
+        "cns": false,
+        "entry_view_ready": false,
+        "evidence_grade": "inventory-wide candidate normalization; not a fully adjudicated programme",
+        "gene_rna": false,
+        "identity_family_size": 2,
+        "indication_id": "IND-d8fc46496cea7a2c",
+        "intrathecal": null,
+        "names": [
+          "Trecator-SC"
+        ],
+        "oncology": false,
+        "orphanet_reference": true,
+        "phase_view_ready": false,
+        "protein_restoration": null,
+        "rare_eu": true,
+        "rare_us": null,
+        "rare_worldwide_proxy": null,
+        "raw_ww_statuses": [
+          "Marketed",
+          "Transferred (M&A) - Marketed"
+        ],
+        "regulatory_product_match_count": 1,
+        "scope_lane": "clinical_history_required",
+        "source_rows": [
+          11018,
+          60352
+        ],
+        "vendor_clinical_signal": true,
+        "vendor_flags": [
+          "clinical_or_market_status_signal",
+          "shared_alias_across_vendor_ids",
+          "shared_generic_expression_across_vendor_ids",
+          "transfer_or_disposal_present"
+        ],
+        "vendor_indication": "Tuberculosis (TB)",
+        "vendor_indication_approval_dates": [
+          "1965-04-30"
+        ],
+        "vendor_product_id": "3565",
+        "earliest_FDA_product_approval_candidate": "1965-04-30",
+        "first_anchor_after_product_approval": false,
+        "first_anchor_after_vendor_indication_approval": false,
+        "registry_product_trial_count": 4,
+        "registry_unique_product_trial_count": 3,
+        "registry_indication_link_count": 2,
+        "registry_strict_phase_anchor_count": 0,
+        "registry_inclusive_positive_enrollment_count": 0,
+        "observed_entry_window": "no_strict_anchor",
+        "first_strict_observed_trial": null,
+        "earliest_phase_anchors": {},
+        "remaining_gates": [
+          "canonical molecule and exact development-indication scope",
+          "first-ever entry versus reformulation/repurposing",
+          "FDA registration intent",
+          "indication-specific approval or programme-level failure; unresolved retained"
+        ]
+      },
+      "primary_evidence_read": {
+        "family": "ING-87707b89cf841443",
+        "indication_id": "IND-d8fc46496cea7a2c",
+        "nct_id": "NCT02454205",
+        "source_file": "sources/full_inventory_2026-12-01/registry/page_0154.json.gz",
+        "source_pointer": "/studies/831",
+        "matched_aliases": [
+          "ethionamide"
+        ],
+        "intervention": "Ethionamide",
+        "unique_family_match": true,
+        "experimental": true,
+        "comparator_only": false,
+        "monotherapy_experimental_arm": false,
+        "single_disease_scope": false,
+        "phases": [
+          "PHASE2",
+          "PHASE3"
+        ],
+        "start": {
+          "date": "2015-11-12",
+          "type": "ACTUAL"
+        },
+        "start_bounds": [
+          "2015-11-12",
+          "2015-11-12"
+        ],
+        "enrollment": {
+          "count": 154,
+          "type": "ACTUAL"
+        },
+        "overall_status": "COMPLETED",
+        "why_stopped": null,
+        "lead_sponsor": {
+          "name": "University of Cape Town",
+          "class": "OTHER"
+        },
+        "industry_lead": false,
+        "bioequivalence": false,
+        "source_version_pre_cutoff": true,
+        "positive_enrollment_candidate": true,
+        "inclusive_positive_enrollment_candidate": true,
+        "strict_phase_anchor_candidate": false,
+        "phase_number": null,
+        "current_trial_status_is_programme_outcome": false
+      }
+    },
+    {
+      "candidate_pair_id": "EV-228641-0cc8bb5791a2",
+      "review_note": "Subcutaneous pembrolizumab/hyaluronidase formulation-preference basket across NSCLC/RCC/melanoma. Not automatic independent new-molecule programmes.",
+      "record_at_review": {
+        "accepted_current_status": null,
+        "accepted_scoped_history_id": null,
+        "aso": false,
+        "broad_indication": false,
+        "candidate_ingredient_disease_family": "VENDOR-228641|IND-0cc8bb5791a2deff",
+        "candidate_pair_id": "EV-228641-0cc8bb5791a2",
+        "canonical_programme_id": null,
+        "closest_ndd_mechanism": null,
+        "cns": false,
+        "entry_view_ready": false,
+        "evidence_grade": "inventory-wide candidate normalization; not a fully adjudicated programme",
+        "gene_rna": false,
+        "identity_family_size": 1,
+        "indication_id": "IND-0cc8bb5791a2deff",
+        "intrathecal": null,
+        "names": [
+          "Keytruda Qlex"
+        ],
+        "oncology": true,
+        "orphanet_reference": true,
+        "phase_view_ready": false,
+        "protein_restoration": null,
+        "rare_eu": true,
+        "rare_us": null,
+        "rare_worldwide_proxy": null,
+        "raw_ww_statuses": [
+          "Marketed"
+        ],
+        "regulatory_product_match_count": 1,
+        "scope_lane": "clinical_history_required",
+        "source_rows": [
+          299896,
+          318304
+        ],
+        "vendor_clinical_signal": true,
+        "vendor_flags": [
+          "clinical_or_market_status_signal"
+        ],
+        "vendor_indication": "Renal cell carcinoma (RCC)",
+        "vendor_indication_approval_dates": [
+          "2025-09-19"
+        ],
+        "vendor_product_id": "228641",
+        "earliest_FDA_product_approval_candidate": "2025-09-19",
+        "first_anchor_after_product_approval": false,
+        "first_anchor_after_vendor_indication_approval": false,
+        "registry_product_trial_count": 15,
+        "registry_unique_product_trial_count": 13,
+        "registry_indication_link_count": 1,
+        "registry_strict_phase_anchor_count": 0,
+        "registry_inclusive_positive_enrollment_count": 0,
+        "observed_entry_window": "no_strict_anchor",
+        "first_strict_observed_trial": null,
+        "earliest_phase_anchors": {},
+        "remaining_gates": [
+          "canonical molecule and exact development-indication scope",
+          "first-ever entry versus reformulation/repurposing",
+          "FDA registration intent",
+          "indication-specific approval or programme-level failure; unresolved retained"
+        ]
+      },
+      "primary_evidence_read": {
+        "family": "VENDOR-228641",
+        "indication_id": "IND-0cc8bb5791a2deff",
+        "nct_id": "NCT06099782",
+        "source_file": "sources/full_inventory_2026-12-01/registry/page_0363.json.gz",
+        "source_pointer": "/studies/117",
+        "matched_aliases": [
+          "mk3475a"
+        ],
+        "intervention": "Pembrolizumab (+) Berahyaluronidase alfa",
+        "unique_family_match": true,
+        "experimental": true,
+        "comparator_only": false,
+        "monotherapy_experimental_arm": false,
+        "single_disease_scope": false,
+        "phases": [
+          "PHASE2"
+        ],
+        "start": {
+          "date": "2023-12-26",
+          "type": "ACTUAL"
+        },
+        "start_bounds": [
+          "2023-12-26",
+          "2023-12-26"
+        ],
+        "enrollment": {
+          "count": 147,
+          "type": "ACTUAL"
+        },
+        "overall_status": "ACTIVE_NOT_RECRUITING",
+        "why_stopped": null,
+        "lead_sponsor": {
+          "name": "Merck Sharp & Dohme LLC",
+          "class": "INDUSTRY"
+        },
+        "industry_lead": true,
+        "bioequivalence": false,
+        "source_version_pre_cutoff": true,
+        "positive_enrollment_candidate": true,
+        "inclusive_positive_enrollment_candidate": true,
+        "strict_phase_anchor_candidate": false,
+        "phase_number": 2,
+        "current_trial_status_is_programme_outcome": false
+      }
+    },
+    {
+      "candidate_pair_id": "EV-27209-2a8452dd6878",
+      "review_note": "Trastuzumab generic-alias hit to an older academic combination study does not establish GNR027 biosimilar exposure. Unique-identity and strict gates correctly fail.",
+      "record_at_review": {
+        "accepted_current_status": null,
+        "accepted_scoped_history_id": null,
+        "aso": false,
+        "broad_indication": false,
+        "candidate_ingredient_disease_family": "VENDOR-27209|IND-2a8452dd6878e8a4",
+        "candidate_pair_id": "EV-27209-2a8452dd6878",
+        "canonical_programme_id": null,
+        "closest_ndd_mechanism": null,
+        "cns": false,
+        "entry_view_ready": false,
+        "evidence_grade": "inventory-wide candidate normalization; not a fully adjudicated programme",
+        "gene_rna": false,
+        "identity_family_size": 1,
+        "indication_id": "IND-2a8452dd6878e8a4",
+        "intrathecal": null,
+        "names": [
+          "GNR-027"
+        ],
+        "oncology": true,
+        "orphanet_reference": null,
+        "phase_view_ready": false,
+        "protein_restoration": null,
+        "rare_eu": null,
+        "rare_us": null,
+        "rare_worldwide_proxy": null,
+        "raw_ww_statuses": [
+          "Abandoned - Pre-clinical"
+        ],
+        "regulatory_product_match_count": 1,
+        "scope_lane": "clinical_exposure_unknown",
+        "source_rows": [
+          184884
+        ],
+        "vendor_clinical_signal": false,
+        "vendor_flags": [
+          "only_nonclinical_status_signal",
+          "shared_alias_across_vendor_ids",
+          "shared_generic_expression_across_vendor_ids"
+        ],
+        "vendor_indication": "Breast cancer",
+        "vendor_indication_approval_dates": [],
+        "vendor_product_id": "27209",
+        "earliest_FDA_product_approval_candidate": "1998-09-25",
+        "first_anchor_after_product_approval": false,
+        "first_anchor_after_vendor_indication_approval": false,
+        "registry_product_trial_count": 703,
+        "registry_unique_product_trial_count": 0,
+        "registry_indication_link_count": 278,
+        "registry_strict_phase_anchor_count": 0,
+        "registry_inclusive_positive_enrollment_count": 0,
+        "observed_entry_window": "no_strict_anchor",
+        "first_strict_observed_trial": null,
+        "earliest_phase_anchors": {},
+        "remaining_gates": [
+          "canonical molecule and exact development-indication scope",
+          "first-ever entry versus reformulation/repurposing",
+          "FDA registration intent",
+          "indication-specific approval or programme-level failure; unresolved retained"
+        ]
+      },
+      "primary_evidence_read": {
+        "family": "VENDOR-27209",
+        "indication_id": "IND-2a8452dd6878e8a4",
+        "nct_id": "NCT00003539",
+        "source_file": "sources/full_inventory_2026-12-01/registry/page_0009.json.gz",
+        "source_pointer": "/studies/936",
+        "matched_aliases": [
+          "trastuzumab"
+        ],
+        "intervention": "trastuzumab",
+        "unique_family_match": false,
+        "experimental": false,
+        "comparator_only": false,
+        "monotherapy_experimental_arm": false,
+        "single_disease_scope": true,
+        "phases": [
+          "PHASE2"
+        ],
+        "start": {
+          "date": "1998-04"
+        },
+        "start_bounds": [
+          "1998-04-01",
+          "1998-04-30"
+        ],
+        "enrollment": {
+          "count": 50,
+          "type": "ESTIMATED"
+        },
+        "overall_status": "COMPLETED",
+        "why_stopped": null,
+        "lead_sponsor": {
+          "name": "Memorial Sloan Kettering Cancer Center",
+          "class": "OTHER"
+        },
+        "industry_lead": false,
+        "bioequivalence": false,
+        "source_version_pre_cutoff": true,
+        "positive_enrollment_candidate": false,
+        "inclusive_positive_enrollment_candidate": false,
+        "strict_phase_anchor_candidate": false,
+        "phase_number": 2,
+        "current_trial_status_is_programme_outcome": false
+      }
+    },
+    {
+      "candidate_pair_id": "EV-67716-b23fb35af837",
+      "review_note": "Methotrexate in transplant regimen across multiple blood cancers: background/combination and disease-basket ambiguity correctly retained.",
+      "record_at_review": {
+        "accepted_current_status": null,
+        "accepted_scoped_history_id": null,
+        "aso": false,
+        "broad_indication": false,
+        "candidate_ingredient_disease_family": "ING-3cdfbe270ecb053a|IND-b23fb35af8372d45",
+        "candidate_pair_id": "EV-67716-b23fb35af837",
+        "canonical_programme_id": null,
+        "closest_ndd_mechanism": null,
+        "cns": false,
+        "entry_view_ready": false,
+        "evidence_grade": "inventory-wide candidate normalization; not a fully adjudicated programme",
+        "gene_rna": false,
+        "identity_family_size": 24,
+        "indication_id": "IND-b23fb35af8372d45",
+        "intrathecal": null,
+        "names": [
+          "Methotrexate Oral"
+        ],
+        "oncology": true,
+        "orphanet_reference": true,
+        "phase_view_ready": false,
+        "protein_restoration": null,
+        "rare_eu": true,
+        "rare_us": null,
+        "rare_worldwide_proxy": null,
+        "raw_ww_statuses": [
+          "Marketed"
+        ],
+        "regulatory_product_match_count": 49,
+        "scope_lane": "clinical_history_required",
+        "source_rows": [
+          236487
+        ],
+        "vendor_clinical_signal": true,
+        "vendor_flags": [
+          "clinical_or_market_status_signal",
+          "shared_alias_across_vendor_ids",
+          "shared_generic_expression_across_vendor_ids"
+        ],
+        "vendor_indication": "Leukaemia, chronic myeloid (CML)",
+        "vendor_indication_approval_dates": [],
+        "vendor_product_id": "67716",
+        "earliest_FDA_product_approval_candidate": "1953-12-07",
+        "first_anchor_after_product_approval": false,
+        "first_anchor_after_vendor_indication_approval": false,
+        "registry_product_trial_count": 1155,
+        "registry_unique_product_trial_count": 33,
+        "registry_indication_link_count": 7,
+        "registry_strict_phase_anchor_count": 0,
+        "registry_inclusive_positive_enrollment_count": 0,
+        "observed_entry_window": "no_strict_anchor",
+        "first_strict_observed_trial": null,
+        "earliest_phase_anchors": {},
+        "remaining_gates": [
+          "canonical molecule and exact development-indication scope",
+          "first-ever entry versus reformulation/repurposing",
+          "FDA registration intent",
+          "indication-specific approval or programme-level failure; unresolved retained"
+        ]
+      },
+      "primary_evidence_read": {
+        "family": "ING-3cdfbe270ecb053a",
+        "indication_id": "IND-b23fb35af8372d45",
+        "nct_id": "NCT00003838",
+        "source_file": "sources/full_inventory_2026-12-01/registry/page_0005.json.gz",
+        "source_pointer": "/studies/711",
+        "matched_aliases": [
+          "methotrexate"
+        ],
+        "intervention": "Methotrexate",
+        "unique_family_match": false,
+        "experimental": true,
+        "comparator_only": false,
+        "monotherapy_experimental_arm": false,
+        "single_disease_scope": false,
+        "phases": [
+          "PHASE2"
+        ],
+        "start": {
+          "date": "1999-04-15",
+          "type": "ACTUAL"
+        },
+        "start_bounds": [
+          "1999-04-15",
+          "1999-04-15"
+        ],
+        "enrollment": {
+          "count": 202,
+          "type": "ACTUAL"
+        },
+        "overall_status": "COMPLETED",
+        "why_stopped": null,
+        "lead_sponsor": {
+          "name": "National Heart, Lung, and Blood Institute (NHLBI)",
+          "class": "NIH"
+        },
+        "industry_lead": false,
+        "bioequivalence": false,
+        "source_version_pre_cutoff": true,
+        "positive_enrollment_candidate": true,
+        "inclusive_positive_enrollment_candidate": true,
+        "strict_phase_anchor_candidate": false,
+        "phase_number": 2,
+        "current_trial_status_is_programme_outcome": false
+      }
+    },
+    {
+      "candidate_pair_id": "EV-1193-c96f994c469b",
+      "review_note": "Academic rituximab kidney-transplant study; ambiguous biological alias and estimated enrollment. Not an FDA development-stage event.",
+      "record_at_review": {
+        "accepted_current_status": null,
+        "accepted_scoped_history_id": null,
+        "aso": false,
+        "broad_indication": false,
+        "candidate_ingredient_disease_family": "VENDOR-1193|IND-c96f994c469be385",
+        "candidate_pair_id": "EV-1193-c96f994c469b",
+        "canonical_programme_id": null,
+        "closest_ndd_mechanism": null,
+        "cns": false,
+        "entry_view_ready": false,
+        "evidence_grade": "inventory-wide candidate normalization; not a fully adjudicated programme",
+        "gene_rna": false,
+        "identity_family_size": 1,
+        "indication_id": "IND-c96f994c469be385",
+        "intrathecal": null,
+        "names": [
+          "Rituxan"
+        ],
+        "oncology": false,
+        "orphanet_reference": null,
+        "phase_view_ready": false,
+        "protein_restoration": null,
+        "rare_eu": null,
+        "rare_us": null,
+        "rare_worldwide_proxy": null,
+        "raw_ww_statuses": [
+          "Abandoned - Phase II"
+        ],
+        "regulatory_product_match_count": 1,
+        "scope_lane": "clinical_history_required",
+        "source_rows": [
+          31320,
+          54522,
+          105803
+        ],
+        "vendor_clinical_signal": true,
+        "vendor_flags": [
+          "clinical_or_market_status_signal",
+          "shared_alias_across_vendor_ids",
+          "shared_generic_expression_across_vendor_ids"
+        ],
+        "vendor_indication": "Kidney transplantation",
+        "vendor_indication_approval_dates": [],
+        "vendor_product_id": "1193",
+        "earliest_FDA_product_approval_candidate": "1997-11-26",
+        "first_anchor_after_product_approval": false,
+        "first_anchor_after_vendor_indication_approval": false,
+        "registry_product_trial_count": 1728,
+        "registry_unique_product_trial_count": 509,
+        "registry_indication_link_count": 6,
+        "registry_strict_phase_anchor_count": 0,
+        "registry_inclusive_positive_enrollment_count": 1,
+        "observed_entry_window": "no_strict_anchor",
+        "first_strict_observed_trial": null,
+        "earliest_phase_anchors": {},
+        "remaining_gates": [
+          "canonical molecule and exact development-indication scope",
+          "first-ever entry versus reformulation/repurposing",
+          "FDA registration intent",
+          "indication-specific approval or programme-level failure; unresolved retained"
+        ]
+      },
+      "primary_evidence_read": {
+        "family": "VENDOR-1193",
+        "indication_id": "IND-c96f994c469be385",
+        "nct_id": "NCT00371904",
+        "source_file": "sources/full_inventory_2026-12-01/registry/page_0028.json.gz",
+        "source_pointer": "/studies/352",
+        "matched_aliases": [
+          "rituximab"
+        ],
+        "intervention": "Rituximab",
+        "unique_family_match": false,
+        "experimental": true,
+        "comparator_only": false,
+        "monotherapy_experimental_arm": true,
+        "single_disease_scope": true,
+        "phases": [
+          "PHASE2"
+        ],
+        "start": {
+          "date": "2006-04"
+        },
+        "start_bounds": [
+          "2006-04-01",
+          "2006-04-30"
+        ],
+        "enrollment": {
+          "count": 192,
+          "type": "ESTIMATED"
+        },
+        "overall_status": "UNKNOWN",
+        "why_stopped": null,
+        "lead_sponsor": {
+          "name": "Hunter and New England Health",
+          "class": "OTHER"
+        },
+        "industry_lead": false,
+        "bioequivalence": false,
+        "source_version_pre_cutoff": true,
+        "positive_enrollment_candidate": false,
+        "inclusive_positive_enrollment_candidate": false,
+        "strict_phase_anchor_candidate": false,
+        "phase_number": 2,
+        "current_trial_status_is_programme_outcome": false
+      }
+    },
+    {
+      "candidate_pair_id": "EV-202754-f61baaff97d0",
+      "review_note": "Academic intranasal oxytocin PWS trial is not evidence that TNX2900 formulation entered in 2011. Shared-alias and sponsor gates fail.",
+      "record_at_review": {
+        "accepted_current_status": null,
+        "accepted_scoped_history_id": null,
+        "aso": false,
+        "broad_indication": false,
+        "candidate_ingredient_disease_family": "VENDOR-202754|IND-f61baaff97d03082",
+        "candidate_pair_id": "EV-202754-f61baaff97d0",
+        "canonical_programme_id": null,
+        "closest_ndd_mechanism": null,
+        "cns": true,
+        "entry_view_ready": false,
+        "evidence_grade": "inventory-wide candidate normalization; not a fully adjudicated programme",
+        "gene_rna": false,
+        "identity_family_size": 1,
+        "indication_id": "IND-f61baaff97d03082",
+        "intrathecal": null,
+        "names": [
+          "TNX-2900"
+        ],
+        "oncology": false,
+        "orphanet_reference": true,
+        "phase_view_ready": false,
+        "protein_restoration": null,
+        "rare_eu": true,
+        "rare_us": true,
+        "rare_worldwide_proxy": null,
+        "raw_ww_statuses": [
+          "Phase I"
+        ],
+        "regulatory_product_match_count": 8,
+        "scope_lane": "clinical_history_required",
+        "source_rows": [
+          249184,
+          268305
+        ],
+        "vendor_clinical_signal": true,
+        "vendor_flags": [
+          "clinical_or_market_status_signal",
+          "shared_alias_across_vendor_ids",
+          "shared_generic_expression_across_vendor_ids"
+        ],
+        "vendor_indication": "Prader-Willi syndrome",
+        "vendor_indication_approval_dates": [],
+        "vendor_product_id": "202754",
+        "earliest_FDA_product_approval_candidate": "1980-04-17",
+        "first_anchor_after_product_approval": false,
+        "first_anchor_after_vendor_indication_approval": false,
+        "registry_product_trial_count": 375,
+        "registry_unique_product_trial_count": 0,
+        "registry_indication_link_count": 8,
+        "registry_strict_phase_anchor_count": 0,
+        "registry_inclusive_positive_enrollment_count": 0,
+        "observed_entry_window": "no_strict_anchor",
+        "first_strict_observed_trial": null,
+        "earliest_phase_anchors": {},
+        "remaining_gates": [
+          "canonical molecule and exact development-indication scope",
+          "first-ever entry versus reformulation/repurposing",
+          "FDA registration intent",
+          "indication-specific approval or programme-level failure; unresolved retained"
+        ]
+      },
+      "primary_evidence_read": {
+        "family": "VENDOR-202754",
+        "indication_id": "IND-f61baaff97d03082",
+        "nct_id": "NCT01548521",
+        "source_file": "sources/full_inventory_2026-12-01/registry/page_0099.json.gz",
+        "source_pointer": "/studies/962",
+        "matched_aliases": [
+          "oxytocin"
+        ],
+        "intervention": "Oxytocin",
+        "unique_family_match": false,
+        "experimental": true,
+        "comparator_only": false,
+        "monotherapy_experimental_arm": true,
+        "single_disease_scope": true,
+        "phases": [
+          "PHASE1",
+          "PHASE2"
+        ],
+        "start": {
+          "date": "2011-07"
+        },
+        "start_bounds": [
+          "2011-07-01",
+          "2011-07-31"
+        ],
+        "enrollment": {
+          "count": 5,
+          "type": "ACTUAL"
+        },
+        "overall_status": "COMPLETED",
+        "why_stopped": null,
+        "lead_sponsor": {
+          "name": "University Hospital, Toulouse",
+          "class": "OTHER"
+        },
+        "industry_lead": false,
+        "bioequivalence": false,
+        "source_version_pre_cutoff": true,
+        "positive_enrollment_candidate": false,
+        "inclusive_positive_enrollment_candidate": true,
+        "strict_phase_anchor_candidate": false,
+        "phase_number": null,
+        "current_trial_status_is_programme_outcome": false
+      }
+    },
+    {
+      "candidate_pair_id": "EV-1582-d83cf5e912a9",
+      "review_note": "PrecISE asthma intervention study is academic-led despite exact drug-family/disease link. Not reference-comparable company-sponsored development by default.",
+      "record_at_review": {
+        "accepted_current_status": null,
+        "accepted_scoped_history_id": null,
+        "aso": false,
+        "broad_indication": false,
+        "candidate_ingredient_disease_family": "ING-8c6c2a5224f552a0|IND-d83cf5e912a99a50",
+        "candidate_pair_id": "EV-1582-d83cf5e912a9",
+        "canonical_programme_id": null,
+        "closest_ndd_mechanism": null,
+        "cns": false,
+        "entry_view_ready": false,
+        "evidence_grade": "inventory-wide candidate normalization; not a fully adjudicated programme",
+        "gene_rna": false,
+        "identity_family_size": 6,
+        "indication_id": "IND-d83cf5e912a99a50",
+        "intrathecal": null,
+        "names": [
+          "Broncho-Vaxom"
+        ],
+        "oncology": false,
+        "orphanet_reference": null,
+        "phase_view_ready": false,
+        "protein_restoration": null,
+        "rare_eu": null,
+        "rare_us": null,
+        "rare_worldwide_proxy": null,
+        "raw_ww_statuses": [
+          "Phase I"
+        ],
+        "regulatory_product_match_count": 0,
+        "scope_lane": "clinical_history_required",
+        "source_rows": [
+          161765
+        ],
+        "vendor_clinical_signal": true,
+        "vendor_flags": [
+          "clinical_or_market_status_signal",
+          "shared_alias_across_vendor_ids",
+          "shared_generic_expression_across_vendor_ids"
+        ],
+        "vendor_indication": "Asthma",
+        "vendor_indication_approval_dates": [],
+        "vendor_product_id": "1582",
+        "earliest_FDA_product_approval_candidate": null,
+        "first_anchor_after_product_approval": false,
+        "first_anchor_after_vendor_indication_approval": false,
+        "registry_product_trial_count": 14,
+        "registry_unique_product_trial_count": 13,
+        "registry_indication_link_count": 1,
+        "registry_strict_phase_anchor_count": 0,
+        "registry_inclusive_positive_enrollment_count": 1,
+        "observed_entry_window": "no_strict_anchor",
+        "first_strict_observed_trial": null,
+        "earliest_phase_anchors": {},
+        "remaining_gates": [
+          "canonical molecule and exact development-indication scope",
+          "first-ever entry versus reformulation/repurposing",
+          "FDA registration intent",
+          "indication-specific approval or programme-level failure; unresolved retained"
+        ]
+      },
+      "primary_evidence_read": {
+        "family": "ING-8c6c2a5224f552a0",
+        "indication_id": "IND-d83cf5e912a99a50",
+        "nct_id": "NCT04129931",
+        "source_file": "sources/full_inventory_2026-12-01/registry/page_0253.json.gz",
+        "source_pointer": "/studies/205",
+        "matched_aliases": [
+          "bronchovaxom"
+        ],
+        "intervention": "Broncho-Vaxom",
+        "unique_family_match": true,
+        "experimental": true,
+        "comparator_only": false,
+        "monotherapy_experimental_arm": true,
+        "single_disease_scope": true,
+        "phases": [
+          "PHASE2"
+        ],
+        "start": {
+          "date": "2019-12-19",
+          "type": "ACTUAL"
+        },
+        "start_bounds": [
+          "2019-12-19",
+          "2019-12-19"
+        ],
+        "enrollment": {
+          "count": 950,
+          "type": "ACTUAL"
+        },
+        "overall_status": "COMPLETED",
+        "why_stopped": null,
+        "lead_sponsor": {
+          "name": "University of North Carolina, Chapel Hill",
+          "class": "OTHER"
+        },
+        "industry_lead": false,
+        "bioequivalence": false,
+        "source_version_pre_cutoff": true,
+        "positive_enrollment_candidate": true,
+        "inclusive_positive_enrollment_candidate": true,
+        "strict_phase_anchor_candidate": false,
+        "phase_number": 2,
+        "current_trial_status_is_programme_outcome": false
+      }
+    },
+    {
+      "candidate_pair_id": "EV-67697-3b6c836a2dfa",
+      "review_note": "Temozolomide alias in an academic cancer basket with zero actual enrollment cannot establish Kizfizo clinical entry.",
+      "record_at_review": {
+        "accepted_current_status": null,
+        "accepted_scoped_history_id": null,
+        "aso": false,
+        "broad_indication": false,
+        "candidate_ingredient_disease_family": "ING-fb2da1061985c640|IND-3b6c836a2dfaa979",
+        "candidate_pair_id": "EV-67697-3b6c836a2dfa",
+        "canonical_programme_id": null,
+        "closest_ndd_mechanism": null,
+        "cns": false,
+        "entry_view_ready": false,
+        "evidence_grade": "inventory-wide candidate normalization; not a fully adjudicated programme",
+        "gene_rna": false,
+        "identity_family_size": 12,
+        "indication_id": "IND-3b6c836a2dfaa979",
+        "intrathecal": null,
+        "names": [
+          "Kizfizo"
+        ],
+        "oncology": true,
+        "orphanet_reference": true,
+        "phase_view_ready": false,
+        "protein_restoration": null,
+        "rare_eu": true,
+        "rare_us": null,
+        "rare_worldwide_proxy": null,
+        "raw_ww_statuses": [
+          "Phase II",
+          "Transferred (M&A) - Phase II"
+        ],
+        "regulatory_product_match_count": 18,
+        "scope_lane": "clinical_history_required",
+        "source_rows": [
+          213983,
+          337890
+        ],
+        "vendor_clinical_signal": true,
+        "vendor_flags": [
+          "clinical_or_market_status_signal",
+          "shared_alias_across_vendor_ids",
+          "shared_generic_expression_across_vendor_ids",
+          "transfer_or_disposal_present"
+        ],
+        "vendor_indication": "Neuroblastoma",
+        "vendor_indication_approval_dates": [],
+        "vendor_product_id": "67697",
+        "earliest_FDA_product_approval_candidate": "1999-08-11",
+        "first_anchor_after_product_approval": false,
+        "first_anchor_after_vendor_indication_approval": false,
+        "registry_product_trial_count": 751,
+        "registry_unique_product_trial_count": 309,
+        "registry_indication_link_count": 29,
+        "registry_strict_phase_anchor_count": 0,
+        "registry_inclusive_positive_enrollment_count": 4,
+        "observed_entry_window": "no_strict_anchor",
+        "first_strict_observed_trial": null,
+        "earliest_phase_anchors": {},
+        "remaining_gates": [
+          "canonical molecule and exact development-indication scope",
+          "first-ever entry versus reformulation/repurposing",
+          "FDA registration intent",
+          "indication-specific approval or programme-level failure; unresolved retained"
+        ]
+      },
+      "primary_evidence_read": {
+        "family": "ING-fb2da1061985c640",
+        "indication_id": "IND-3b6c836a2dfaa979",
+        "nct_id": "NCT00003273",
+        "source_file": "sources/full_inventory_2026-12-01/registry/page_0005.json.gz",
+        "source_pointer": "/studies/543",
+        "matched_aliases": [
+          "temozolomide"
+        ],
+        "intervention": "temozolomide",
+        "unique_family_match": false,
+        "experimental": false,
+        "comparator_only": false,
+        "monotherapy_experimental_arm": false,
+        "single_disease_scope": false,
+        "phases": [
+          "PHASE2"
+        ],
+        "start": {
+          "date": "1997-11"
+        },
+        "start_bounds": [
+          "1997-11-01",
+          "1997-11-30"
+        ],
+        "enrollment": {
+          "count": 0,
+          "type": "ACTUAL"
+        },
+        "overall_status": "WITHDRAWN",
+        "why_stopped": null,
+        "lead_sponsor": {
+          "name": "NYU Langone Health",
+          "class": "OTHER"
+        },
+        "industry_lead": false,
+        "bioequivalence": false,
+        "source_version_pre_cutoff": true,
+        "positive_enrollment_candidate": false,
+        "inclusive_positive_enrollment_candidate": false,
+        "strict_phase_anchor_candidate": false,
+        "phase_number": 2,
+        "current_trial_status_is_programme_outcome": false
+      }
+    },
+    {
+      "candidate_pair_id": "EV-34035-68e28fecfcbd",
+      "review_note": "OBP301 esophageal cancer with radiation trial has actual start but estimated enrollment. Retain candidate, do not convert planned enrollment into actual exposure.",
+      "record_at_review": {
+        "accepted_current_status": null,
+        "accepted_scoped_history_id": null,
+        "aso": false,
+        "broad_indication": false,
+        "candidate_ingredient_disease_family": "VENDOR-34035|IND-68e28fecfcbdd45d",
+        "candidate_pair_id": "EV-34035-68e28fecfcbd",
+        "canonical_programme_id": null,
+        "closest_ndd_mechanism": null,
+        "cns": false,
+        "entry_view_ready": false,
+        "evidence_grade": "inventory-wide candidate normalization; not a fully adjudicated programme",
+        "gene_rna": false,
+        "identity_family_size": 1,
+        "indication_id": "IND-68e28fecfcbdd45d",
+        "intrathecal": null,
+        "names": [
+          "Telomelysin"
+        ],
+        "oncology": true,
+        "orphanet_reference": null,
+        "phase_view_ready": false,
+        "protein_restoration": null,
+        "rare_eu": null,
+        "rare_us": null,
+        "rare_worldwide_proxy": null,
+        "raw_ww_statuses": [
+          "Abandoned - Phase II",
+          "Abandoned - Pre-clinical",
+          "Marketed"
+        ],
+        "regulatory_product_match_count": 0,
+        "scope_lane": "clinical_history_required",
+        "source_rows": [
+          18135,
+          128802,
+          168061,
+          217113,
+          321131
+        ],
+        "vendor_clinical_signal": true,
+        "vendor_flags": [
+          "clinical_or_market_status_signal"
+        ],
+        "vendor_indication": "Oesophageal cancer",
+        "vendor_indication_approval_dates": [],
+        "vendor_product_id": "34035",
+        "earliest_FDA_product_approval_candidate": null,
+        "first_anchor_after_product_approval": false,
+        "first_anchor_after_vendor_indication_approval": false,
+        "registry_product_trial_count": 8,
+        "registry_unique_product_trial_count": 8,
+        "registry_indication_link_count": 1,
+        "registry_strict_phase_anchor_count": 0,
+        "registry_inclusive_positive_enrollment_count": 0,
+        "observed_entry_window": "no_strict_anchor",
+        "first_strict_observed_trial": null,
+        "earliest_phase_anchors": {},
+        "remaining_gates": [
+          "canonical molecule and exact development-indication scope",
+          "first-ever entry versus reformulation/repurposing",
+          "FDA registration intent",
+          "indication-specific approval or programme-level failure; unresolved retained"
+        ]
+      },
+      "primary_evidence_read": {
+        "family": "VENDOR-34035",
+        "indication_id": "IND-68e28fecfcbdd45d",
+        "nct_id": "NCT03213054",
+        "source_file": "sources/full_inventory_2026-12-01/registry/page_0200.json.gz",
+        "source_pointer": "/studies/209",
+        "matched_aliases": [
+          "obp301"
+        ],
+        "intervention": "OBP-301",
+        "unique_family_match": true,
+        "experimental": true,
+        "comparator_only": false,
+        "monotherapy_experimental_arm": true,
+        "single_disease_scope": true,
+        "phases": [
+          "PHASE1"
+        ],
+        "start": {
+          "date": "2017-07-07",
+          "type": "ACTUAL"
+        },
+        "start_bounds": [
+          "2017-07-07",
+          "2017-07-07"
+        ],
+        "enrollment": {
+          "count": 12,
+          "type": "ESTIMATED"
+        },
+        "overall_status": "UNKNOWN",
+        "why_stopped": null,
+        "lead_sponsor": {
+          "name": "Oncolys BioPharma Inc",
+          "class": "INDUSTRY"
+        },
+        "industry_lead": true,
+        "bioequivalence": false,
+        "source_version_pre_cutoff": true,
+        "positive_enrollment_candidate": false,
+        "inclusive_positive_enrollment_candidate": false,
+        "strict_phase_anchor_candidate": false,
+        "phase_number": 1,
+        "current_trial_status_is_programme_outcome": false
+      }
+    },
+    {
+      "candidate_pair_id": "EV-4949-8937b847620a",
+      "review_note": "MORAb009 Phase I cancer basket has positive actual enrollment and unspecified start type. Does not establish exposure in each listed disease or a separate phase transition.",
+      "record_at_review": {
+        "accepted_current_status": null,
+        "accepted_scoped_history_id": null,
+        "aso": false,
+        "broad_indication": false,
+        "candidate_ingredient_disease_family": "VENDOR-4949|IND-8937b847620a70b3",
+        "candidate_pair_id": "EV-4949-8937b847620a",
+        "canonical_programme_id": null,
+        "closest_ndd_mechanism": null,
+        "cns": false,
+        "entry_view_ready": false,
+        "evidence_grade": "inventory-wide candidate normalization; not a fully adjudicated programme",
+        "gene_rna": false,
+        "identity_family_size": 1,
+        "indication_id": "IND-8937b847620a70b3",
+        "intrathecal": null,
+        "names": [
+          "Amatuximab"
+        ],
+        "oncology": false,
+        "orphanet_reference": null,
+        "phase_view_ready": false,
+        "protein_restoration": null,
+        "rare_eu": null,
+        "rare_us": null,
+        "rare_worldwide_proxy": null,
+        "raw_ww_statuses": [
+          "Abandoned - Phase II"
+        ],
+        "regulatory_product_match_count": 0,
+        "scope_lane": "clinical_history_required",
+        "source_rows": [
+          18536
+        ],
+        "vendor_clinical_signal": true,
+        "vendor_flags": [
+          "clinical_or_market_status_signal"
+        ],
+        "vendor_indication": "Mesothelioma",
+        "vendor_indication_approval_dates": [],
+        "vendor_product_id": "4949",
+        "earliest_FDA_product_approval_candidate": null,
+        "first_anchor_after_product_approval": false,
+        "first_anchor_after_vendor_indication_approval": false,
+        "registry_product_trial_count": 5,
+        "registry_unique_product_trial_count": 5,
+        "registry_indication_link_count": 2,
+        "registry_strict_phase_anchor_count": 0,
+        "registry_inclusive_positive_enrollment_count": 0,
+        "observed_entry_window": "no_strict_anchor",
+        "first_strict_observed_trial": null,
+        "earliest_phase_anchors": {},
+        "remaining_gates": [
+          "canonical molecule and exact development-indication scope",
+          "first-ever entry versus reformulation/repurposing",
+          "FDA registration intent",
+          "indication-specific approval or programme-level failure; unresolved retained"
+        ]
+      },
+      "primary_evidence_read": {
+        "family": "VENDOR-4949",
+        "indication_id": "IND-8937b847620a70b3",
+        "nct_id": "NCT00325494",
+        "source_file": "sources/full_inventory_2026-12-01/registry/page_0025.json.gz",
+        "source_pointer": "/studies/579",
+        "matched_aliases": [
+          "morab009"
+        ],
+        "intervention": "MORAb-009",
+        "unique_family_match": true,
+        "experimental": true,
+        "comparator_only": false,
+        "monotherapy_experimental_arm": true,
+        "single_disease_scope": false,
+        "phases": [
+          "PHASE1"
+        ],
+        "start": {
+          "date": "2006-05"
+        },
+        "start_bounds": [
+          "2006-05-01",
+          "2006-05-31"
+        ],
+        "enrollment": {
+          "count": 24,
+          "type": "ACTUAL"
+        },
+        "overall_status": "COMPLETED",
+        "why_stopped": null,
+        "lead_sponsor": {
+          "name": "Morphotek",
+          "class": "INDUSTRY"
+        },
+        "industry_lead": true,
+        "bioequivalence": false,
+        "source_version_pre_cutoff": true,
+        "positive_enrollment_candidate": false,
+        "inclusive_positive_enrollment_candidate": true,
+        "strict_phase_anchor_candidate": false,
+        "phase_number": 1,
+        "current_trial_status_is_programme_outcome": false
+      }
+    }
+  ],
+  "change": "Healthy-volunteer title flag added globally; all candidate rows preserved; no programme approved/failed status added"
+}

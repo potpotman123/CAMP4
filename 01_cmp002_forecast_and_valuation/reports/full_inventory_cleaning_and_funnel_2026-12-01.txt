@@ -1,0 +1,58 @@
+Full 199,342-candidate inventory: cleaning, all-status registry coverage and original funnel
+1 December 2026 | Project 1 | FDA outcome cutoff 16 November 2026
+
+WHAT THIS INVENTORY-WIDE PASS COMPLETED
+All 199,342 candidates and 350,769 raw rows preserved; all 116,650 product entities and 853 disease labels processed.
+All 468,712 interventional registry trials acquired without development-status sampling.
+Exact alias/disease linkage evaluated across the entire inventory. Orphanet references and the frozen Drugs@FDA product index applied globally.
+16,521 excess ingredient/disease family members flagged; not blindly deleted or merged.
+160 distinct ordered Phase I-to-II / II-to-III registry advancement candidates assembled, with both trial identifiers and dates.
+6,275 vendor indication-approval claims matched to an FDA application/action date; 3,747 also have a linked label. These remain indication-validation candidates.
+
+WHAT IS NOT FINISHED
+This is a cleaned and evidence-linked inventory, not 199,342 adjudicated drug-indication development histories.
+No new all-drug/rare/CNS PoS is reported. The old 319-molecule estimates are not the expanded result.
+Indication-specific programme failure and FDA approval events, registration intent and final identity/entry eligibility remain incomplete. Neither a completed/terminated trial nor a current vendor phase supplies the missing transition denominator.
+
+EXCLUSIVE COVERAGE OF EVERY CANDIDATE
+product_only: 62,874
+indication_links_without_strict_anchor: 20,721
+strict_phase_anchor: 2,841
+no_exact_registry_link: 112,906
+
+ORIGINAL NESTED FUNNEL: ORPHANET REFERENCE SCREEN
+These are screen counts, not independent clinical-programme sample sizes. Unknown means not excluded.
+Layer | pass | unknown | exact disease/trial links | strict phase anchors | first observed 2010-2024
+All therapeutic clinical-programme candidates | 100,928 | 95,478 | 20,924 | 2,761 | 2,292
+All rare-disease candidates, including oncology | 12,958 | 183,448 | 5,182 | 706 | 594
+Non-oncology rare disease | 5,140 | 132,659 | 2,124 | 436 | 388
+Above + CNS | 902 | 46,606 | 404 | 93 | 80
+Above + gene/RNA medicine | 93 | 4,043 | 52 | 10 | 10
+Above + ASO | 18 | 4,118 | 13 | 7 | 7
+Above + intrathecal | 17 | 4,119 | 13 | 7 | 7
+Above + protein restoration | 7 | 4,115 | 6 | 4 | 4
+Above + closest neurodevelopmental mechanism | 4 | 4,115 | 3 | 2 | 2
+
+RARITY DEFINITION SENSITIVITY
+The data file also contains stricter US and US/Europe point-prevalence screens. These have large unknown pools, particularly when rare disease evidence is incidence rather than prevalence. Orphanet membership alone is not proof of US prevalence under 200,000.
+
+BOTTLENECK
+The files and computation are tractable. The bottleneck is evidence connecting the correct molecule, disease, clinical phase and programme outcome.
+First-dose reconstruction is needed for time-to-approval, not universally for phase-transition analysis. However, a phase-transition estimate still requires both advancements and programme-level failures, in a defined period. Counting only easily linked/resolved histories would select on documentation.
+FDA product approval may concern another disease; an experimental intervention can be an already marketed medicine; a terminated trial may coexist with continuing development; healthy-volunteer Phase I cannot be assigned indiscriminately to every indication.
+
+NEXT HIGHEST-VALUE STEP
+Use the full inventory action queues and the ordered phase anchors for programme-level outcome adjudication, balanced across approvals, abandoned claims and other clinical claims. Seek a historical event export or equivalent curated source; a current-status export alone cannot recreate BIO.
+Do not return to another failure-only subset or append those records to the selected 319. Broader discovery is now available for every inventory candidate.
+
+FILES
+data/full_inventory_2026-12-01/full_inventory_history_master.jsonl.gz — every original candidate and its current evidence coverage
+data/full_inventory_2026-12-01/phase_advancement_candidates.jsonl.gz — paired dated registry anchors
+data/full_inventory_2026-12-01/full_funnel_results.json — all nested screens, unknowns and independent CNS/Alzheimer branches
+data/full_inventory_2026-12-01/full_inventory_action_queues.json — explicit remaining work across the full inventory
+protocol/full_inventory_reconstruction_2026-12-01.txt — definitions, sources and acceptance rules
+
+SOURCES
+ClinicalTrials.gov API: https://clinicaltrials.gov/data-api/api
+Orphanet/INSERM CC BY 4.0: https://sciences.orphadata.com/alignments/ and https://sciences.orphadata.com/epidemiology/
+Frozen full Evaluate source and 16 November 2026 Drugs@FDA snapshot; file references preserved in the data.

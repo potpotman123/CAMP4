@@ -1,0 +1,68 @@
+Full inventory continuation | 1 December 2026
+
+USER: clean all199342 and build original funnel; explain bottleneck. No agents.
+Public source/vendor publication already authorized. Keep Project1 separate.
+
+Completed this pass:
+- All199342 candidates/350769 source rows/116650 vendor products preserved.
+-853 labels processed;158 exact Orphanet reference matches. US/EU/worldwide
+ point-prevalence evidence separate; many broad labels remain ambiguous.
+-182821 mechanical ingredient-disease families;16521 excess listing members
+ flagged, not accepted as deduplication. Salts/biologics not globally merged.
+-Outcome-unrestricted CTG census:468712 interventional trials,469pages,
+470requests,1192176399decodedbytes,0duplicates,reported count reconciled.
+No investigator contacts/results/PDF OCR. Raw pages/source hashes retained.
+-Allinventory inverted exact alias/disease linkage:86436 product-or-better,
+23562 disease-linked,2841 strict phase-anchor candidates;1935 ingredient-
+disease families with anchors.160 ordered I->II/II->III candidates.
+-Remaining exclusive coverage:62874product-only,20721indicationlinks without
+strict anchor,112906noexactmatch. These are NOT exclusions or a PoS sample.
+-10541 vendor indication-approval claims:6275 match NDA/BLA action dates,
+3747 also have label links;9248 unique linked documentURLs. None automatically
+accepted as approval in the candidate indication.27postcutoff claims retained.
+-Original nested screens and independent CNS/Alzheimer branches saved in
+full_funnel_results.json; all membership and unknown masks exported.
+-20 source-linked quality cases examined. Caught healthy-title psoriasis
+biosimilar entry and formulation-family conflations. Added global healthy
+volunteer-title flag; moved162 candidates out of strict anchors (all retained).
+Prior 3003/177 intermediate counts superseded by2841/160. Sample is a linkage
+quality audit, not independent validation of overall universe accuracy.
+
+Important limitations / decisions:
+This is NOT a completed adjudicated all-drugs PoS cohort. No new broad PoS
+estimated; old319 unchanged. Sources establish trial events, not automatically
+programme failure, original indication entry, or indication FDA approval.
+A family link can concern another formulation, and first observed trial can
+postdate approval. Healthy PhaseI cannot be copied into all indications.
+Sources updated after Nov16 remain in index but not strict as-of anchors;
+legacy missing start type and actual enrollment retained in inclusive view.
+Exact matching intentionally misses many dose-bearing names and disease
+subtypes; no-match cannot be interpreted as absence or failure. Rarity unknown
+can reflect broad vendor label, subtype ambiguity or incidence-only evidence.
+
+Next highest value:
+1.Review exact full-funnel-results missingness and FDA action queue, not another
+failure-only subset. Do not present100k clinical-signal rows as independent n.
+2.Define and resolve family/originator/reformulation identity and development-
+indication scope. Reference cohort vs repurposing/biosimilar sensitivities.
+3.FDA indication labels/letters and dated sponsor programme stops required for
+transition denominators. Historical commercial event export is much higher
+value than another current-status export. SEC403 unchanged; company-hosted
+filings permitted; no mass OCR or paid service authorization inferred.
+4.Phase-transition analysis DOES NOT require verified original first-dose date
+for every programme. Time-to-approval does require inception/date treatment.
+Do not let full first-dose perfection block usable phase events, and do not
+count current phases/individual trial stops as validated transitions.
+5.If broad evidence requires extensive new collection, explain workflow/cost/
+stopping rule per standing instructions; current structured sources already
+provide allinventory worklists. Do not use easy-record complete-case rates.
+
+Reproduce (all under Project1/scripts):
+fetch_full_registry_inventory.py (resumable; network only if missing pages)
+clean_full_inventory.py
+link_full_inventory_registry.py
+link_full_inventory_fda.py
+report_full_inventory.py
+All five scripts have been executed; source/main input snapshots preserved.
+Verification:verification.json;linkage_invariant_verification.json;
+manual_linkage_quality_review.json. No new approved/failed programme outcome.
