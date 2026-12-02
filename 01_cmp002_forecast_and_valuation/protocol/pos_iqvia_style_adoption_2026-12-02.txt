@@ -1,0 +1,107 @@
+Current primary PoS method: IQVIA-style phase transitions
+Adopted 2 December 2026 at the user's instruction: "just use that method".
+
+Decision and scope
+Make calendar-window phase-transition estimation the primary approach for the
+expanded nested cohort. Include explicitly identified inactivity-based presumed
+terminations in the main view, separately flagged from reported terminations.
+The previous finite-horizon analyses remain preserved as separate historical
+analyses, not the main expanded estimator. This adoption is not authorization
+for an uncapped collection or the previously proposed intensive 200-case review.
+No outcomes or probabilities have been recalculated in this adoption step.
+
+Estimator
+For each phase and peer layer, estimate progressions / (progressions + reported
+terminations + qualifying presumed terminations), using resolved outcomes in
+the calendar window. Composite = product of the component phase success rates.
+Count drug-indication programmes, not trials, partners or repeated listings.
+An active programme can contribute an already completed earlier transition;
+its unresolved current phase is not a success or failure. Report component
+denominators and observed/presumed counts, not just a composite percentage.
+
+Use completed 2016-2020 and 2021-2025 windows for recent/earlier comparisons,
+with pooled 2016-2025 as a precision view and 2026-to-16-November separately
+labelled partial-year data. These calendar windows replace a first-entry-year
+restriction for this estimator: older programmes can have eligible recent
+phase outcomes. Keep the frozen 16 November 2026 source/outcome cutoff and
+label retrospective estimates as such. IQVIA's January 2026 source snapshot
+is not identical to ours; do not claim exact replication.
+
+Inactivity and timing
+Presume termination two years after the latest qualifying development event
+when the programme/indication/phase is established, the event date is supported,
+and available follow-up provides a credible basis for the absence of subsequent
+activity. Keep the event date, inference threshold date, source coverage and
+inferred outcome separate. Latest substantive events may come from a dated
+pipeline listing, sponsor disclosure or clinical development update.
+An undated abandonment flag, failed search, unmatched NCT identifier, unrelated
+indication update or automatically refreshed webpage is not sufficient.
+Undated/contradictory histories stay unresolved. Do not erase historical stop
+events when a programme restarts; reconcile the history before counting a
+terminal phase outcome. One programme-phase must not be counted as both failed
+and progressed merely because an interruption was followed by resumption.
+Distinct successor molecules keep distinct histories and outcomes.
+
+Adopt the report's 95th-percentile progressed-phase-duration timing principle
+for established terminations. Its implementation requires credible phase
+duration data and an explicit reference distribution. Do not invent numerical
+duration cutoffs or interpret it as automatic failure of all long-running trials.
+Where an inferred termination cannot be assigned to a phase/window, retain it
+as an undated outcome and show its possible allocation in sensitivity results.
+The report does not provide enough detail to claim exact timing replication.
+
+Source acceptance and reduced requirements
+A correctly scoped, dated vendor development event can supply phase history;
+retain vendor-supported versus independently corroborated evidence grades.
+Target source checks to conflicts, sampled quality review and high-impact peers.
+Do not demand an independent primary-source announcement for every presumed
+termination. NCT linkage is helpful but not mandatory if other evidence supplies
+the programme's phase and outcome. Universal first-ever dosing dates, ten years
+of follow-up, and a registry link for each event are not admission requirements.
+Current highest phase alone, completed trials and combined-phase labels do not
+establish distinct successful transitions. First-dose reconstruction is only
+needed where a particular history, duration or separate time-to-approval view
+requires it. No earlier-phase successes are silently backfilled from approval.
+
+Population and peer filters
+Keep the established nested filters and separate all-CNS/Alzheimer branch.
+Resolve sponsor/product duplicates and disease scope; keep reformulations,
+biosimilars, approved-drug expansions and individualized treatment explicit.
+US-focused FDA approval remains the primary regulatory endpoint established
+for the CAMP study; global approvals may be a separate comparator only after
+indication/geography reconciliation. IQVIA adjusts for EU/Japan/China, so label
+our analysis IQVIA-style, not an exact reproduction. Missing FDA approval is
+not a failed US programme if US-directed development is not established.
+
+Selection and uncertainty
+Do not define the denominator by successful registry matching or convenient
+documentation. Preserve missingness and unknown eligibility by outcome claim,
+era and peer filter. If probability sampling is used, specify inclusion
+probabilities/weights first and cluster uncertainty by molecule. The existing
+200-case diagnostic proposal is not such a sampling design and remains pending.
+The primary two-year rule is accompanied by a reported-termination-only view
+and alternative inactivity thresholds; their differences are assumptions, not
+independent validations. Sparse layers can report transition counts without
+forcing a composite. No mechanical blend of overlapping peer rates.
+
+Current readiness
+Latest full-inventory counts are in data/event_verification_2026-12-02/
+verification_workload_counts.json. Approximately 80004 clinical-screen records
+lack the earlier drug-indication registry linkage; this is NOT a count of cases
+requiring manual reconstruction under the adopted method. Vendor event text
+and shared identity/disease mappings are alternative sources. The dataset still
+lacks a complete trustworthy last-activity and dated phase-event table. In the
+clinical screen, 28003 records have assumed-abandonment wording; these are leads
+for the new rule, not automatically qualified failures. Rarity is unresolved in
+the discovery screen for 87970 clinical candidates, largely an incomplete mapping
+problem; 853 vendor disease labels provide a shared classification starting point.
+
+Next bounded work
+Use cached structured fields and dated vendor comments to inventory available
+phase and latest-activity evidence; apply shared identity/disease corrections.
+Measure coverage and sample rule errors before inferred-failure assignment.
+This is a new evidence gate definition, not a launch of intensive collection.
+Ask before expensive manual reconstruction, bulk external research or fitting.
+
+Source: IQVIA Global R&D Trends 2026, printed pp.98-100; archived source and
+review in sources/iqvia_global_rd_trends_2026 and reports/iqvia_2026_pos_methods_review.txt.
