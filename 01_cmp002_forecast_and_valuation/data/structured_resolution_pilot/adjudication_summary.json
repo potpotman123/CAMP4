@@ -1,0 +1,32 @@
+{
+  "full_inventory": {
+    "all_candidates": 199342,
+    "with_chembl_candidates": 64566,
+    "with_mesh_candidates": 62180,
+    "affected_by_identity_correction": 17
+  },
+  "sample_n": 160,
+  "pairs_with_new_link_candidates_reviewed": 51,
+  "new_trial_identity_links_confirmed": 11,
+  "selected_links_not_accepted": 40,
+  "verdict_counts": {
+    "wrong_product_scope": 20,
+    "confirmed_trial_identity": 10,
+    "formulation_unresolved": 4,
+    "wrong_intervention_role": 7,
+    "no_clinical_exposure": 1,
+    "confirmed_trial_identity_corrected_crosswalk": 1,
+    "wrong_molecule_parent_rollup": 1,
+    "indication_scope_unresolved": 1,
+    "postapproval_or_formulation": 6
+  },
+  "confirmed_by_split": {
+    "development": 4,
+    "holdout": 2,
+    "control": 5
+  },
+  "new_approved_or_failed_programmes": 0,
+  "new_phase_transitions": 0,
+  "new_pos_estimate": null,
+  "interpretation": "51 selected links reviewed, one for every sample pair with additional candidates. Counts do not validate all1159 links or estimate global precision.160 includes128stratified records plus32controls. Holdout review was exploratory after development, not a completed independent accuracy validation. Outcome uncertainty remains."
+}

@@ -1,0 +1,5616 @@
+[
+  {
+    "candidate_pair_id": "EV-37933-bca87fb970a7",
+    "product": [
+      "ORMD-0801"
+    ],
+    "indication": "Diabetes, type 1",
+    "split": "holdout",
+    "new_links": 89,
+    "selected_link": {
+      "candidate_pair_id": "EV-37933-bca87fb970a7",
+      "vendor_product_id": "37933",
+      "product": [
+        "ORMD-0801"
+      ],
+      "indication": "Diabetes, type 1",
+      "split": "holdout",
+      "link": {
+        "arm_groups": [
+          {
+            "label": "Insulin Lispro Protamine Suspension",
+            "type": "EXPERIMENTAL"
+          },
+          {
+            "label": "Detemir",
+            "type": "ACTIVE_COMPARATOR"
+          }
+        ],
+        "chembl_drugind_id": 140232,
+        "conditions": [
+          "Diabetes Mellitus, Type 1"
+        ],
+        "efo_id": "MONDO:0005147",
+        "enrollment": {
+          "count": 387,
+          "type": "ACTUAL"
+        },
+        "interventions": [
+          {
+            "armGroupLabels": [
+              "Insulin Lispro Protamine Suspension"
+            ],
+            "name": "Insulin Lispro Protamine Suspension",
+            "otherNames": [
+              "ILPS",
+              "NPL",
+              "Humalog",
+              "LY275585"
+            ],
+            "type": "DRUG"
+          },
+          {
+            "armGroupLabels": [
+              "Detemir"
+            ],
+            "name": "Insulin Levemir",
+            "type": "DRUG"
+          }
+        ],
+        "mesh_id": "D003922",
+        "nct_id": "NCT00487240",
+        "new_to_baseline_disease_links": true,
+        "parent_chembl_id": "CHEMBL1201631",
+        "phases": [
+          "PHASE3"
+        ],
+        "programme_event_accepted": false,
+        "registry_cached": true,
+        "source_file": "sources/structured_resolution_pilot/chembl/drug_indication/page_0043.json.gz",
+        "source_last_update": {
+          "date": "2010-11-04",
+          "type": "ESTIMATED"
+        },
+        "source_pointer": "/drug_indications/865",
+        "sponsor": {
+          "class": "INDUSTRY",
+          "name": "Eli Lilly and Company"
+        },
+        "start": {
+          "date": "2007-06"
+        },
+        "status": "COMPLETED",
+        "title": "Comparison of Two Basal Insulin Therapies for Patients With Type 1 Diabetes",
+        "why_stopped": null
+      },
+      "specific_primary_name_matches": [],
+      "ingredient_primary_matches": [],
+      "secondary_synonym_matches": [],
+      "flags": [
+        "no_exact_product_or_code_in_primary_intervention_name",
+        "no_matched_experimental_intervention"
+      ],
+      "analysis_event_accepted": false,
+      "source_warning": "Programme identity and role not established by a ChEMBL reference alone."
+    }
+  },
+  {
+    "candidate_pair_id": "EV-227683-df3594c631c8",
+    "product": [
+      "BR201"
+    ],
+    "indication": "Psoriasis",
+    "split": "development",
+    "new_links": 47,
+    "selected_link": {
+      "candidate_pair_id": "EV-227683-df3594c631c8",
+      "vendor_product_id": "227683",
+      "product": [
+        "BR201"
+      ],
+      "indication": "Psoriasis",
+      "split": "development",
+      "link": {
+        "arm_groups": [
+          {
+            "label": "Secukinumab",
+            "type": "EXPERIMENTAL"
+          },
+          {
+            "label": "Ustekinumab",
+            "type": "ACTIVE_COMPARATOR"
+          }
+        ],
+        "chembl_drugind_id": 24879,
+        "conditions": [
+          "Plaque Psoriasis"
+        ],
+        "efo_id": "EFO:0000676",
+        "enrollment": {
+          "count": 1114,
+          "type": "ACTUAL"
+        },
+        "interventions": [
+          {
+            "armGroupLabels": [
+              "Secukinumab"
+            ],
+            "name": "Secukinumab",
+            "type": "DRUG"
+          },
+          {
+            "armGroupLabels": [
+              "Ustekinumab"
+            ],
+            "name": "Ustekinumab",
+            "type": "DRUG"
+          }
+        ],
+        "mesh_id": "D011565",
+        "nct_id": "NCT02826603",
+        "new_to_baseline_disease_links": true,
+        "parent_chembl_id": "CHEMBL1743068",
+        "phases": [
+          "PHASE3"
+        ],
+        "programme_event_accepted": false,
+        "registry_cached": true,
+        "source_file": "sources/structured_resolution_pilot/chembl/drug_indication/page_0000.json.gz",
+        "source_last_update": {
+          "date": "2019-07-09",
+          "type": "ACTUAL"
+        },
+        "source_pointer": "/drug_indications/995",
+        "sponsor": {
+          "class": "INDUSTRY",
+          "name": "Novartis Pharmaceuticals"
+        },
+        "start": {
+          "date": "2016-06-22",
+          "type": "ACTUAL"
+        },
+        "status": "COMPLETED",
+        "title": "Study of Secukinumab Compared to Ustekinumab in Subjects With Plaque Psoriasis",
+        "why_stopped": null
+      },
+      "specific_primary_name_matches": [],
+      "ingredient_primary_matches": [
+        {
+          "name": "Secukinumab",
+          "type": "DRUG",
+          "armGroupLabels": [
+            "Secukinumab"
+          ],
+          "arm_types": [
+            "EXPERIMENTAL"
+          ]
+        }
+      ],
+      "secondary_synonym_matches": [],
+      "flags": [
+        "no_exact_product_or_code_in_primary_intervention_name"
+      ],
+      "analysis_event_accepted": false,
+      "source_warning": "Programme identity and role not established by a ChEMBL reference alone."
+    }
+  },
+  {
+    "candidate_pair_id": "EV-36477-fcd920656d75",
+    "product": [
+      "Astegolimab"
+    ],
+    "indication": "COAD/COPD",
+    "split": "development",
+    "new_links": 2,
+    "selected_link": {
+      "candidate_pair_id": "EV-36477-fcd920656d75",
+      "vendor_product_id": "36477",
+      "product": [
+        "Astegolimab"
+      ],
+      "indication": "COAD/COPD",
+      "split": "development",
+      "link": {
+        "arm_groups": [
+          {
+            "label": "Anti-ST2",
+            "type": "EXPERIMENTAL"
+          },
+          {
+            "label": "Placebo",
+            "type": "PLACEBO_COMPARATOR"
+          }
+        ],
+        "chembl_drugind_id": 130066,
+        "conditions": [
+          "COPD Exacerbation"
+        ],
+        "efo_id": "EFO:0000341",
+        "enrollment": {
+          "count": 81,
+          "type": "ACTUAL"
+        },
+        "interventions": [
+          {
+            "armGroupLabels": [
+              "Anti-ST2"
+            ],
+            "name": "MSTT1041A",
+            "otherNames": [
+              "RO7187807",
+              "ST2 MAb",
+              "Anti-ST2",
+              "AMG 282",
+              "RG6149"
+            ],
+            "type": "DRUG"
+          },
+          {
+            "armGroupLabels": [
+              "Placebo"
+            ],
+            "name": "Placebo",
+            "type": "DRUG"
+          }
+        ],
+        "mesh_id": "D029424",
+        "nct_id": "NCT03615040",
+        "new_to_baseline_disease_links": true,
+        "parent_chembl_id": "CHEMBL4594385",
+        "phases": [
+          "PHASE2"
+        ],
+        "programme_event_accepted": false,
+        "registry_cached": true,
+        "source_file": "sources/structured_resolution_pilot/chembl/drug_indication/page_0037.json.gz",
+        "source_last_update": {
+          "date": "2022-06-21",
+          "type": "ACTUAL"
+        },
+        "source_pointer": "/drug_indications/853",
+        "sponsor": {
+          "class": "OTHER",
+          "name": "University of Leicester"
+        },
+        "start": {
+          "date": "2018-10-11",
+          "type": "ACTUAL"
+        },
+        "status": "COMPLETED",
+        "title": "Anti-ST2 (MSTT1041A) in COPD (COPD-ST2OP)",
+        "why_stopped": null
+      },
+      "specific_primary_name_matches": [
+        {
+          "name": "MSTT1041A",
+          "type": "DRUG",
+          "armGroupLabels": [
+            "Anti-ST2"
+          ],
+          "arm_types": [
+            "EXPERIMENTAL"
+          ]
+        }
+      ],
+      "ingredient_primary_matches": [],
+      "secondary_synonym_matches": [
+        {
+          "name": "MSTT1041A",
+          "type": "DRUG",
+          "armGroupLabels": [
+            "Anti-ST2"
+          ],
+          "arm_types": [
+            "EXPERIMENTAL"
+          ]
+        }
+      ],
+      "flags": [
+        "nonindustry_or_unspecified_lead"
+      ],
+      "analysis_event_accepted": false,
+      "source_warning": "Programme identity and role not established by a ChEMBL reference alone."
+    }
+  },
+  {
+    "candidate_pair_id": "EV-61175-652eaba81ae3",
+    "product": [
+      "Vaginal Danazol"
+    ],
+    "indication": "Endometriosis",
+    "split": "holdout",
+    "new_links": 1,
+    "selected_link": {
+      "candidate_pair_id": "EV-61175-652eaba81ae3",
+      "vendor_product_id": "61175",
+      "product": [
+        "Vaginal Danazol"
+      ],
+      "indication": "Endometriosis",
+      "split": "holdout",
+      "link": {
+        "arm_groups": [
+          {
+            "label": "1",
+            "type": "EXPERIMENTAL"
+          },
+          {
+            "label": "2",
+            "type": "EXPERIMENTAL"
+          },
+          {
+            "label": "3",
+            "type": "PLACEBO_COMPARATOR"
+          },
+          {
+            "label": "4",
+            "type": "PLACEBO_COMPARATOR"
+          }
+        ],
+        "chembl_drugind_id": 28076,
+        "conditions": [
+          "Endometriosis"
+        ],
+        "efo_id": "EFO:0001065",
+        "enrollment": {
+          "count": 66,
+          "type": "ACTUAL"
+        },
+        "interventions": [
+          {
+            "armGroupLabels": [
+              "1"
+            ],
+            "name": "Danazol Once Weekly",
+            "type": "DRUG"
+          },
+          {
+            "armGroupLabels": [
+              "2"
+            ],
+            "name": "Danazol Twice Weekly",
+            "type": "DRUG"
+          },
+          {
+            "armGroupLabels": [
+              "3"
+            ],
+            "name": "Placebo Once Weekly",
+            "type": "DRUG"
+          },
+          {
+            "armGroupLabels": [
+              "4"
+            ],
+            "name": "Placebo Twice Weekly",
+            "type": "DRUG"
+          }
+        ],
+        "mesh_id": "D004715",
+        "nct_id": "NCT00758953",
+        "new_to_baseline_disease_links": true,
+        "parent_chembl_id": "CHEMBL1479",
+        "phases": [
+          "PHASE2"
+        ],
+        "programme_event_accepted": false,
+        "registry_cached": true,
+        "source_file": "sources/structured_resolution_pilot/chembl/drug_indication/page_0002.json.gz",
+        "source_last_update": {
+          "date": "2012-03-06",
+          "type": "ESTIMATED"
+        },
+        "source_pointer": "/drug_indications/140",
+        "sponsor": {
+          "class": "INDUSTRY",
+          "name": "Lumara Health, Inc."
+        },
+        "start": {
+          "date": "2007-02"
+        },
+        "status": "COMPLETED",
+        "title": "Pain Associated With Endometriosis",
+        "why_stopped": null
+      },
+      "specific_primary_name_matches": [],
+      "ingredient_primary_matches": [],
+      "secondary_synonym_matches": [],
+      "flags": [
+        "no_exact_product_or_code_in_primary_intervention_name",
+        "no_matched_experimental_intervention"
+      ],
+      "analysis_event_accepted": false,
+      "source_warning": "Programme identity and role not established by a ChEMBL reference alone."
+    }
+  },
+  {
+    "candidate_pair_id": "EV-142-035d6962b3c7",
+    "product": [
+      "Januvia"
+    ],
+    "indication": "Obesity",
+    "split": "development",
+    "new_links": 2,
+    "selected_link": {
+      "candidate_pair_id": "EV-142-035d6962b3c7",
+      "vendor_product_id": "142",
+      "product": [
+        "Januvia"
+      ],
+      "indication": "Obesity",
+      "split": "development",
+      "link": {
+        "arm_groups": [
+          {
+            "label": "K-757 (Panel A)",
+            "type": "EXPERIMENTAL"
+          },
+          {
+            "label": "K-757 (Panel B)",
+            "type": "EXPERIMENTAL"
+          },
+          {
+            "label": "K-757 + sitaglipitin (Panel C)",
+            "type": "EXPERIMENTAL"
+          },
+          {
+            "label": "K-757 and K-833 (Panel D)",
+            "type": "EXPERIMENTAL"
+          },
+          {
+            "label": "K-757 and K-833 (Panel E)",
+            "type": "EXPERIMENTAL"
+          },
+          {
+            "label": "Panel A",
+            "type": "PLACEBO_COMPARATOR"
+          },
+          {
+            "label": "Panel B",
+            "type": "PLACEBO_COMPARATOR"
+          },
+          {
+            "label": "Panel C (+ sitagliptin)",
+            "type": "PLACEBO_COMPARATOR"
+          },
+          {
+            "label": "Panel D",
+            "type": "PLACEBO_COMPARATOR"
+          },
+          {
+            "label": "Panel E",
+            "type": "PLACEBO_COMPARATOR"
+          }
+        ],
+        "chembl_drugind_id": 112179,
+        "conditions": [
+          "Obesity"
+        ],
+        "efo_id": "EFO:0001073",
+        "enrollment": {
+          "count": 60,
+          "type": "ACTUAL"
+        },
+        "interventions": [
+          {
+            "armGroupLabels": [
+              "K-757 (Panel A)",
+              "K-757 (Panel B)"
+            ],
+            "name": "K-757",
+            "type": "DRUG"
+          },
+          {
+            "armGroupLabels": [
+              "K-757 + sitaglipitin (Panel C)"
+            ],
+            "name": "K-757 and open-label sitagliptin",
+            "type": "DRUG"
+          },
+          {
+            "armGroupLabels": [
+              "Panel A",
+              "Panel B"
+            ],
+            "name": "Matching placebo to K-757",
+            "type": "DRUG"
+          },
+          {
+            "armGroupLabels": [
+              "Panel D",
+              "Panel E"
+            ],
+            "name": "Matching placebo to K-757 and matching placebo to K-833",
+            "type": "DRUG"
+          },
+          {
+            "armGroupLabels": [
+              "K-757 and K-833 (Panel D)",
+              "K-757 and K-833 (Panel E)"
+            ],
+            "name": "K-757 and K-833",
+            "type": "DRUG"
+          },
+          {
+            "armGroupLabels": [
+              "Panel C (+ sitagliptin)"
+            ],
+            "name": "Matching placebo to K-757, open-label sitagliptin",
+            "type": "DRUG"
+          }
+        ],
+        "mesh_id": "D009765",
+        "nct_id": "NCT05900531",
+        "new_to_baseline_disease_links": true,
+        "parent_chembl_id": "CHEMBL1422",
+        "phases": [
+          "PHASE1"
+        ],
+        "programme_event_accepted": false,
+        "registry_cached": true,
+        "source_file": "sources/structured_resolution_pilot/chembl/drug_indication/page_0023.json.gz",
+        "source_last_update": {
+          "date": "2024-11-22",
+          "type": "ACTUAL"
+        },
+        "source_pointer": "/drug_indications/271",
+        "sponsor": {
+          "class": "INDUSTRY",
+          "name": "TriGemX Bio, Inc."
+        },
+        "start": {
+          "date": "2022-09-21",
+          "type": "ACTUAL"
+        },
+        "status": "COMPLETED",
+        "title": "A Study to Evaluate the Safety, Tolerability, Pharmacokinetics, and Pharmacodynamics of K-757 in Healthy Overweight/Obese Volunteers",
+        "why_stopped": null
+      },
+      "specific_primary_name_matches": [],
+      "ingredient_primary_matches": [],
+      "secondary_synonym_matches": [],
+      "flags": [
+        "no_exact_product_or_code_in_primary_intervention_name",
+        "no_matched_experimental_intervention",
+        "healthy_or_bioequivalence_title"
+      ],
+      "analysis_event_accepted": false,
+      "source_warning": "Programme identity and role not established by a ChEMBL reference alone."
+    }
+  },
+  {
+    "candidate_pair_id": "EV-221623-68e28fecfcbd",
+    "product": [
+      "SHR-1210"
+    ],
+    "indication": "Oesophageal cancer",
+    "split": "development",
+    "new_links": 7,
+    "selected_link": {
+      "candidate_pair_id": "EV-221623-68e28fecfcbd",
+      "vendor_product_id": "221623",
+      "product": [
+        "SHR-1210"
+      ],
+      "indication": "Oesophageal cancer",
+      "split": "development",
+      "link": {
+        "arm_groups": [
+          {
+            "label": "SHR-1210 + paclitaxel + cisplatin",
+            "type": "EXPERIMENTAL"
+          },
+          {
+            "label": "placebo+paclitaxel + cisplatin",
+            "type": "ACTIVE_COMPARATOR"
+          }
+        ],
+        "chembl_drugind_id": 125918,
+        "conditions": [
+          "Advanced Esophageal Cancer"
+        ],
+        "efo_id": "MONDO:0007576",
+        "enrollment": {
+          "count": 596,
+          "type": "ACTUAL"
+        },
+        "interventions": [
+          {
+            "armGroupLabels": [
+              "SHR-1210 + paclitaxel + cisplatin"
+            ],
+            "name": "SHR-1210",
+            "otherNames": [
+              "camrelizumab"
+            ],
+            "type": "DRUG"
+          },
+          {
+            "armGroupLabels": [
+              "placebo+paclitaxel + cisplatin"
+            ],
+            "name": "Placebo",
+            "type": "DRUG"
+          },
+          {
+            "armGroupLabels": [
+              "SHR-1210 + paclitaxel + cisplatin",
+              "placebo+paclitaxel + cisplatin"
+            ],
+            "name": "paclitaxel",
+            "type": "DRUG"
+          },
+          {
+            "armGroupLabels": [
+              "SHR-1210 + paclitaxel + cisplatin",
+              "placebo+paclitaxel + cisplatin"
+            ],
+            "name": "cisplatin",
+            "type": "DRUG"
+          }
+        ],
+        "mesh_id": "D004938",
+        "nct_id": "NCT03691090",
+        "new_to_baseline_disease_links": true,
+        "parent_chembl_id": "CHEMBL4297715",
+        "phases": [
+          "PHASE3"
+        ],
+        "programme_event_accepted": false,
+        "registry_cached": true,
+        "source_file": "sources/structured_resolution_pilot/chembl/drug_indication/page_0034.json.gz",
+        "source_last_update": {
+          "date": "2022-12-07",
+          "type": "ACTUAL"
+        },
+        "source_pointer": "/drug_indications/439",
+        "sponsor": {
+          "class": "INDUSTRY",
+          "name": "Jiangsu HengRui Medicine Co., Ltd."
+        },
+        "start": {
+          "date": "2018-12-03",
+          "type": "ACTUAL"
+        },
+        "status": "COMPLETED",
+        "title": "Study of SHR-1210 in Combination With Chemotherapy in Advanced Esophageal Cancer",
+        "why_stopped": null
+      },
+      "specific_primary_name_matches": [
+        {
+          "name": "SHR-1210",
+          "type": "DRUG",
+          "armGroupLabels": [
+            "SHR-1210 + paclitaxel + cisplatin"
+          ],
+          "arm_types": [
+            "EXPERIMENTAL"
+          ]
+        }
+      ],
+      "ingredient_primary_matches": [],
+      "secondary_synonym_matches": [],
+      "flags": [],
+      "analysis_event_accepted": false,
+      "source_warning": "Programme identity and role not established by a ChEMBL reference alone."
+    }
+  },
+  {
+    "candidate_pair_id": "EV-1495-6b296cd3570b",
+    "product": [
+      "Aliqopa"
+    ],
+    "indication": "Leukaemia, chronic lymphocytic (CLL)",
+    "split": "holdout",
+    "new_links": 1,
+    "selected_link": {
+      "candidate_pair_id": "EV-1495-6b296cd3570b",
+      "vendor_product_id": "1495",
+      "product": [
+        "Aliqopa"
+      ],
+      "indication": "Leukaemia, chronic lymphocytic (CLL)",
+      "split": "holdout",
+      "link": {
+        "arm_groups": [
+          {
+            "label": "Addition of copanlisib to either ibrutinib or acalabrutinib",
+            "type": "EXPERIMENTAL"
+          }
+        ],
+        "chembl_drugind_id": 124547,
+        "conditions": [
+          "Chronic Lymphocytic Leukemia (CLL)"
+        ],
+        "efo_id": "EFO:0000095",
+        "enrollment": {
+          "count": 0,
+          "type": "ACTUAL"
+        },
+        "interventions": [
+          {
+            "armGroupLabels": [
+              "Addition of copanlisib to either ibrutinib or acalabrutinib"
+            ],
+            "name": "Ibrutinib",
+            "otherNames": [
+              "Imbruvica"
+            ],
+            "type": "DRUG"
+          },
+          {
+            "armGroupLabels": [
+              "Addition of copanlisib to either ibrutinib or acalabrutinib"
+            ],
+            "name": "Copanlisib",
+            "otherNames": [
+              "Aliqopa"
+            ],
+            "type": "DRUG"
+          },
+          {
+            "armGroupLabels": [
+              "Addition of copanlisib to either ibrutinib or acalabrutinib"
+            ],
+            "name": "Acalabrutinib",
+            "otherNames": [
+              "Calquence"
+            ],
+            "type": "DRUG"
+          }
+        ],
+        "mesh_id": "D015451",
+        "nct_id": "NCT04685915",
+        "new_to_baseline_disease_links": true,
+        "parent_chembl_id": "CHEMBL3218576",
+        "phases": [
+          "PHASE2"
+        ],
+        "programme_event_accepted": false,
+        "registry_cached": true,
+        "source_file": "sources/structured_resolution_pilot/chembl/drug_indication/page_0033.json.gz",
+        "source_last_update": {
+          "date": "2025-05-22",
+          "type": "ACTUAL"
+        },
+        "source_pointer": "/drug_indications/259",
+        "sponsor": {
+          "class": "OTHER",
+          "name": "Inhye Ahn"
+        },
+        "start": {
+          "date": "2021-02-18",
+          "type": "ACTUAL"
+        },
+        "status": "WITHDRAWN",
+        "title": "Copanlisib Plus Ibrutinib or Acalabrutinib in R/R CLL",
+        "why_stopped": "Bayer is no longer funding due to lack of accrual"
+      },
+      "specific_primary_name_matches": [],
+      "ingredient_primary_matches": [
+        {
+          "name": "Copanlisib",
+          "type": "DRUG",
+          "armGroupLabels": [
+            "Addition of copanlisib to either ibrutinib or acalabrutinib"
+          ],
+          "arm_types": [
+            "EXPERIMENTAL"
+          ]
+        }
+      ],
+      "secondary_synonym_matches": [
+        {
+          "name": "Copanlisib",
+          "type": "DRUG",
+          "armGroupLabels": [
+            "Addition of copanlisib to either ibrutinib or acalabrutinib"
+          ],
+          "arm_types": [
+            "EXPERIMENTAL"
+          ]
+        }
+      ],
+      "flags": [
+        "no_exact_product_or_code_in_primary_intervention_name",
+        "nonindustry_or_unspecified_lead",
+        "no_actual_positive_enrollment"
+      ],
+      "analysis_event_accepted": false,
+      "source_warning": "Programme identity and role not established by a ChEMBL reference alone."
+    }
+  },
+  {
+    "candidate_pair_id": "EV-8611-8926640f34fa",
+    "product": [
+      "Vargatef"
+    ],
+    "indication": "Glioblastoma multiforme",
+    "split": "holdout",
+    "new_links": 1,
+    "selected_link": {
+      "candidate_pair_id": "EV-8611-8926640f34fa",
+      "vendor_product_id": "8611",
+      "product": [
+        "Vargatef"
+      ],
+      "indication": "Glioblastoma multiforme",
+      "split": "holdout",
+      "link": {
+        "arm_groups": [],
+        "chembl_drugind_id": 55259,
+        "conditions": [
+          "Recurrent Glioblastoma"
+        ],
+        "efo_id": "EFO:0000519",
+        "enrollment": {
+          "count": 25,
+          "type": "ACTUAL"
+        },
+        "interventions": [
+          {
+            "name": "BIBF1120",
+            "type": "DRUG"
+          }
+        ],
+        "mesh_id": "D005909",
+        "nct_id": "NCT01251484",
+        "new_to_baseline_disease_links": true,
+        "parent_chembl_id": "CHEMBL502835",
+        "phases": [
+          "PHASE2"
+        ],
+        "programme_event_accepted": false,
+        "registry_cached": true,
+        "source_file": "sources/structured_resolution_pilot/chembl/drug_indication/page_0008.json.gz",
+        "source_last_update": {
+          "date": "2012-10-04",
+          "type": "ESTIMATED"
+        },
+        "source_pointer": "/drug_indications/792",
+        "sponsor": {
+          "class": "OTHER",
+          "name": "Ulrik Lassen"
+        },
+        "start": {
+          "date": "2011-01"
+        },
+        "status": "COMPLETED",
+        "title": "BIBF 1120 in Recurrent Glioblastoma Multiforme",
+        "why_stopped": null
+      },
+      "specific_primary_name_matches": [
+        {
+          "name": "BIBF1120",
+          "type": "DRUG",
+          "arm_types": []
+        }
+      ],
+      "ingredient_primary_matches": [],
+      "secondary_synonym_matches": [],
+      "flags": [
+        "no_matched_experimental_intervention",
+        "nonindustry_or_unspecified_lead"
+      ],
+      "analysis_event_accepted": false,
+      "source_warning": "Programme identity and role not established by a ChEMBL reference alone."
+    }
+  },
+  {
+    "candidate_pair_id": "EV-35721-652eaba81ae3",
+    "product": [
+      "CCR1 Antagonist"
+    ],
+    "indication": "Endometriosis",
+    "split": "development",
+    "new_links": 1,
+    "selected_link": {
+      "candidate_pair_id": "EV-35721-652eaba81ae3",
+      "vendor_product_id": "35721",
+      "product": [
+        "CCR1 Antagonist"
+      ],
+      "indication": "Endometriosis",
+      "split": "development",
+      "link": {
+        "arm_groups": [
+          {
+            "label": "CCR-1 Receptor Antagonist",
+            "type": "EXPERIMENTAL"
+          },
+          {
+            "label": "Placebo",
+            "type": "PLACEBO_COMPARATOR"
+          }
+        ],
+        "chembl_drugind_id": 143715,
+        "conditions": [
+          "Endometriosis"
+        ],
+        "efo_id": "EFO:0001065",
+        "enrollment": {
+          "count": 110,
+          "type": "ACTUAL"
+        },
+        "interventions": [
+          {
+            "armGroupLabels": [
+              "CCR-1 Receptor Antagonist"
+            ],
+            "name": "CCR1-Antagonist (BAY86-5047, ZK811752)",
+            "type": "DRUG"
+          },
+          {
+            "armGroupLabels": [
+              "Placebo"
+            ],
+            "name": "Placebo",
+            "type": "DRUG"
+          }
+        ],
+        "mesh_id": "D004715",
+        "nct_id": "NCT00185341",
+        "new_to_baseline_disease_links": true,
+        "parent_chembl_id": "CHEMBL232656",
+        "phases": [
+          "PHASE2"
+        ],
+        "programme_event_accepted": false,
+        "registry_cached": true,
+        "source_file": "sources/structured_resolution_pilot/chembl/drug_indication/page_0047.json.gz",
+        "source_last_update": {
+          "date": "2016-05-02",
+          "type": "ESTIMATED"
+        },
+        "source_pointer": "/drug_indications/27",
+        "sponsor": {
+          "class": "INDUSTRY",
+          "name": "Bayer"
+        },
+        "start": {
+          "date": "2005-02"
+        },
+        "status": "COMPLETED",
+        "title": "Study to Investigate the Efficacy of a Non-hormonal Drug Against Endometriosis Associated Pelvic Pain",
+        "why_stopped": null
+      },
+      "specific_primary_name_matches": [],
+      "ingredient_primary_matches": [],
+      "secondary_synonym_matches": [],
+      "flags": [
+        "no_exact_product_or_code_in_primary_intervention_name",
+        "no_matched_experimental_intervention"
+      ],
+      "analysis_event_accepted": false,
+      "source_warning": "Programme identity and role not established by a ChEMBL reference alone."
+    }
+  },
+  {
+    "candidate_pair_id": "EV-389-df3594c631c8",
+    "product": [
+      "Tecfidera"
+    ],
+    "indication": "Psoriasis",
+    "split": "development",
+    "new_links": 4,
+    "selected_link": {
+      "candidate_pair_id": "EV-389-df3594c631c8",
+      "vendor_product_id": "389",
+      "product": [
+        "Tecfidera"
+      ],
+      "indication": "Psoriasis",
+      "split": "development",
+      "link": {
+        "arm_groups": [
+          {
+            "label": "LAS41008",
+            "type": "EXPERIMENTAL"
+          },
+          {
+            "label": "Placebo",
+            "type": "PLACEBO_COMPARATOR"
+          },
+          {
+            "label": "LASW1835",
+            "type": "ACTIVE_COMPARATOR"
+          }
+        ],
+        "chembl_drugind_id": 28118,
+        "conditions": [
+          "Plaque Psoriasis"
+        ],
+        "efo_id": "EFO:0000676",
+        "enrollment": {
+          "count": 839,
+          "type": "ACTUAL"
+        },
+        "interventions": [
+          {
+            "armGroupLabels": [
+              "LAS41008"
+            ],
+            "name": "LAS41008",
+            "otherNames": [
+              "Verum"
+            ],
+            "type": "DRUG"
+          },
+          {
+            "armGroupLabels": [
+              "LASW1835"
+            ],
+            "name": "LASW1835",
+            "otherNames": [
+              "Fumaderm initial/ Fumaderm"
+            ],
+            "type": "DRUG"
+          },
+          {
+            "armGroupLabels": [
+              "Placebo"
+            ],
+            "name": "Placebo",
+            "type": "DRUG"
+          }
+        ],
+        "mesh_id": "D011565",
+        "nct_id": "NCT01726933",
+        "new_to_baseline_disease_links": true,
+        "parent_chembl_id": "CHEMBL2107333",
+        "phases": [
+          "PHASE3"
+        ],
+        "programme_event_accepted": false,
+        "registry_cached": true,
+        "source_file": "sources/structured_resolution_pilot/chembl/drug_indication/page_0002.json.gz",
+        "source_last_update": {
+          "date": "2015-12-02",
+          "type": "ESTIMATED"
+        },
+        "source_pointer": "/drug_indications/154",
+        "sponsor": {
+          "class": "INDUSTRY",
+          "name": "Almirall, S.A."
+        },
+        "start": {
+          "date": "2012-11"
+        },
+        "status": "COMPLETED",
+        "title": "LAS41008 in Moderate to Severe Chronic Plaque Psoriasis",
+        "why_stopped": null
+      },
+      "specific_primary_name_matches": [],
+      "ingredient_primary_matches": [],
+      "secondary_synonym_matches": [],
+      "flags": [
+        "no_exact_product_or_code_in_primary_intervention_name",
+        "no_matched_experimental_intervention"
+      ],
+      "analysis_event_accepted": false,
+      "source_warning": "Programme identity and role not established by a ChEMBL reference alone."
+    }
+  },
+  {
+    "candidate_pair_id": "EV-18057-7950bf8100a6",
+    "product": [
+      "N-801"
+    ],
+    "indication": "Multiple myeloma",
+    "split": "holdout",
+    "new_links": 1,
+    "selected_link": {
+      "candidate_pair_id": "EV-18057-7950bf8100a6",
+      "vendor_product_id": "18057",
+      "product": [
+        "N-801"
+      ],
+      "indication": "Multiple myeloma",
+      "split": "holdout",
+      "link": {
+        "arm_groups": [
+          {
+            "label": "ALT-801 0.04mg/kg",
+            "type": "EXPERIMENTAL"
+          },
+          {
+            "label": "ALT-801 0.06mg/kg",
+            "type": "EXPERIMENTAL"
+          }
+        ],
+        "chembl_drugind_id": 156073,
+        "conditions": [
+          "Relapsed or Refractory Multiple Myeloma"
+        ],
+        "efo_id": "EFO:0001378",
+        "enrollment": {
+          "count": 6,
+          "type": "ACTUAL"
+        },
+        "interventions": [
+          {
+            "armGroupLabels": [
+              "ALT-801 0.04mg/kg",
+              "ALT-801 0.06mg/kg"
+            ],
+            "name": "ALT-801",
+            "otherNames": [
+              "c264scTCR-IL2"
+            ],
+            "type": "BIOLOGICAL"
+          }
+        ],
+        "mesh_id": "D009101",
+        "nct_id": "NCT01670994",
+        "new_to_baseline_disease_links": true,
+        "parent_chembl_id": "CHEMBL5095142",
+        "phases": [
+          "PHASE1",
+          "PHASE2"
+        ],
+        "programme_event_accepted": false,
+        "registry_cached": true,
+        "source_file": "sources/structured_resolution_pilot/chembl/drug_indication/page_0058.json.gz",
+        "source_last_update": {
+          "date": "2024-06-18",
+          "type": "ACTUAL"
+        },
+        "source_pointer": "/drug_indications/736",
+        "sponsor": {
+          "class": "INDUSTRY",
+          "name": "Altor BioScience"
+        },
+        "start": {
+          "date": "2012-08-14",
+          "type": "ACTUAL"
+        },
+        "status": "TERMINATED",
+        "title": "QUILT-3.020: A Study of ALT-801 in Patients With Relapsed or Refractory Multiple Myeloma",
+        "why_stopped": "Patient population did not benefit from single agent treatment."
+      },
+      "specific_primary_name_matches": [
+        {
+          "name": "ALT-801",
+          "type": "BIOLOGICAL",
+          "armGroupLabels": [
+            "ALT-801 0.04mg/kg",
+            "ALT-801 0.06mg/kg"
+          ],
+          "arm_types": [
+            "EXPERIMENTAL"
+          ]
+        }
+      ],
+      "ingredient_primary_matches": [],
+      "secondary_synonym_matches": [],
+      "flags": [],
+      "analysis_event_accepted": false,
+      "source_warning": "Programme identity and role not established by a ChEMBL reference alone."
+    }
+  },
+  {
+    "candidate_pair_id": "EV-61663-a5e583e9217a",
+    "product": [
+      "CTP-692"
+    ],
+    "indication": "Schizophrenia",
+    "split": "development",
+    "new_links": 11,
+    "selected_link": {
+      "candidate_pair_id": "EV-61663-a5e583e9217a",
+      "vendor_product_id": "61663",
+      "product": [
+        "CTP-692"
+      ],
+      "indication": "Schizophrenia",
+      "split": "development",
+      "link": {
+        "arm_groups": [
+          {
+            "label": "D-serine 30 mg/kg",
+            "type": "EXPERIMENTAL"
+          },
+          {
+            "label": "D-serine 60 mg/kg",
+            "type": "EXPERIMENTAL"
+          },
+          {
+            "label": "D-serine 120 mg/kg",
+            "type": "EXPERIMENTAL"
+          }
+        ],
+        "chembl_drugind_id": 142453,
+        "conditions": [
+          "Schizophrenia"
+        ],
+        "efo_id": "MONDO:0005090",
+        "enrollment": {
+          "count": 55,
+          "type": "ACTUAL"
+        },
+        "interventions": [
+          {
+            "armGroupLabels": [
+              "D-serine 120 mg/kg",
+              "D-serine 30 mg/kg",
+              "D-serine 60 mg/kg"
+            ],
+            "name": "D-serine",
+            "type": "DRUG"
+          },
+          {
+            "armGroupLabels": [
+              "D-serine 30 mg/kg"
+            ],
+            "name": "D-serine",
+            "type": "DRUG"
+          },
+          {
+            "armGroupLabels": [
+              "D-serine 60 mg/kg"
+            ],
+            "name": "D-serine",
+            "type": "DRUG"
+          },
+          {
+            "armGroupLabels": [
+              "D-serine 120 mg/kg"
+            ],
+            "name": "D-serine",
+            "type": "DRUG"
+          }
+        ],
+        "mesh_id": "D012559",
+        "nct_id": "NCT00322023",
+        "new_to_baseline_disease_links": true,
+        "parent_chembl_id": "CHEMBL285123",
+        "phases": [
+          "PHASE2"
+        ],
+        "programme_event_accepted": false,
+        "registry_cached": true,
+        "source_file": "sources/structured_resolution_pilot/chembl/drug_indication/page_0045.json.gz",
+        "source_last_update": {
+          "date": "2020-10-05",
+          "type": "ACTUAL"
+        },
+        "source_pointer": "/drug_indications/896",
+        "sponsor": {
+          "class": "OTHER",
+          "name": "Nathan Kline Institute for Psychiatric Research"
+        },
+        "start": {
+          "date": "2006-03"
+        },
+        "status": "COMPLETED",
+        "title": "Safety and Effectiveness of D-serine in Schizophrenia",
+        "why_stopped": null
+      },
+      "specific_primary_name_matches": [],
+      "ingredient_primary_matches": [],
+      "secondary_synonym_matches": [],
+      "flags": [
+        "no_exact_product_or_code_in_primary_intervention_name",
+        "no_matched_experimental_intervention",
+        "nonindustry_or_unspecified_lead"
+      ],
+      "analysis_event_accepted": false,
+      "source_warning": "Programme identity and role not established by a ChEMBL reference alone."
+    }
+  },
+  {
+    "candidate_pair_id": "EV-8556-9323d911616a",
+    "product": [
+      "BI 695500"
+    ],
+    "indication": "Arthritis, rheumatoid",
+    "split": "development",
+    "new_links": 30,
+    "selected_link": {
+      "candidate_pair_id": "EV-8556-9323d911616a",
+      "vendor_product_id": "8556",
+      "product": [
+        "BI 695500"
+      ],
+      "indication": "Arthritis, rheumatoid",
+      "split": "development",
+      "link": {
+        "arm_groups": [
+          {
+            "label": "1",
+            "type": "EXPERIMENTAL"
+          }
+        ],
+        "chembl_drugind_id": 23812,
+        "conditions": [
+          "Rheumatoid Arthritis"
+        ],
+        "efo_id": "EFO:0000685",
+        "enrollment": {
+          "count": 15,
+          "type": "ACTUAL"
+        },
+        "interventions": [
+          {
+            "armGroupLabels": [
+              "1"
+            ],
+            "name": "rituximab [MabThera/Rituxan]",
+            "type": "DRUG"
+          },
+          {
+            "armGroupLabels": [
+              "1"
+            ],
+            "name": "methotrexate",
+            "type": "DRUG"
+          }
+        ],
+        "mesh_id": "D001172",
+        "nct_id": "NCT00934648",
+        "new_to_baseline_disease_links": true,
+        "parent_chembl_id": "CHEMBL1201576",
+        "phases": [
+          "PHASE4"
+        ],
+        "programme_event_accepted": false,
+        "registry_cached": true,
+        "source_file": "sources/structured_resolution_pilot/chembl/drug_indication/page_0000.json.gz",
+        "source_last_update": {
+          "date": "2014-06-10",
+          "type": "ESTIMATED"
+        },
+        "source_pointer": "/drug_indications/558",
+        "sponsor": {
+          "class": "INDUSTRY",
+          "name": "Hoffmann-La Roche"
+        },
+        "start": {
+          "date": "2007-10"
+        },
+        "status": "COMPLETED",
+        "title": "A Study of MabThera (Rituximab) in Patients With Rheumatoid Arthritis Who Have Had an Inadequate Response to Methotrexate",
+        "why_stopped": null
+      },
+      "specific_primary_name_matches": [],
+      "ingredient_primary_matches": [],
+      "secondary_synonym_matches": [],
+      "flags": [
+        "no_exact_product_or_code_in_primary_intervention_name",
+        "no_matched_experimental_intervention"
+      ],
+      "analysis_event_accepted": false,
+      "source_warning": "Programme identity and role not established by a ChEMBL reference alone."
+    }
+  },
+  {
+    "candidate_pair_id": "EV-34702-8166bb4f6cfc",
+    "product": [
+      "Loqtorzi"
+    ],
+    "indication": "Squamous cell carcinoma",
+    "split": "development",
+    "new_links": 4,
+    "selected_link": {
+      "candidate_pair_id": "EV-34702-8166bb4f6cfc",
+      "vendor_product_id": "34702",
+      "product": [
+        "Loqtorzi"
+      ],
+      "indication": "Squamous cell carcinoma",
+      "split": "development",
+      "link": {
+        "arm_groups": [
+          {
+            "label": "TPC treatment",
+            "type": "EXPERIMENTAL"
+          }
+        ],
+        "chembl_drugind_id": 129817,
+        "conditions": [
+          "Esophageal Squamous Cell Cancer"
+        ],
+        "efo_id": "EFO:0000707",
+        "enrollment": {
+          "count": 10,
+          "type": "ACTUAL"
+        },
+        "interventions": [
+          {
+            "armGroupLabels": [
+              "TPC treatment"
+            ],
+            "name": "Toripalimab",
+            "otherNames": [
+              "JS001",
+              "TAB001"
+            ],
+            "type": "DRUG"
+          },
+          {
+            "armGroupLabels": [
+              "TPC treatment"
+            ],
+            "name": "Paclitaxel",
+            "type": "DRUG"
+          },
+          {
+            "armGroupLabels": [
+              "TPC treatment"
+            ],
+            "name": "Cisplatin",
+            "type": "DRUG"
+          }
+        ],
+        "mesh_id": "D002294",
+        "nct_id": "NCT04804696",
+        "new_to_baseline_disease_links": true,
+        "parent_chembl_id": "CHEMBL4297843",
+        "phases": [
+          "PHASE2"
+        ],
+        "programme_event_accepted": false,
+        "registry_cached": true,
+        "source_file": "sources/structured_resolution_pilot/chembl/drug_indication/page_0037.json.gz",
+        "source_last_update": {
+          "date": "2025-02-21",
+          "type": "ACTUAL"
+        },
+        "source_pointer": "/drug_indications/654",
+        "sponsor": {
+          "class": "OTHER",
+          "name": "Peking University"
+        },
+        "start": {
+          "date": "2021-02-10",
+          "type": "ACTUAL"
+        },
+        "status": "TERMINATED",
+        "title": "Toripalimab with Paclitaxel and Cisplatin As Neoadjuvant Treatment for Esophageal Squamous Cell Carcinoma",
+        "why_stopped": "Several clinical trials had showed that anti-PD-1 agents combined with chemotherapy as neoadjuvant treatment could increase pCR rate in 2024. In order to protect the interest of patients, this trial was stopted."
+      },
+      "specific_primary_name_matches": [],
+      "ingredient_primary_matches": [
+        {
+          "name": "Toripalimab",
+          "type": "DRUG",
+          "armGroupLabels": [
+            "TPC treatment"
+          ],
+          "arm_types": [
+            "EXPERIMENTAL"
+          ]
+        }
+      ],
+      "secondary_synonym_matches": [
+        {
+          "name": "Toripalimab",
+          "type": "DRUG",
+          "armGroupLabels": [
+            "TPC treatment"
+          ],
+          "arm_types": [
+            "EXPERIMENTAL"
+          ]
+        }
+      ],
+      "flags": [
+        "no_exact_product_or_code_in_primary_intervention_name",
+        "nonindustry_or_unspecified_lead"
+      ],
+      "analysis_event_accepted": false,
+      "source_warning": "Programme identity and role not established by a ChEMBL reference alone."
+    }
+  },
+  {
+    "candidate_pair_id": "EV-1235-d83cf5e912a9",
+    "product": [
+      "Zyflo"
+    ],
+    "indication": "Asthma",
+    "split": "development",
+    "new_links": 2,
+    "selected_link": {
+      "candidate_pair_id": "EV-1235-d83cf5e912a9",
+      "vendor_product_id": "1235",
+      "product": [
+        "Zyflo"
+      ],
+      "indication": "Asthma",
+      "split": "development",
+      "link": {
+        "arm_groups": [
+          {
+            "label": "Zileuton extended release",
+            "type": "OTHER"
+          }
+        ],
+        "chembl_drugind_id": 139863,
+        "conditions": [
+          "Asthma"
+        ],
+        "efo_id": "MONDO:0004979",
+        "enrollment": {
+          "count": 25,
+          "type": "ACTUAL"
+        },
+        "interventions": [
+          {
+            "armGroupLabels": [
+              "Zileuton extended release"
+            ],
+            "name": "Zileuton extended release",
+            "type": "DRUG"
+          }
+        ],
+        "mesh_id": "D001249",
+        "nct_id": "NCT01805687",
+        "new_to_baseline_disease_links": true,
+        "parent_chembl_id": "CHEMBL93",
+        "phases": [
+          "PHASE4"
+        ],
+        "programme_event_accepted": false,
+        "registry_cached": true,
+        "source_file": "sources/structured_resolution_pilot/chembl/drug_indication/page_0043.json.gz",
+        "source_last_update": {
+          "date": "2014-09-03",
+          "type": "ESTIMATED"
+        },
+        "source_pointer": "/drug_indications/554",
+        "sponsor": {
+          "class": "INDUSTRY",
+          "name": "Cornerstone Therapeutics Inc."
+        },
+        "start": {
+          "date": "2013-03"
+        },
+        "status": "COMPLETED",
+        "title": "Single Dose Bronchodilatory Study in Asthma",
+        "why_stopped": null
+      },
+      "specific_primary_name_matches": [],
+      "ingredient_primary_matches": [],
+      "secondary_synonym_matches": [],
+      "flags": [
+        "no_exact_product_or_code_in_primary_intervention_name",
+        "no_matched_experimental_intervention"
+      ],
+      "analysis_event_accepted": false,
+      "source_warning": "Programme identity and role not established by a ChEMBL reference alone."
+    }
+  },
+  {
+    "candidate_pair_id": "EV-100861-d1a686d4a8d4",
+    "product": [
+      "Cilostazol"
+    ],
+    "indication": "Intermittent claudication",
+    "split": "holdout",
+    "new_links": 6,
+    "selected_link": {
+      "candidate_pair_id": "EV-100861-d1a686d4a8d4",
+      "vendor_product_id": "100861",
+      "product": [
+        "Cilostazol"
+      ],
+      "indication": "Intermittent claudication",
+      "split": "holdout",
+      "link": {
+        "arm_groups": [
+          {
+            "label": "low dose K-134",
+            "type": "EXPERIMENTAL"
+          },
+          {
+            "label": "mid dose K-134",
+            "type": "EXPERIMENTAL"
+          },
+          {
+            "label": "high dose K-134",
+            "type": "EXPERIMENTAL"
+          },
+          {
+            "label": "Comparator",
+            "type": "ACTIVE_COMPARATOR"
+          },
+          {
+            "label": "Placebo",
+            "type": "PLACEBO_COMPARATOR"
+          }
+        ],
+        "chembl_drugind_id": 22906,
+        "conditions": [
+          "Intermittent Claudication"
+        ],
+        "efo_id": "EFO:0003876",
+        "enrollment": {
+          "count": 387,
+          "type": "ACTUAL"
+        },
+        "interventions": [
+          {
+            "armGroupLabels": [
+              "high dose K-134",
+              "low dose K-134",
+              "mid dose K-134"
+            ],
+            "name": "K-134",
+            "type": "DRUG"
+          },
+          {
+            "armGroupLabels": [
+              "Comparator"
+            ],
+            "name": "Cilostazol 100 mg BID",
+            "type": "DRUG"
+          },
+          {
+            "armGroupLabels": [
+              "Placebo"
+            ],
+            "name": "Placebo",
+            "type": "DRUG"
+          }
+        ],
+        "mesh_id": "D007383",
+        "nct_id": "NCT00783081",
+        "new_to_baseline_disease_links": true,
+        "parent_chembl_id": "CHEMBL799",
+        "phases": [
+          "PHASE2"
+        ],
+        "programme_event_accepted": false,
+        "registry_cached": true,
+        "source_file": "sources/structured_resolution_pilot/chembl/drug_indication/page_0000.json.gz",
+        "source_last_update": {
+          "date": "2012-03-22",
+          "type": "ESTIMATED"
+        },
+        "source_pointer": "/drug_indications/169",
+        "sponsor": {
+          "class": "INDUSTRY",
+          "name": "Kowa Research Institute, Inc."
+        },
+        "start": {
+          "date": "2008-11"
+        },
+        "status": "COMPLETED",
+        "title": "Safety and Efficacy of K-134 for the Treatment of Intermittent Claudication",
+        "why_stopped": null
+      },
+      "specific_primary_name_matches": [],
+      "ingredient_primary_matches": [],
+      "secondary_synonym_matches": [],
+      "flags": [
+        "no_exact_product_or_code_in_primary_intervention_name",
+        "no_matched_experimental_intervention"
+      ],
+      "analysis_event_accepted": false,
+      "source_warning": "Programme identity and role not established by a ChEMBL reference alone."
+    }
+  },
+  {
+    "candidate_pair_id": "EV-26467-0ed2f08cbe7b",
+    "product": [
+      "Bioglicerol"
+    ],
+    "indication": "Constipation",
+    "split": "holdout",
+    "new_links": 2,
+    "selected_link": {
+      "candidate_pair_id": "EV-26467-0ed2f08cbe7b",
+      "vendor_product_id": "26467",
+      "product": [
+        "Bioglicerol"
+      ],
+      "indication": "Constipation",
+      "split": "holdout",
+      "link": {
+        "arm_groups": [
+          {
+            "label": "Docusate sodium and sorbitol rectal solution",
+            "type": "EXPERIMENTAL"
+          },
+          {
+            "label": "Glycerine",
+            "type": "ACTIVE_COMPARATOR"
+          }
+        ],
+        "chembl_drugind_id": 42460,
+        "conditions": [
+          "Constipation"
+        ],
+        "efo_id": "HP:0002019",
+        "enrollment": {
+          "count": 300,
+          "type": "ACTUAL"
+        },
+        "interventions": [
+          {
+            "armGroupLabels": [
+              "Glycerine"
+            ],
+            "name": "Glycerine",
+            "type": "DRUG"
+          },
+          {
+            "armGroupLabels": [
+              "Docusate sodium and sorbitol rectal solution"
+            ],
+            "name": "Docusate sodium and sorbitol rectal solution",
+            "type": "DRUG"
+          }
+        ],
+        "mesh_id": "D003248",
+        "nct_id": "NCT01474499",
+        "new_to_baseline_disease_links": true,
+        "parent_chembl_id": "CHEMBL692",
+        "phases": [
+          "PHASE3"
+        ],
+        "programme_event_accepted": false,
+        "registry_cached": true,
+        "source_file": "sources/structured_resolution_pilot/chembl/drug_indication/page_0003.json.gz",
+        "source_last_update": {
+          "date": "2012-09-25",
+          "type": "ESTIMATED"
+        },
+        "source_pointer": "/drug_indications/92",
+        "sponsor": {
+          "class": "INDUSTRY",
+          "name": "Ferring Pharmaceuticals"
+        },
+        "start": {
+          "date": "2011-09"
+        },
+        "status": "COMPLETED",
+        "title": "A Trial of Docusate Sodium and Sorbitol Rectal Solution for the in Patients With Constipation",
+        "why_stopped": null
+      },
+      "specific_primary_name_matches": [],
+      "ingredient_primary_matches": [],
+      "secondary_synonym_matches": [],
+      "flags": [
+        "no_exact_product_or_code_in_primary_intervention_name",
+        "no_matched_experimental_intervention"
+      ],
+      "analysis_event_accepted": false,
+      "source_warning": "Programme identity and role not established by a ChEMBL reference alone."
+    }
+  },
+  {
+    "candidate_pair_id": "EV-2419-c53654cfe630",
+    "product": [
+      "Xyzal"
+    ],
+    "indication": "Urticaria",
+    "split": "holdout",
+    "new_links": 2,
+    "selected_link": {
+      "candidate_pair_id": "EV-2419-c53654cfe630",
+      "vendor_product_id": "2419",
+      "product": [
+        "Xyzal"
+      ],
+      "indication": "Urticaria",
+      "split": "holdout",
+      "link": {
+        "arm_groups": [
+          {
+            "label": "1",
+            "type": "EXPERIMENTAL"
+          },
+          {
+            "label": "2",
+            "type": "ACTIVE_COMPARATOR"
+          },
+          {
+            "label": "3",
+            "type": "PLACEBO_COMPARATOR"
+          }
+        ],
+        "chembl_drugind_id": 50617,
+        "conditions": [
+          "Urticaria"
+        ],
+        "efo_id": "EFO:0005531",
+        "enrollment": {
+          "count": 522,
+          "type": "ACTUAL"
+        },
+        "interventions": [
+          {
+            "armGroupLabels": [
+              "1"
+            ],
+            "name": "Bilastine",
+            "type": "DRUG"
+          },
+          {
+            "armGroupLabels": [
+              "2"
+            ],
+            "name": "Levocetirizine",
+            "otherNames": [
+              "Xyzall"
+            ],
+            "type": "DRUG"
+          },
+          {
+            "armGroupLabels": [
+              "3"
+            ],
+            "name": "Placebo",
+            "type": "DRUG"
+          }
+        ],
+        "mesh_id": "D014581",
+        "nct_id": "NCT00421109",
+        "new_to_baseline_disease_links": true,
+        "parent_chembl_id": "CHEMBL1201191",
+        "phases": [
+          "PHASE3"
+        ],
+        "programme_event_accepted": false,
+        "registry_cached": true,
+        "source_file": "sources/structured_resolution_pilot/chembl/drug_indication/page_0006.json.gz",
+        "source_last_update": {
+          "date": "2012-04-05",
+          "type": "ESTIMATED"
+        },
+        "source_pointer": "/drug_indications/485",
+        "sponsor": {
+          "class": "INDUSTRY",
+          "name": "Faes Farma, S.A."
+        },
+        "start": {
+          "date": "2006-07"
+        },
+        "status": "COMPLETED",
+        "title": "Efficacy Study for the Symptomatic Treatment of Chronic Idiopathic Urticaria",
+        "why_stopped": null
+      },
+      "specific_primary_name_matches": [],
+      "ingredient_primary_matches": [],
+      "secondary_synonym_matches": [],
+      "flags": [
+        "no_exact_product_or_code_in_primary_intervention_name",
+        "no_matched_experimental_intervention"
+      ],
+      "analysis_event_accepted": false,
+      "source_warning": "Programme identity and role not established by a ChEMBL reference alone."
+    }
+  },
+  {
+    "candidate_pair_id": "EV-58724-16d3cbebfbbe",
+    "product": [
+      "Lamisil At"
+    ],
+    "indication": "Onychomycosis",
+    "split": "development",
+    "new_links": 7,
+    "selected_link": {
+      "candidate_pair_id": "EV-58724-16d3cbebfbbe",
+      "vendor_product_id": "58724",
+      "product": [
+        "Lamisil At"
+      ],
+      "indication": "Onychomycosis",
+      "split": "development",
+      "link": {
+        "arm_groups": [
+          {
+            "label": "Group 1",
+            "type": "EXPERIMENTAL"
+          },
+          {
+            "label": "Group 2",
+            "type": "EXPERIMENTAL"
+          },
+          {
+            "label": "Group 3",
+            "type": "ACTIVE_COMPARATOR"
+          },
+          {
+            "label": "Group 4",
+            "type": "ACTIVE_COMPARATOR"
+          }
+        ],
+        "chembl_drugind_id": 151560,
+        "conditions": [
+          "Onychomycosis/Onycholysis and Tinea Pedis"
+        ],
+        "efo_id": "MONDO:0001628",
+        "enrollment": {
+          "count": 56,
+          "type": "ACTUAL"
+        },
+        "interventions": [
+          {
+            "armGroupLabels": [
+              "Group 1"
+            ],
+            "name": "Placebo",
+            "type": "DRUG"
+          },
+          {
+            "armGroupLabels": [
+              "Group 2"
+            ],
+            "name": "Terbinafine Hydrochloride",
+            "type": "DRUG"
+          },
+          {
+            "armGroupLabels": [
+              "Group 3"
+            ],
+            "name": "Terbinafine Hydrochloride",
+            "otherNames": [
+              "Lamisil® Cream, 1%"
+            ],
+            "type": "DRUG"
+          },
+          {
+            "armGroupLabels": [
+              "Group 4"
+            ],
+            "name": "Terbinafine",
+            "otherNames": [
+              "Lamisil, 250mg tablet"
+            ],
+            "type": "DRUG"
+          }
+        ],
+        "mesh_id": "D014009",
+        "nct_id": "NCT00691184",
+        "new_to_baseline_disease_links": true,
+        "parent_chembl_id": "CHEMBL822",
+        "phases": [
+          "PHASE1"
+        ],
+        "programme_event_accepted": false,
+        "registry_cached": true,
+        "source_file": "sources/structured_resolution_pilot/chembl/drug_indication/page_0054.json.gz",
+        "source_last_update": {
+          "date": "2008-06-05",
+          "type": "ESTIMATED"
+        },
+        "source_pointer": "/drug_indications/259",
+        "sponsor": {
+          "class": "INDUSTRY",
+          "name": "NexMed (U.S.A.), Inc. (subsidiary of Apricus Biosciences, Inc.)"
+        },
+        "start": {
+          "date": "2005-02"
+        },
+        "status": "COMPLETED",
+        "title": "Safety and Pharmacokinetics of Terbinafine Hydrogen Chloride (HCl) Nail Lacquer in Patients With Onychomycosis",
+        "why_stopped": null
+      },
+      "specific_primary_name_matches": [],
+      "ingredient_primary_matches": [
+        {
+          "name": "Terbinafine Hydrochloride",
+          "type": "DRUG",
+          "armGroupLabels": [
+            "Group 2"
+          ],
+          "arm_types": [
+            "EXPERIMENTAL"
+          ]
+        },
+        {
+          "name": "Terbinafine Hydrochloride",
+          "type": "DRUG",
+          "armGroupLabels": [
+            "Group 3"
+          ],
+          "arm_types": [
+            "ACTIVE_COMPARATOR"
+          ]
+        }
+      ],
+      "secondary_synonym_matches": [],
+      "flags": [
+        "no_exact_product_or_code_in_primary_intervention_name"
+      ],
+      "analysis_event_accepted": false,
+      "source_warning": "Programme identity and role not established by a ChEMBL reference alone."
+    }
+  },
+  {
+    "candidate_pair_id": "EV-57852-7950bf8100a6",
+    "product": [
+      "Tecvayli"
+    ],
+    "indication": "Multiple myeloma",
+    "split": "development",
+    "new_links": 4,
+    "selected_link": {
+      "candidate_pair_id": "EV-57852-7950bf8100a6",
+      "vendor_product_id": "57852",
+      "product": [
+        "Tecvayli"
+      ],
+      "indication": "Multiple myeloma",
+      "split": "development",
+      "link": {
+        "arm_groups": [
+          {
+            "label": "Part 1: Dose Escalation",
+            "type": "EXPERIMENTAL"
+          },
+          {
+            "label": "Part 2: Dose Expansion",
+            "type": "EXPERIMENTAL"
+          }
+        ],
+        "chembl_drugind_id": 126669,
+        "conditions": [
+          "Relapsed/ Refractory Multiple Myeloma"
+        ],
+        "efo_id": "EFO:0001378",
+        "enrollment": {
+          "count": 74,
+          "type": "ACTUAL"
+        },
+        "interventions": [
+          {
+            "armGroupLabels": [
+              "Part 1: Dose Escalation",
+              "Part 2: Dose Expansion"
+            ],
+            "name": "Talquetamab",
+            "type": "DRUG"
+          },
+          {
+            "armGroupLabels": [
+              "Part 1: Dose Escalation",
+              "Part 2: Dose Expansion"
+            ],
+            "name": "Teclistamab",
+            "type": "DRUG"
+          },
+          {
+            "armGroupLabels": [
+              "Part 1: Dose Escalation",
+              "Part 2: Dose Expansion"
+            ],
+            "name": "PD-1 Inhibitor",
+            "type": "DRUG"
+          }
+        ],
+        "mesh_id": "D009101",
+        "nct_id": "NCT05338775",
+        "new_to_baseline_disease_links": true,
+        "parent_chembl_id": "CHEMBL4594505",
+        "phases": [
+          "PHASE1"
+        ],
+        "programme_event_accepted": false,
+        "registry_cached": true,
+        "source_file": "sources/structured_resolution_pilot/chembl/drug_indication/page_0035.json.gz",
+        "source_last_update": {
+          "date": "2026-11-03",
+          "type": "ACTUAL"
+        },
+        "source_pointer": "/drug_indications/57",
+        "sponsor": {
+          "class": "INDUSTRY",
+          "name": "Janssen Research & Development, LLC"
+        },
+        "start": {
+          "date": "2022-05-25",
+          "type": "ACTUAL"
+        },
+        "status": "ACTIVE_NOT_RECRUITING",
+        "title": "A Study of Talquetamab and Teclistamab Each in Combination With a Programmed Cell Death Receptor-1 (PD-1) Inhibitor for the Treatment of Participants With Relapsed or Refractory Multiple Myeloma",
+        "why_stopped": null
+      },
+      "specific_primary_name_matches": [],
+      "ingredient_primary_matches": [
+        {
+          "name": "Teclistamab",
+          "type": "DRUG",
+          "armGroupLabels": [
+            "Part 1: Dose Escalation",
+            "Part 2: Dose Expansion"
+          ],
+          "arm_types": [
+            "EXPERIMENTAL"
+          ]
+        }
+      ],
+      "secondary_synonym_matches": [],
+      "flags": [
+        "no_exact_product_or_code_in_primary_intervention_name"
+      ],
+      "analysis_event_accepted": false,
+      "source_warning": "Programme identity and role not established by a ChEMBL reference alone."
+    }
+  },
+  {
+    "candidate_pair_id": "EV-1961-bca87fb970a7",
+    "product": [
+      "Afrezza"
+    ],
+    "indication": "Diabetes, type 1",
+    "split": "development",
+    "new_links": 100,
+    "selected_link": {
+      "candidate_pair_id": "EV-1961-bca87fb970a7",
+      "vendor_product_id": "1961",
+      "product": [
+        "Afrezza"
+      ],
+      "indication": "Diabetes, type 1",
+      "split": "development",
+      "link": {
+        "arm_groups": [
+          {
+            "label": "Insulin Lispro Protamine Suspension",
+            "type": "EXPERIMENTAL"
+          },
+          {
+            "label": "Detemir",
+            "type": "ACTIVE_COMPARATOR"
+          }
+        ],
+        "chembl_drugind_id": 140232,
+        "conditions": [
+          "Diabetes Mellitus, Type 1"
+        ],
+        "efo_id": "MONDO:0005147",
+        "enrollment": {
+          "count": 387,
+          "type": "ACTUAL"
+        },
+        "interventions": [
+          {
+            "armGroupLabels": [
+              "Insulin Lispro Protamine Suspension"
+            ],
+            "name": "Insulin Lispro Protamine Suspension",
+            "otherNames": [
+              "ILPS",
+              "NPL",
+              "Humalog",
+              "LY275585"
+            ],
+            "type": "DRUG"
+          },
+          {
+            "armGroupLabels": [
+              "Detemir"
+            ],
+            "name": "Insulin Levemir",
+            "type": "DRUG"
+          }
+        ],
+        "mesh_id": "D003922",
+        "nct_id": "NCT00487240",
+        "new_to_baseline_disease_links": true,
+        "parent_chembl_id": "CHEMBL1201631",
+        "phases": [
+          "PHASE3"
+        ],
+        "programme_event_accepted": false,
+        "registry_cached": true,
+        "source_file": "sources/structured_resolution_pilot/chembl/drug_indication/page_0043.json.gz",
+        "source_last_update": {
+          "date": "2010-11-04",
+          "type": "ESTIMATED"
+        },
+        "source_pointer": "/drug_indications/865",
+        "sponsor": {
+          "class": "INDUSTRY",
+          "name": "Eli Lilly and Company"
+        },
+        "start": {
+          "date": "2007-06"
+        },
+        "status": "COMPLETED",
+        "title": "Comparison of Two Basal Insulin Therapies for Patients With Type 1 Diabetes",
+        "why_stopped": null
+      },
+      "specific_primary_name_matches": [],
+      "ingredient_primary_matches": [],
+      "secondary_synonym_matches": [],
+      "flags": [
+        "no_exact_product_or_code_in_primary_intervention_name",
+        "no_matched_experimental_intervention"
+      ],
+      "analysis_event_accepted": false,
+      "source_warning": "Programme identity and role not established by a ChEMBL reference alone."
+    }
+  },
+  {
+    "candidate_pair_id": "EV-100494-2e6b6359ad95",
+    "product": [
+      "Edaravone"
+    ],
+    "indication": "Amyotrophic lateral sclerosis (ALS)",
+    "split": "development",
+    "new_links": 4,
+    "selected_link": {
+      "candidate_pair_id": "EV-100494-2e6b6359ad95",
+      "vendor_product_id": "100494",
+      "product": [
+        "Edaravone"
+      ],
+      "indication": "Amyotrophic lateral sclerosis (ALS)",
+      "split": "development",
+      "link": {
+        "arm_groups": [
+          {
+            "label": "MT-1186 orally",
+            "type": "EXPERIMENTAL"
+          }
+        ],
+        "chembl_drugind_id": 138364,
+        "conditions": [
+          "ALS"
+        ],
+        "efo_id": "MONDO:0004976",
+        "enrollment": {
+          "count": 15,
+          "type": "ACTUAL"
+        },
+        "interventions": [
+          {
+            "armGroupLabels": [
+              "MT-1186 orally"
+            ],
+            "name": "MT-1186",
+            "otherNames": [
+              "Edaravone"
+            ],
+            "type": "DRUG"
+          }
+        ],
+        "mesh_id": "D000690",
+        "nct_id": "NCT05568615",
+        "new_to_baseline_disease_links": true,
+        "parent_chembl_id": "CHEMBL290916",
+        "phases": [
+          "PHASE3"
+        ],
+        "programme_event_accepted": false,
+        "registry_cached": true,
+        "source_file": "sources/structured_resolution_pilot/chembl/drug_indication/page_0042.json.gz",
+        "source_last_update": {
+          "date": "2026-07-21",
+          "type": "ACTUAL"
+        },
+        "source_pointer": "/drug_indications/188",
+        "sponsor": {
+          "class": "INDUSTRY",
+          "name": "Shionogi"
+        },
+        "start": {
+          "date": "2022-10-26",
+          "type": "ACTUAL"
+        },
+        "status": "COMPLETED",
+        "title": "Extension Study Following the Studies MT-1186-A03 or A04 to Evaluate the Safety of Oral Edaravone in Subjects With ALS",
+        "why_stopped": null
+      },
+      "specific_primary_name_matches": [
+        {
+          "name": "MT-1186",
+          "type": "DRUG",
+          "armGroupLabels": [
+            "MT-1186 orally"
+          ],
+          "arm_types": [
+            "EXPERIMENTAL"
+          ]
+        }
+      ],
+      "ingredient_primary_matches": [],
+      "secondary_synonym_matches": [
+        {
+          "name": "MT-1186",
+          "type": "DRUG",
+          "armGroupLabels": [
+            "MT-1186 orally"
+          ],
+          "arm_types": [
+            "EXPERIMENTAL"
+          ]
+        }
+      ],
+      "flags": [],
+      "analysis_event_accepted": false,
+      "source_warning": "Programme identity and role not established by a ChEMBL reference alone."
+    }
+  },
+  {
+    "candidate_pair_id": "EV-1433455-06cf81d09f22",
+    "product": [
+      "BendaReady"
+    ],
+    "indication": "Non-Hodgkin lymphoma (NHL)",
+    "split": "holdout",
+    "new_links": 25,
+    "selected_link": {
+      "candidate_pair_id": "EV-1433455-06cf81d09f22",
+      "vendor_product_id": "1433455",
+      "product": [
+        "BendaReady"
+      ],
+      "indication": "Non-Hodgkin lymphoma (NHL)",
+      "split": "holdout",
+      "link": {
+        "arm_groups": [
+          {
+            "label": "Rituximab+Chemotherapy",
+            "type": "ACTIVE_COMPARATOR"
+          },
+          {
+            "label": "Obinutuzumab+Chemotherapy",
+            "type": "EXPERIMENTAL"
+          }
+        ],
+        "chembl_drugind_id": 46123,
+        "conditions": [
+          "Non-Hodgkin's Lymphoma"
+        ],
+        "efo_id": "EFO:0005952",
+        "enrollment": {
+          "count": 1401,
+          "type": "ACTUAL"
+        },
+        "interventions": [
+          {
+            "armGroupLabels": [
+              "Obinutuzumab+Chemotherapy"
+            ],
+            "name": "Obinutuzumab",
+            "otherNames": [
+              "GA101; RO5072759"
+            ],
+            "type": "DRUG"
+          },
+          {
+            "armGroupLabels": [
+              "Obinutuzumab+Chemotherapy",
+              "Rituximab+Chemotherapy"
+            ],
+            "name": "Cyclophosphamide",
+            "type": "DRUG"
+          },
+          {
+            "armGroupLabels": [
+              "Obinutuzumab+Chemotherapy",
+              "Rituximab+Chemotherapy"
+            ],
+            "name": "Doxorubicin",
+            "type": "DRUG"
+          },
+          {
+            "armGroupLabels": [
+              "Obinutuzumab+Chemotherapy",
+              "Rituximab+Chemotherapy"
+            ],
+            "name": "Vincristine",
+            "type": "DRUG"
+          },
+          {
+            "armGroupLabels": [
+              "Obinutuzumab+Chemotherapy",
+              "Rituximab+Chemotherapy"
+            ],
+            "name": "Prednisone",
+            "type": "DRUG"
+          },
+          {
+            "armGroupLabels": [
+              "Obinutuzumab+Chemotherapy",
+              "Rituximab+Chemotherapy"
+            ],
+            "name": "Bendamustine",
+            "type": "DRUG"
+          },
+          {
+            "armGroupLabels": [
+              "Rituximab+Chemotherapy"
+            ],
+            "name": "Rituximab",
+            "otherNames": [
+              "MabThera/Rituxan"
+            ],
+            "type": "DRUG"
+          }
+        ],
+        "mesh_id": "D008228",
+        "nct_id": "NCT01332968",
+        "new_to_baseline_disease_links": true,
+        "parent_chembl_id": "CHEMBL487253",
+        "phases": [
+          "PHASE3"
+        ],
+        "programme_event_accepted": false,
+        "registry_cached": true,
+        "source_file": "sources/structured_resolution_pilot/chembl/drug_indication/page_0004.json.gz",
+        "source_last_update": {
+          "date": "2022-08-11",
+          "type": "ACTUAL"
+        },
+        "source_pointer": "/drug_indications/678",
+        "sponsor": {
+          "class": "INDUSTRY",
+          "name": "Hoffmann-La Roche"
+        },
+        "start": {
+          "date": "2011-07-06",
+          "type": "ACTUAL"
+        },
+        "status": "COMPLETED",
+        "title": "A Study of Obinutuzumab (RO5072759) Plus Chemotherapy in Comparison With Rituximab Plus Chemotherapy Followed by Obinutuzumab or Rituximab Maintenance in Patients With Untreated Advanced Indolent Non-Hodgkin's Lymphoma (GALLIUM)",
+        "why_stopped": null
+      },
+      "specific_primary_name_matches": [],
+      "ingredient_primary_matches": [],
+      "secondary_synonym_matches": [],
+      "flags": [
+        "no_exact_product_or_code_in_primary_intervention_name",
+        "no_matched_experimental_intervention"
+      ],
+      "analysis_event_accepted": false,
+      "source_warning": "Programme identity and role not established by a ChEMBL reference alone."
+    }
+  },
+  {
+    "candidate_pair_id": "EV-916-77b9dce0f14e",
+    "product": [
+      "Zejula"
+    ],
+    "indication": "Ovarian cancer",
+    "split": "holdout",
+    "new_links": 10,
+    "selected_link": {
+      "candidate_pair_id": "EV-916-77b9dce0f14e",
+      "vendor_product_id": "916",
+      "product": [
+        "Zejula"
+      ],
+      "indication": "Ovarian cancer",
+      "split": "holdout",
+      "link": {
+        "arm_groups": [
+          {
+            "label": "ZL-2306 (Nirapairb)",
+            "type": "EXPERIMENTAL"
+          },
+          {
+            "label": "Placebo",
+            "type": "PLACEBO_COMPARATOR"
+          }
+        ],
+        "chembl_drugind_id": 116812,
+        "conditions": [
+          "Ovarian Cancer"
+        ],
+        "efo_id": "MONDO:0008170",
+        "enrollment": {
+          "count": 384,
+          "type": "ACTUAL"
+        },
+        "interventions": [
+          {
+            "armGroupLabels": [
+              "ZL-2306 (Nirapairb)"
+            ],
+            "name": "ZL-2306 (Nirapairb)",
+            "type": "DRUG"
+          },
+          {
+            "armGroupLabels": [
+              "Placebo"
+            ],
+            "name": "Placebo Comparator",
+            "type": "DRUG"
+          }
+        ],
+        "mesh_id": "D010051",
+        "nct_id": "NCT03709316",
+        "new_to_baseline_disease_links": true,
+        "parent_chembl_id": "CHEMBL1094636",
+        "phases": [
+          "PHASE3"
+        ],
+        "programme_event_accepted": false,
+        "registry_cached": true,
+        "source_file": "sources/structured_resolution_pilot/chembl/drug_indication/page_0026.json.gz",
+        "source_last_update": {
+          "date": "2021-06-02",
+          "type": "ACTUAL"
+        },
+        "source_pointer": "/drug_indications/311",
+        "sponsor": {
+          "class": "INDUSTRY",
+          "name": "Zai Lab (Shanghai) Co., Ltd."
+        },
+        "start": {
+          "date": "2018-06-30",
+          "type": "ACTUAL"
+        },
+        "status": "UNKNOWN",
+        "title": "A Study of ZL-2306 (Niraparib) as Maintenance Treatment Following First-line Chemotherapy in Patients With Advanced Ovarian Cancer",
+        "why_stopped": null
+      },
+      "specific_primary_name_matches": [],
+      "ingredient_primary_matches": [],
+      "secondary_synonym_matches": [],
+      "flags": [
+        "no_exact_product_or_code_in_primary_intervention_name",
+        "no_matched_experimental_intervention"
+      ],
+      "analysis_event_accepted": false,
+      "source_warning": "Programme identity and role not established by a ChEMBL reference alone."
+    }
+  },
+  {
+    "candidate_pair_id": "EV-27063-51fb019d7178",
+    "product": [
+      "Predial"
+    ],
+    "indication": "Diabetes, type 2",
+    "split": "holdout",
+    "new_links": 104,
+    "selected_link": {
+      "candidate_pair_id": "EV-27063-51fb019d7178",
+      "vendor_product_id": "27063",
+      "product": [
+        "Predial"
+      ],
+      "indication": "Diabetes, type 2",
+      "split": "holdout",
+      "link": {
+        "arm_groups": [
+          {
+            "label": "1",
+            "type": "EXPERIMENTAL"
+          },
+          {
+            "label": "2",
+            "type": "ACTIVE_COMPARATOR"
+          }
+        ],
+        "chembl_drugind_id": 138658,
+        "conditions": [
+          "Type 2 Diabetes"
+        ],
+        "efo_id": "MONDO:0005148",
+        "enrollment": {
+          "count": 1217,
+          "type": "ACTUAL"
+        },
+        "interventions": [
+          {
+            "armGroupLabels": [
+              "1"
+            ],
+            "name": "dapagliflozin",
+            "type": "DRUG"
+          },
+          {
+            "armGroupLabels": [
+              "2"
+            ],
+            "name": "glipizide",
+            "otherNames": [
+              "Glucotrol"
+            ],
+            "type": "DRUG"
+          },
+          {
+            "armGroupLabels": [
+              "1",
+              "2"
+            ],
+            "name": "metformin hydrochloride",
+            "otherNames": [
+              "Glucophage"
+            ],
+            "type": "DRUG"
+          }
+        ],
+        "mesh_id": "D003924",
+        "nct_id": "NCT00660907",
+        "new_to_baseline_disease_links": true,
+        "parent_chembl_id": "CHEMBL1431",
+        "phases": [
+          "PHASE3"
+        ],
+        "programme_event_accepted": false,
+        "registry_cached": true,
+        "source_file": "sources/structured_resolution_pilot/chembl/drug_indication/page_0042.json.gz",
+        "source_last_update": {
+          "date": "2015-03-30",
+          "type": "ESTIMATED"
+        },
+        "source_pointer": "/drug_indications/444",
+        "sponsor": {
+          "class": "INDUSTRY",
+          "name": "AstraZeneca"
+        },
+        "start": {
+          "date": "2008-03"
+        },
+        "status": "COMPLETED",
+        "title": "Efficacy and Safety of Dapagliflozin in Combination With Metformin in Type 2 Diabetes Patients",
+        "why_stopped": null
+      },
+      "specific_primary_name_matches": [],
+      "ingredient_primary_matches": [
+        {
+          "name": "metformin hydrochloride",
+          "type": "DRUG",
+          "armGroupLabels": [
+            "1",
+            "2"
+          ],
+          "arm_types": [
+            "ACTIVE_COMPARATOR",
+            "EXPERIMENTAL"
+          ]
+        }
+      ],
+      "secondary_synonym_matches": [],
+      "flags": [
+        "no_exact_product_or_code_in_primary_intervention_name"
+      ],
+      "analysis_event_accepted": false,
+      "source_warning": "Programme identity and role not established by a ChEMBL reference alone."
+    }
+  },
+  {
+    "candidate_pair_id": "EV-16420-fbc82faaff50",
+    "product": [
+      "Docecal"
+    ],
+    "indication": "Non-small cell lung cancer (NSCLC)",
+    "split": "development",
+    "new_links": 125,
+    "selected_link": {
+      "candidate_pair_id": "EV-16420-fbc82faaff50",
+      "vendor_product_id": "16420",
+      "product": [
+        "Docecal"
+      ],
+      "indication": "Non-small cell lung cancer (NSCLC)",
+      "split": "development",
+      "link": {
+        "arm_groups": [
+          {
+            "label": "Itacitinib plus docetaxel",
+            "type": "EXPERIMENTAL"
+          }
+        ],
+        "chembl_drugind_id": 23052,
+        "conditions": [
+          "NSCLC (Non-small Cell Lung Carcinoma)"
+        ],
+        "efo_id": "EFO:0003060",
+        "enrollment": {
+          "count": 9,
+          "type": "ACTUAL"
+        },
+        "interventions": [
+          {
+            "armGroupLabels": [
+              "Itacitinib plus docetaxel"
+            ],
+            "name": "Itacitinib",
+            "otherNames": [
+              "INCB039110"
+            ],
+            "type": "DRUG"
+          },
+          {
+            "armGroupLabels": [
+              "Itacitinib plus docetaxel"
+            ],
+            "name": "docetaxel",
+            "type": "DRUG"
+          }
+        ],
+        "mesh_id": "D002289",
+        "nct_id": "NCT02257619",
+        "new_to_baseline_disease_links": true,
+        "parent_chembl_id": "CHEMBL92",
+        "phases": [
+          "PHASE2"
+        ],
+        "programme_event_accepted": false,
+        "registry_cached": true,
+        "source_file": "sources/structured_resolution_pilot/chembl/drug_indication/page_0000.json.gz",
+        "source_last_update": {
+          "date": "2026-04-21",
+          "type": "ACTUAL"
+        },
+        "source_pointer": "/drug_indications/239",
+        "sponsor": {
+          "class": "INDUSTRY",
+          "name": "Incyte Corporation"
+        },
+        "start": {
+          "date": "2014-09-24",
+          "type": "ACTUAL"
+        },
+        "status": "TERMINATED",
+        "title": "Study of Itacitinib in Combination With Docetaxel in Subjects With Non-Small Cell Lung Cancer",
+        "why_stopped": "Sponsor decision to not initiate part 2 due to slow enrollment and competing trials."
+      },
+      "specific_primary_name_matches": [],
+      "ingredient_primary_matches": [
+        {
+          "name": "docetaxel",
+          "type": "DRUG",
+          "armGroupLabels": [
+            "Itacitinib plus docetaxel"
+          ],
+          "arm_types": [
+            "EXPERIMENTAL"
+          ]
+        }
+      ],
+      "secondary_synonym_matches": [],
+      "flags": [
+        "no_exact_product_or_code_in_primary_intervention_name"
+      ],
+      "analysis_event_accepted": false,
+      "source_warning": "Programme identity and role not established by a ChEMBL reference alone."
+    }
+  },
+  {
+    "candidate_pair_id": "EV-61158-2a8452dd6878",
+    "product": [
+      "Nanotecan"
+    ],
+    "indication": "Breast cancer",
+    "split": "development",
+    "new_links": 10,
+    "selected_link": {
+      "candidate_pair_id": "EV-61158-2a8452dd6878",
+      "vendor_product_id": "61158",
+      "product": [
+        "Nanotecan"
+      ],
+      "indication": "Breast cancer",
+      "split": "development",
+      "link": {
+        "arm_groups": [
+          {
+            "label": "Dose escalation (part 1)",
+            "type": "EXPERIMENTAL"
+          },
+          {
+            "label": "Dose expansion (part 2)",
+            "type": "EXPERIMENTAL"
+          }
+        ],
+        "chembl_drugind_id": 123425,
+        "conditions": [
+          "Advanced Breast Cancer"
+        ],
+        "efo_id": "MONDO:0007254",
+        "enrollment": {
+          "count": 119,
+          "type": "ACTUAL"
+        },
+        "interventions": [
+          {
+            "armGroupLabels": [
+              "Dose escalation (part 1)",
+              "Dose expansion (part 2)"
+            ],
+            "name": "Irinotecan Liposome Injection",
+            "type": "DRUG"
+          }
+        ],
+        "mesh_id": "D001943",
+        "nct_id": "NCT04728035",
+        "new_to_baseline_disease_links": true,
+        "parent_chembl_id": "CHEMBL481",
+        "phases": [
+          "PHASE1"
+        ],
+        "programme_event_accepted": false,
+        "registry_cached": true,
+        "source_file": "sources/structured_resolution_pilot/chembl/drug_indication/page_0032.json.gz",
+        "source_last_update": {
+          "date": "2024-07-26",
+          "type": "ACTUAL"
+        },
+        "source_pointer": "/drug_indications/266",
+        "sponsor": {
+          "class": "INDUSTRY",
+          "name": "CSPC Ouyi Pharmaceutical Co., Ltd."
+        },
+        "start": {
+          "date": "2021-05-31",
+          "type": "ACTUAL"
+        },
+        "status": "COMPLETED",
+        "title": "Study of Irinotecan Liposome Injection in Patients With Advanced Breast Cance",
+        "why_stopped": null
+      },
+      "specific_primary_name_matches": [],
+      "ingredient_primary_matches": [],
+      "secondary_synonym_matches": [],
+      "flags": [
+        "no_exact_product_or_code_in_primary_intervention_name",
+        "no_matched_experimental_intervention"
+      ],
+      "analysis_event_accepted": false,
+      "source_warning": "Programme identity and role not established by a ChEMBL reference alone."
+    }
+  },
+  {
+    "candidate_pair_id": "EV-1343930-2a8452dd6878",
+    "product": [
+      "Accum-Kadcyla"
+    ],
+    "indication": "Breast cancer",
+    "split": "development",
+    "new_links": 62,
+    "selected_link": {
+      "candidate_pair_id": "EV-1343930-2a8452dd6878",
+      "vendor_product_id": "1343930",
+      "product": [
+        "Accum-Kadcyla"
+      ],
+      "indication": "Breast cancer",
+      "split": "development",
+      "link": {
+        "arm_groups": [
+          {
+            "label": "Trastuzumab emtansine 3.6 mg/kg",
+            "type": "EXPERIMENTAL"
+          }
+        ],
+        "chembl_drugind_id": 122511,
+        "conditions": [
+          "Metastatic Breast Cancer"
+        ],
+        "efo_id": "MONDO:0007254",
+        "enrollment": {
+          "count": 112,
+          "type": "ACTUAL"
+        },
+        "interventions": [
+          {
+            "armGroupLabels": [
+              "Trastuzumab emtansine 3.6 mg/kg"
+            ],
+            "name": "Trastuzumab emtansine [Kadcyla]",
+            "otherNames": [
+              "trastuzumab-DM1",
+              "trastuzumab-MCC-DM1",
+              "T-DM1"
+            ],
+            "type": "DRUG"
+          }
+        ],
+        "mesh_id": "D001943",
+        "nct_id": "NCT00509769",
+        "new_to_baseline_disease_links": true,
+        "parent_chembl_id": "CHEMBL1743082",
+        "phases": [
+          "PHASE2"
+        ],
+        "programme_event_accepted": false,
+        "registry_cached": true,
+        "source_file": "sources/structured_resolution_pilot/chembl/drug_indication/page_0031.json.gz",
+        "source_last_update": {
+          "date": "2013-04-02",
+          "type": "ESTIMATED"
+        },
+        "source_pointer": "/drug_indications/456",
+        "sponsor": {
+          "class": "INDUSTRY",
+          "name": "Genentech, Inc."
+        },
+        "start": {
+          "date": "2007-07"
+        },
+        "status": "COMPLETED",
+        "title": "A Study of Trastuzumab Emtansine (Trastuzumab-MCC-DM1) Administered Intravenously to Patients With Human Epidermal Growth Factor Receptor 2 (HER2)-Positive Metastatic Breast Cancer",
+        "why_stopped": null
+      },
+      "specific_primary_name_matches": [],
+      "ingredient_primary_matches": [],
+      "secondary_synonym_matches": [],
+      "flags": [
+        "no_exact_product_or_code_in_primary_intervention_name",
+        "no_matched_experimental_intervention"
+      ],
+      "analysis_event_accepted": false,
+      "source_warning": "Programme identity and role not established by a ChEMBL reference alone."
+    }
+  },
+  {
+    "candidate_pair_id": "EV-35472-06cf81d09f22",
+    "product": [
+      "Rituximab (MYCNX)"
+    ],
+    "indication": "Non-Hodgkin lymphoma (NHL)",
+    "split": "holdout",
+    "new_links": 95,
+    "selected_link": {
+      "candidate_pair_id": "EV-35472-06cf81d09f22",
+      "vendor_product_id": "35472",
+      "product": [
+        "Rituximab (MYCNX)"
+      ],
+      "indication": "Non-Hodgkin lymphoma (NHL)",
+      "split": "holdout",
+      "link": {
+        "arm_groups": [
+          {
+            "label": "Part 1: Ibrutinib",
+            "type": "EXPERIMENTAL"
+          },
+          {
+            "label": "Part 2: Ibrutinib",
+            "type": "EXPERIMENTAL"
+          }
+        ],
+        "chembl_drugind_id": 23811,
+        "conditions": [
+          "Lymphoma, Non-Hodgkin"
+        ],
+        "efo_id": "EFO:0005952",
+        "enrollment": {
+          "count": 72,
+          "type": "ACTUAL"
+        },
+        "interventions": [
+          {
+            "armGroupLabels": [
+              "Part 1: Ibrutinib",
+              "Part 2: Ibrutinib"
+            ],
+            "name": "Ibrutinib",
+            "type": "DRUG"
+          },
+          {
+            "armGroupLabels": [
+              "Part 1: Ibrutinib",
+              "Part 2: Ibrutinib"
+            ],
+            "name": "Rituximab",
+            "type": "DRUG"
+          },
+          {
+            "armGroupLabels": [
+              "Part 1: Ibrutinib",
+              "Part 2: Ibrutinib"
+            ],
+            "name": "Ifosfamide",
+            "type": "DRUG"
+          },
+          {
+            "armGroupLabels": [
+              "Part 1: Ibrutinib",
+              "Part 2: Ibrutinib"
+            ],
+            "name": "Carboplatin",
+            "type": "DRUG"
+          },
+          {
+            "armGroupLabels": [
+              "Part 1: Ibrutinib",
+              "Part 2: Ibrutinib"
+            ],
+            "name": "Etoposide",
+            "type": "DRUG"
+          },
+          {
+            "armGroupLabels": [
+              "Part 1: Ibrutinib",
+              "Part 2: Ibrutinib"
+            ],
+            "name": "Vincristine",
+            "type": "DRUG"
+          },
+          {
+            "armGroupLabels": [
+              "Part 1: Ibrutinib",
+              "Part 2: Ibrutinib"
+            ],
+            "name": "Idarubicin",
+            "type": "DRUG"
+          },
+          {
+            "armGroupLabels": [
+              "Part 1: Ibrutinib",
+              "Part 2: Ibrutinib"
+            ],
+            "name": "Dexamethasone",
+            "type": "DRUG"
+          }
+        ],
+        "mesh_id": "D008228",
+        "nct_id": "NCT02703272",
+        "new_to_baseline_disease_links": true,
+        "parent_chembl_id": "CHEMBL1201576",
+        "phases": [
+          "PHASE3"
+        ],
+        "programme_event_accepted": false,
+        "registry_cached": true,
+        "source_file": "sources/structured_resolution_pilot/chembl/drug_indication/page_0000.json.gz",
+        "source_last_update": {
+          "date": "2022-12-02",
+          "type": "ACTUAL"
+        },
+        "source_pointer": "/drug_indications/557",
+        "sponsor": {
+          "class": "INDUSTRY",
+          "name": "Janssen Research & Development, LLC"
+        },
+        "start": {
+          "date": "2016-07-01",
+          "type": "ACTUAL"
+        },
+        "status": "TERMINATED",
+        "title": "A Safety and Efficacy Study of Ibrutinib in Pediatric and Young Adult Participants With Relapsed or Refractory Mature B-cell Non-Hodgkin Lymphoma",
+        "why_stopped": "IDMC recommended that enrolment be stoped, as the EFS hazard ratio and associated p-value crossed the futility boundary specified in protocol (July 2020)."
+      },
+      "specific_primary_name_matches": [],
+      "ingredient_primary_matches": [
+        {
+          "name": "Rituximab",
+          "type": "DRUG",
+          "armGroupLabels": [
+            "Part 1: Ibrutinib",
+            "Part 2: Ibrutinib"
+          ],
+          "arm_types": [
+            "EXPERIMENTAL"
+          ]
+        }
+      ],
+      "secondary_synonym_matches": [],
+      "flags": [
+        "no_exact_product_or_code_in_primary_intervention_name"
+      ],
+      "analysis_event_accepted": false,
+      "source_warning": "Programme identity and role not established by a ChEMBL reference alone."
+    }
+  },
+  {
+    "candidate_pair_id": "EV-1458568-d83cf5e912a9",
+    "product": [
+      "9MW4113"
+    ],
+    "indication": "Asthma",
+    "split": "holdout",
+    "new_links": 7,
+    "selected_link": {
+      "candidate_pair_id": "EV-1458568-d83cf5e912a9",
+      "vendor_product_id": "1458568",
+      "product": [
+        "9MW4113"
+      ],
+      "indication": "Asthma",
+      "split": "holdout",
+      "link": {
+        "arm_groups": [
+          {
+            "label": "Dupilumab",
+            "type": "EXPERIMENTAL"
+          },
+          {
+            "label": "Placebo for dupilumab",
+            "type": "PLACEBO_COMPARATOR"
+          }
+        ],
+        "chembl_drugind_id": 140958,
+        "conditions": [
+          "Asthma"
+        ],
+        "efo_id": "MONDO:0004979",
+        "enrollment": {
+          "count": 486,
+          "type": "ACTUAL"
+        },
+        "interventions": [
+          {
+            "armGroupLabels": [
+              "Dupilumab"
+            ],
+            "name": "Dupilumab SAR231893",
+            "type": "DRUG"
+          },
+          {
+            "armGroupLabels": [
+              "Placebo for dupilumab"
+            ],
+            "name": "Placebo",
+            "type": "DRUG"
+          },
+          {
+            "armGroupLabels": [
+              "Dupilumab",
+              "Placebo for dupilumab"
+            ],
+            "name": "Asthma Controller Therapies (include prednisone/prednisolone)",
+            "type": "DRUG"
+          },
+          {
+            "armGroupLabels": [
+              "Dupilumab",
+              "Placebo for dupilumab"
+            ],
+            "name": "Asthma Reliever Therapies",
+            "type": "DRUG"
+          }
+        ],
+        "mesh_id": "D001249",
+        "nct_id": "NCT03782532",
+        "new_to_baseline_disease_links": true,
+        "parent_chembl_id": "CHEMBL2108675",
+        "phases": [
+          "PHASE3"
+        ],
+        "programme_event_accepted": false,
+        "registry_cached": true,
+        "source_file": "sources/structured_resolution_pilot/chembl/drug_indication/page_0044.json.gz",
+        "source_last_update": {
+          "date": "2022-12-28",
+          "type": "ACTUAL"
+        },
+        "source_pointer": "/drug_indications/531",
+        "sponsor": {
+          "class": "INDUSTRY",
+          "name": "Sanofi"
+        },
+        "start": {
+          "date": "2019-01-25",
+          "type": "ACTUAL"
+        },
+        "status": "COMPLETED",
+        "title": "Efficacy and Safety Study of Dupilumab in Patients With Persistent Asthma",
+        "why_stopped": null
+      },
+      "specific_primary_name_matches": [],
+      "ingredient_primary_matches": [],
+      "secondary_synonym_matches": [],
+      "flags": [
+        "no_exact_product_or_code_in_primary_intervention_name",
+        "no_matched_experimental_intervention"
+      ],
+      "analysis_event_accepted": false,
+      "source_warning": "Programme identity and role not established by a ChEMBL reference alone."
+    }
+  },
+  {
+    "candidate_pair_id": "EV-9928-25b8b2510ab2",
+    "product": [
+      "Fluxid"
+    ],
+    "indication": "Gastro-oesophageal reflux disease (GORD/GERD)",
+    "split": "development",
+    "new_links": 3,
+    "selected_link": {
+      "candidate_pair_id": "EV-9928-25b8b2510ab2",
+      "vendor_product_id": "9928",
+      "product": [
+        "Fluxid"
+      ],
+      "indication": "Gastro-oesophageal reflux disease (GORD/GERD)",
+      "split": "development",
+      "link": {
+        "arm_groups": [
+          {
+            "label": "Lafutidine",
+            "type": "EXPERIMENTAL"
+          },
+          {
+            "label": "Famotidine",
+            "type": "ACTIVE_COMPARATOR"
+          },
+          {
+            "label": "Omeprazole",
+            "type": "OTHER"
+          }
+        ],
+        "chembl_drugind_id": 25314,
+        "conditions": [
+          "Erosive Esophagitis"
+        ],
+        "efo_id": "EFO:0003948",
+        "enrollment": {
+          "count": 495,
+          "type": "ACTUAL"
+        },
+        "interventions": [
+          {
+            "armGroupLabels": [
+              "Lafutidine"
+            ],
+            "name": "Lafutidine",
+            "type": "DRUG"
+          },
+          {
+            "armGroupLabels": [
+              "Famotidine"
+            ],
+            "name": "Famotidine",
+            "type": "DRUG"
+          },
+          {
+            "armGroupLabels": [
+              "Omeprazole"
+            ],
+            "name": "Omeprazole",
+            "type": "DRUG"
+          }
+        ],
+        "mesh_id": "D005764",
+        "nct_id": "NCT01499368",
+        "new_to_baseline_disease_links": true,
+        "parent_chembl_id": "CHEMBL902",
+        "phases": [
+          "PHASE3"
+        ],
+        "programme_event_accepted": false,
+        "registry_cached": true,
+        "source_file": "sources/structured_resolution_pilot/chembl/drug_indication/page_0001.json.gz",
+        "source_last_update": {
+          "date": "2025-01-15",
+          "type": "ACTUAL"
+        },
+        "source_pointer": "/drug_indications/159",
+        "sponsor": {
+          "class": "INDUSTRY",
+          "name": "Boryung Pharmaceutical Co., Ltd"
+        },
+        "start": {
+          "date": "2011-11"
+        },
+        "status": "COMPLETED",
+        "title": "A Multi-center, Randomized, Double-blind Phase III Clinical Trial to Assess and Compare to the Efficacy and Safety of Lafutidine, Famotidine and Omeprazole-referenced in Korean Erosive Esophagitis Patients",
+        "why_stopped": null
+      },
+      "specific_primary_name_matches": [],
+      "ingredient_primary_matches": [
+        {
+          "name": "Famotidine",
+          "type": "DRUG",
+          "armGroupLabels": [
+            "Famotidine"
+          ],
+          "arm_types": [
+            "ACTIVE_COMPARATOR"
+          ]
+        }
+      ],
+      "secondary_synonym_matches": [],
+      "flags": [
+        "no_exact_product_or_code_in_primary_intervention_name",
+        "no_matched_experimental_intervention"
+      ],
+      "analysis_event_accepted": false,
+      "source_warning": "Programme identity and role not established by a ChEMBL reference alone."
+    }
+  },
+  {
+    "candidate_pair_id": "EV-25224-a5e583e9217a",
+    "product": [
+      "DLP-115"
+    ],
+    "indication": "Schizophrenia",
+    "split": "development",
+    "new_links": 29,
+    "selected_link": {
+      "candidate_pair_id": "EV-25224-a5e583e9217a",
+      "vendor_product_id": "25224",
+      "product": [
+        "DLP-115"
+      ],
+      "indication": "Schizophrenia",
+      "split": "development",
+      "link": {
+        "arm_groups": [
+          {
+            "label": "Paliperidone Extended Release (ER)",
+            "type": "EXPERIMENTAL"
+          }
+        ],
+        "chembl_drugind_id": 138953,
+        "conditions": [
+          "Schizophrenia"
+        ],
+        "efo_id": "MONDO:0005090",
+        "enrollment": {
+          "count": 223,
+          "type": "ACTUAL"
+        },
+        "interventions": [
+          {
+            "armGroupLabels": [
+              "Paliperidone Extended Release (ER)"
+            ],
+            "name": "Paliperidone Extended Release (ER)",
+            "type": "DRUG"
+          }
+        ],
+        "mesh_id": "D012559",
+        "nct_id": "NCT01010776",
+        "new_to_baseline_disease_links": true,
+        "parent_chembl_id": "CHEMBL1621",
+        "phases": [
+          "PHASE4"
+        ],
+        "programme_event_accepted": false,
+        "registry_cached": true,
+        "source_file": "sources/structured_resolution_pilot/chembl/drug_indication/page_0042.json.gz",
+        "source_last_update": {
+          "date": "2013-11-20",
+          "type": "ESTIMATED"
+        },
+        "source_pointer": "/drug_indications/715",
+        "sponsor": {
+          "class": "INDUSTRY",
+          "name": "Janssen-Cilag Farmaceutica Ltda."
+        },
+        "start": {
+          "date": "2008-02"
+        },
+        "status": "COMPLETED",
+        "title": "A Study to Evaluate Participants Satisfaction, Quality of Life and Effectiveness of Flexible-Dose of Paliperidone Extended Release (ER) in Participants With Schizophrenia, Previously Treated With Risperidone",
+        "why_stopped": null
+      },
+      "specific_primary_name_matches": [],
+      "ingredient_primary_matches": [],
+      "secondary_synonym_matches": [],
+      "flags": [
+        "no_exact_product_or_code_in_primary_intervention_name",
+        "no_matched_experimental_intervention"
+      ],
+      "analysis_event_accepted": false,
+      "source_warning": "Programme identity and role not established by a ChEMBL reference alone."
+    }
+  },
+  {
+    "candidate_pair_id": "EV-24045-9dbfb60b6d74",
+    "product": [
+      "BCL-101"
+    ],
+    "indication": "Hepatoma, liver cancer",
+    "split": "development",
+    "new_links": 26,
+    "selected_link": {
+      "candidate_pair_id": "EV-24045-9dbfb60b6d74",
+      "vendor_product_id": "24045",
+      "product": [
+        "BCL-101"
+      ],
+      "indication": "Hepatoma, liver cancer",
+      "split": "development",
+      "link": {
+        "arm_groups": [
+          {
+            "label": "Trans-Arterial Tirapazamine Embolization (TATE)",
+            "type": "EXPERIMENTAL"
+          },
+          {
+            "label": "Trans-Arterial ChemoEmbolization (TACE)",
+            "type": "ACTIVE_COMPARATOR"
+          }
+        ],
+        "chembl_drugind_id": 43134,
+        "conditions": [
+          "Carcinoma, Hepatocellular"
+        ],
+        "efo_id": "EFO:0000182",
+        "enrollment": {
+          "count": 6,
+          "type": "ACTUAL"
+        },
+        "interventions": [
+          {
+            "armGroupLabels": [
+              "Trans-Arterial Tirapazamine Embolization (TATE)"
+            ],
+            "name": "Tirapazamine",
+            "type": "DRUG"
+          },
+          {
+            "armGroupLabels": [
+              "Trans-Arterial ChemoEmbolization (TACE)"
+            ],
+            "name": "Doxorubicin",
+            "type": "DRUG"
+          }
+        ],
+        "mesh_id": "D006528",
+        "nct_id": "NCT03145558",
+        "new_to_baseline_disease_links": true,
+        "parent_chembl_id": "CHEMBL53463",
+        "phases": [
+          "PHASE2"
+        ],
+        "programme_event_accepted": false,
+        "registry_cached": true,
+        "source_file": "sources/structured_resolution_pilot/chembl/drug_indication/page_0003.json.gz",
+        "source_last_update": {
+          "date": "2024-11-22",
+          "type": "ACTUAL"
+        },
+        "source_pointer": "/drug_indications/545",
+        "sponsor": {
+          "class": "INDUSTRY",
+          "name": "Teclison Ltd."
+        },
+        "start": {
+          "date": "2017-12-05",
+          "type": "ACTUAL"
+        },
+        "status": "TERMINATED",
+        "title": "TATE Versus TACE in Intermediate Stage HCC",
+        "why_stopped": "Landscape changed and the study population is no longer suitable for the study treatment."
+      },
+      "specific_primary_name_matches": [],
+      "ingredient_primary_matches": [],
+      "secondary_synonym_matches": [],
+      "flags": [
+        "no_exact_product_or_code_in_primary_intervention_name",
+        "no_matched_experimental_intervention"
+      ],
+      "analysis_event_accepted": false,
+      "source_warning": "Programme identity and role not established by a ChEMBL reference alone."
+    }
+  },
+  {
+    "candidate_pair_id": "EV-100136-c2d1da88e8e9",
+    "product": [
+      "Sodium Oxybate"
+    ],
+    "indication": "Narcolepsy",
+    "split": "holdout",
+    "new_links": 4,
+    "selected_link": {
+      "candidate_pair_id": "EV-100136-c2d1da88e8e9",
+      "vendor_product_id": "100136",
+      "product": [
+        "Sodium Oxybate"
+      ],
+      "indication": "Narcolepsy",
+      "split": "holdout",
+      "link": {
+        "arm_groups": [],
+        "chembl_drugind_id": 121315,
+        "conditions": [
+          "Narcolepsy"
+        ],
+        "efo_id": "MONDO:0021107",
+        "enrollment": {
+          "count": 59,
+          "type": "ACTUAL"
+        },
+        "interventions": [
+          {
+            "name": "Xyrem (sodium oxybate) oral solution",
+            "type": "DRUG"
+          }
+        ],
+        "mesh_id": "D009290",
+        "nct_id": "NCT00132873",
+        "new_to_baseline_disease_links": true,
+        "parent_chembl_id": "CHEMBL1342",
+        "phases": [
+          "PHASE3"
+        ],
+        "programme_event_accepted": false,
+        "registry_cached": true,
+        "source_file": "sources/structured_resolution_pilot/chembl/drug_indication/page_0030.json.gz",
+        "source_last_update": {
+          "date": "2013-11-25",
+          "type": "ESTIMATED"
+        },
+        "source_pointer": "/drug_indications/368",
+        "sponsor": {
+          "class": "INDUSTRY",
+          "name": "Jazz Pharmaceuticals"
+        },
+        "start": {
+          "date": "2004-10"
+        },
+        "status": "COMPLETED",
+        "title": "Trial of Xyrem® (Sodium Oxybate) for the Treatment of Narcolepsy",
+        "why_stopped": null
+      },
+      "specific_primary_name_matches": [],
+      "ingredient_primary_matches": [],
+      "secondary_synonym_matches": [],
+      "flags": [
+        "no_exact_product_or_code_in_primary_intervention_name",
+        "no_matched_experimental_intervention"
+      ],
+      "analysis_event_accepted": false,
+      "source_warning": "Programme identity and role not established by a ChEMBL reference alone."
+    }
+  },
+  {
+    "candidate_pair_id": "EV-1291126-2a8452dd6878",
+    "product": [
+      "Ounalin"
+    ],
+    "indication": "Breast cancer",
+    "split": "holdout",
+    "new_links": 57,
+    "selected_link": {
+      "candidate_pair_id": "EV-1291126-2a8452dd6878",
+      "vendor_product_id": "1291126",
+      "product": [
+        "Ounalin"
+      ],
+      "indication": "Breast cancer",
+      "split": "holdout",
+      "link": {
+        "arm_groups": [
+          {
+            "label": "Eribulin mesylate plus PEGPH20 (Phase 1b)",
+            "type": "EXPERIMENTAL"
+          },
+          {
+            "label": "Eribulin mesylate plus PEGPH20 (Phase 2)",
+            "type": "EXPERIMENTAL"
+          },
+          {
+            "label": "Eribulin mesylate (Phase 2)",
+            "type": "EXPERIMENTAL"
+          }
+        ],
+        "chembl_drugind_id": 122390,
+        "conditions": [
+          "Metastatic Breast Cancer"
+        ],
+        "efo_id": "MONDO:0007254",
+        "enrollment": {
+          "count": 25,
+          "type": "ACTUAL"
+        },
+        "interventions": [
+          {
+            "armGroupLabels": [
+              "Eribulin mesylate plus PEGPH20 (Phase 1b)"
+            ],
+            "name": "Eribulin mesylate",
+            "otherNames": [
+              "E7389"
+            ],
+            "type": "DRUG"
+          },
+          {
+            "armGroupLabels": [
+              "Eribulin mesylate plus PEGPH20 (Phase 2)"
+            ],
+            "name": "Eribulin mesylate",
+            "otherNames": [
+              "E7389"
+            ],
+            "type": "DRUG"
+          },
+          {
+            "armGroupLabels": [
+              "Eribulin mesylate (Phase 2)"
+            ],
+            "name": "Eribulin mesylate",
+            "otherNames": [
+              "E7389"
+            ],
+            "type": "DRUG"
+          },
+          {
+            "armGroupLabels": [
+              "Eribulin mesylate plus PEGPH20 (Phase 1b)"
+            ],
+            "name": "Biologic: PEGylated recombinant human hyaluronidase (PEGPH20)",
+            "type": "OTHER"
+          },
+          {
+            "armGroupLabels": [
+              "Eribulin mesylate plus PEGPH20 (Phase 2)"
+            ],
+            "name": "Biologic: PEGylated recombinant human hyaluronidase",
+            "type": "OTHER"
+          }
+        ],
+        "mesh_id": "D001943",
+        "nct_id": "NCT02753595",
+        "new_to_baseline_disease_links": true,
+        "parent_chembl_id": "CHEMBL1683590",
+        "phases": [
+          "PHASE1",
+          "PHASE2"
+        ],
+        "programme_event_accepted": false,
+        "registry_cached": true,
+        "source_file": "sources/structured_resolution_pilot/chembl/drug_indication/page_0031.json.gz",
+        "source_last_update": {
+          "date": "2020-07-13",
+          "type": "ACTUAL"
+        },
+        "source_pointer": "/drug_indications/342",
+        "sponsor": {
+          "class": "INDUSTRY",
+          "name": "Eisai Inc."
+        },
+        "start": {
+          "date": "2016-07-13",
+          "type": "ACTUAL"
+        },
+        "status": "TERMINATED",
+        "title": "Study of Eribulin Mesylate in Combination With PEGylated Recombinant Human Hyaluronidase (PEGPH20) Versus Eribulin Mesylate Alone in Subjects With Human Epidermal Growth Factor Receptor 2 (HER2)-Negative, High-Hyaluronan (HA) Metastatic Breast Cancer (MBC)",
+        "why_stopped": "evolving standard of care and difficulties of enrolling participants"
+      },
+      "specific_primary_name_matches": [],
+      "ingredient_primary_matches": [
+        {
+          "name": "Eribulin mesylate",
+          "type": "DRUG",
+          "armGroupLabels": [
+            "Eribulin mesylate plus PEGPH20 (Phase 1b)"
+          ],
+          "arm_types": [
+            "EXPERIMENTAL"
+          ]
+        },
+        {
+          "name": "Eribulin mesylate",
+          "type": "DRUG",
+          "armGroupLabels": [
+            "Eribulin mesylate plus PEGPH20 (Phase 2)"
+          ],
+          "arm_types": [
+            "EXPERIMENTAL"
+          ]
+        },
+        {
+          "name": "Eribulin mesylate",
+          "type": "DRUG",
+          "armGroupLabels": [
+            "Eribulin mesylate (Phase 2)"
+          ],
+          "arm_types": [
+            "EXPERIMENTAL"
+          ]
+        }
+      ],
+      "secondary_synonym_matches": [],
+      "flags": [
+        "no_exact_product_or_code_in_primary_intervention_name"
+      ],
+      "analysis_event_accepted": false,
+      "source_warning": "Programme identity and role not established by a ChEMBL reference alone."
+    }
+  },
+  {
+    "candidate_pair_id": "EV-1326576-a5e583e9217a",
+    "product": [
+      "Cariprazine hydrochloride"
+    ],
+    "indication": "Schizophrenia",
+    "split": "holdout",
+    "new_links": 4,
+    "selected_link": {
+      "candidate_pair_id": "EV-1326576-a5e583e9217a",
+      "vendor_product_id": "1326576",
+      "product": [
+        "Cariprazine hydrochloride"
+      ],
+      "indication": "Schizophrenia",
+      "split": "holdout",
+      "link": {
+        "arm_groups": [
+          {
+            "label": "MP-214 3mg",
+            "type": "EXPERIMENTAL"
+          },
+          {
+            "label": "MP-214 6mg",
+            "type": "EXPERIMENTAL"
+          },
+          {
+            "label": "MP-214 9mg",
+            "type": "EXPERIMENTAL"
+          },
+          {
+            "label": "Risperidone 4mg",
+            "type": "ACTIVE_COMPARATOR"
+          }
+        ],
+        "chembl_drugind_id": 137107,
+        "conditions": [
+          "Schizophrenia"
+        ],
+        "efo_id": "MONDO:0005090",
+        "enrollment": {
+          "count": 254,
+          "type": "ACTUAL"
+        },
+        "interventions": [
+          {
+            "armGroupLabels": [
+              "MP-214 3mg"
+            ],
+            "name": "MP-214 3mg",
+            "type": "DRUG"
+          },
+          {
+            "armGroupLabels": [
+              "MP-214 6mg"
+            ],
+            "name": "MP-214 6mg",
+            "type": "DRUG"
+          },
+          {
+            "armGroupLabels": [
+              "MP-214 9mg"
+            ],
+            "name": "MP-214 9mg",
+            "type": "DRUG"
+          },
+          {
+            "armGroupLabels": [
+              "Risperidone 4mg"
+            ],
+            "name": "Risperidone 4mg",
+            "type": "DRUG"
+          }
+        ],
+        "mesh_id": "D012559",
+        "nct_id": "NCT01626872",
+        "new_to_baseline_disease_links": true,
+        "parent_chembl_id": "CHEMBL2028019",
+        "phases": [
+          "PHASE2",
+          "PHASE3"
+        ],
+        "programme_event_accepted": false,
+        "registry_cached": true,
+        "source_file": "sources/structured_resolution_pilot/chembl/drug_indication/page_0041.json.gz",
+        "source_last_update": {
+          "date": "2026-01-05",
+          "type": "ACTUAL"
+        },
+        "source_pointer": "/drug_indications/35",
+        "sponsor": {
+          "class": "INDUSTRY",
+          "name": "Tanabe Pharma Corporation"
+        },
+        "start": {
+          "date": "2012-09"
+        },
+        "status": "COMPLETED",
+        "title": "Long-Term Study of MP-214 in Patients With Schizophrenia",
+        "why_stopped": null
+      },
+      "specific_primary_name_matches": [],
+      "ingredient_primary_matches": [],
+      "secondary_synonym_matches": [],
+      "flags": [
+        "no_exact_product_or_code_in_primary_intervention_name",
+        "no_matched_experimental_intervention"
+      ],
+      "analysis_event_accepted": false,
+      "source_warning": "Programme identity and role not established by a ChEMBL reference alone."
+    }
+  },
+  {
+    "candidate_pair_id": "EV-100585-2642b13a8231",
+    "product": [
+      "Sildenafil Citrate"
+    ],
+    "indication": "Erectile dysfunction",
+    "split": "control",
+    "new_links": 19,
+    "selected_link": {
+      "candidate_pair_id": "EV-100585-2642b13a8231",
+      "vendor_product_id": "100585",
+      "product": [
+        "Sildenafil Citrate"
+      ],
+      "indication": "Erectile dysfunction",
+      "split": "control",
+      "link": {
+        "arm_groups": [],
+        "chembl_drugind_id": 150723,
+        "conditions": [
+          "Impotence"
+        ],
+        "efo_id": "HP:0000802",
+        "enrollment": {
+          "count": 209,
+          "type": "ACTUAL"
+        },
+        "interventions": [
+          {
+            "name": "sildenafil citrate",
+            "type": "DRUG"
+          },
+          {
+            "name": "placebo for sildenafil citrate",
+            "type": "DRUG"
+          }
+        ],
+        "mesh_id": "D007172",
+        "nct_id": "NCT00147628",
+        "new_to_baseline_disease_links": true,
+        "parent_chembl_id": "CHEMBL192",
+        "phases": [
+          "PHASE4"
+        ],
+        "programme_event_accepted": false,
+        "registry_cached": true,
+        "source_file": "sources/structured_resolution_pilot/chembl/drug_indication/page_0053.json.gz",
+        "source_last_update": {
+          "date": "2021-02-01",
+          "type": "ACTUAL"
+        },
+        "source_pointer": "/drug_indications/440",
+        "sponsor": {
+          "class": "INDUSTRY",
+          "name": "Pfizer's Upjohn has merged with Mylan to form Viatris Inc."
+        },
+        "start": {
+          "date": "2005-11"
+        },
+        "status": "COMPLETED",
+        "title": "Assessment Of Sildenafil On Erectile Function And Intercourse Satisfaction And To Validate A New Subject Questionnaire",
+        "why_stopped": null
+      },
+      "specific_primary_name_matches": [
+        {
+          "name": "sildenafil citrate",
+          "type": "DRUG",
+          "arm_types": []
+        }
+      ],
+      "ingredient_primary_matches": [
+        {
+          "name": "sildenafil citrate",
+          "type": "DRUG",
+          "arm_types": []
+        }
+      ],
+      "secondary_synonym_matches": [],
+      "flags": [
+        "product_pathway_requires_separate_review",
+        "no_matched_experimental_intervention"
+      ],
+      "analysis_event_accepted": false,
+      "source_warning": "Programme identity and role not established by a ChEMBL reference alone."
+    }
+  },
+  {
+    "candidate_pair_id": "EV-14882-dd5cccabb286",
+    "product": [
+      "Salofalk"
+    ],
+    "indication": "Ulcerative colitis",
+    "split": "control",
+    "new_links": 37,
+    "selected_link": {
+      "candidate_pair_id": "EV-14882-dd5cccabb286",
+      "vendor_product_id": "14882",
+      "product": [
+        "Salofalk"
+      ],
+      "indication": "Ulcerative colitis",
+      "split": "control",
+      "link": {
+        "arm_groups": [
+          {
+            "label": "Mesalazine Experimental",
+            "type": "EXPERIMENTAL"
+          },
+          {
+            "label": "Mesalazine Comparator",
+            "type": "ACTIVE_COMPARATOR"
+          }
+        ],
+        "chembl_drugind_id": 23467,
+        "conditions": [
+          "Colitis, Ulcerative"
+        ],
+        "efo_id": "EFO:0000729",
+        "enrollment": {
+          "count": 376,
+          "type": "ESTIMATED"
+        },
+        "interventions": [
+          {
+            "armGroupLabels": [
+              "Mesalazine Comparator",
+              "Mesalazine Experimental"
+            ],
+            "name": "Mesalazine",
+            "type": "DRUG"
+          }
+        ],
+        "mesh_id": "D003093",
+        "nct_id": "NCT06176560",
+        "new_to_baseline_disease_links": true,
+        "parent_chembl_id": "CHEMBL704",
+        "phases": [
+          "PHASE3"
+        ],
+        "programme_event_accepted": false,
+        "registry_cached": true,
+        "source_file": "sources/structured_resolution_pilot/chembl/drug_indication/page_0000.json.gz",
+        "source_last_update": {
+          "date": "2023-12-19",
+          "type": "ACTUAL"
+        },
+        "source_pointer": "/drug_indications/415",
+        "sponsor": {
+          "class": "INDUSTRY",
+          "name": "Faes Farma, S.A."
+        },
+        "start": {
+          "date": "2024-03",
+          "type": "ESTIMATED"
+        },
+        "status": "UNKNOWN",
+        "title": "Phase III Multicentre Trial of Oral Mesalazine in Patients With Mild to Moderate Ulcerative Colitis.",
+        "why_stopped": null
+      },
+      "specific_primary_name_matches": [
+        {
+          "name": "Mesalazine",
+          "type": "DRUG",
+          "armGroupLabels": [
+            "Mesalazine Comparator",
+            "Mesalazine Experimental"
+          ],
+          "arm_types": [
+            "ACTIVE_COMPARATOR",
+            "EXPERIMENTAL"
+          ]
+        }
+      ],
+      "ingredient_primary_matches": [],
+      "secondary_synonym_matches": [],
+      "flags": [
+        "no_actual_positive_enrollment"
+      ],
+      "analysis_event_accepted": false,
+      "source_warning": "Programme identity and role not established by a ChEMBL reference alone."
+    }
+  },
+  {
+    "candidate_pair_id": "EV-7453-2642b13a8231",
+    "product": [
+      "Nasal sildenafil"
+    ],
+    "indication": "Erectile dysfunction",
+    "split": "control",
+    "new_links": 19,
+    "selected_link": {
+      "candidate_pair_id": "EV-7453-2642b13a8231",
+      "vendor_product_id": "7453",
+      "product": [
+        "Nasal sildenafil"
+      ],
+      "indication": "Erectile dysfunction",
+      "split": "control",
+      "link": {
+        "arm_groups": [
+          {
+            "label": "Part A- Arm 1",
+            "type": "EXPERIMENTAL"
+          },
+          {
+            "label": "Part A- Arm 2",
+            "type": "EXPERIMENTAL"
+          },
+          {
+            "label": "Part A- Arm 3",
+            "type": "EXPERIMENTAL"
+          },
+          {
+            "label": "Part A- Arm 4",
+            "type": "EXPERIMENTAL"
+          },
+          {
+            "label": "Part B- Arm 1",
+            "type": "EXPERIMENTAL"
+          },
+          {
+            "label": "Part B- Arm 2",
+            "type": "ACTIVE_COMPARATOR"
+          }
+        ],
+        "chembl_drugind_id": 23865,
+        "conditions": [
+          "Erectile Dysfunction"
+        ],
+        "efo_id": "EFO:0004234",
+        "enrollment": {
+          "count": 168,
+          "type": "ACTUAL"
+        },
+        "interventions": [
+          {
+            "armGroupLabels": [
+              "Part A- Arm 1",
+              "Part A- Arm 2",
+              "Part A- Arm 3",
+              "Part A- Arm 4",
+              "Part B- Arm 1"
+            ],
+            "name": "TD0025",
+            "type": "DRUG"
+          },
+          {
+            "armGroupLabels": [
+              "Part B- Arm 2"
+            ],
+            "name": "Sildenafil Citrate 50mg",
+            "type": "DRUG"
+          }
+        ],
+        "mesh_id": "D007172",
+        "nct_id": "NCT02798159",
+        "new_to_baseline_disease_links": true,
+        "parent_chembl_id": "CHEMBL192",
+        "phases": [
+          "PHASE2",
+          "PHASE3"
+        ],
+        "programme_event_accepted": false,
+        "registry_cached": true,
+        "source_file": "sources/structured_resolution_pilot/chembl/drug_indication/page_0000.json.gz",
+        "source_last_update": {
+          "date": "2018-10-11",
+          "type": "ACTUAL"
+        },
+        "source_pointer": "/drug_indications/577",
+        "sponsor": {
+          "class": "INDUSTRY",
+          "name": "Vietstar Biomedical Research"
+        },
+        "start": {
+          "date": "2016-05",
+          "type": "ACTUAL"
+        },
+        "status": "COMPLETED",
+        "title": "Safety and Efficacy of TD0025 (Rocket1h) for Treatment of Erectile Dysfunction",
+        "why_stopped": null
+      },
+      "specific_primary_name_matches": [],
+      "ingredient_primary_matches": [],
+      "secondary_synonym_matches": [],
+      "flags": [
+        "no_exact_product_or_code_in_primary_intervention_name",
+        "no_matched_experimental_intervention"
+      ],
+      "analysis_event_accepted": false,
+      "source_warning": "Programme identity and role not established by a ChEMBL reference alone."
+    }
+  },
+  {
+    "candidate_pair_id": "EV-66570-2a8452dd6878",
+    "product": [
+      "Herwenda"
+    ],
+    "indication": "Breast cancer",
+    "split": "control",
+    "new_links": 71,
+    "selected_link": {
+      "candidate_pair_id": "EV-66570-2a8452dd6878",
+      "vendor_product_id": "66570",
+      "product": [
+        "Herwenda"
+      ],
+      "indication": "Breast cancer",
+      "split": "control",
+      "link": {
+        "arm_groups": [
+          {
+            "label": "A",
+            "type": "EXPERIMENTAL"
+          },
+          {
+            "label": "B",
+            "type": "EXPERIMENTAL"
+          },
+          {
+            "label": "C",
+            "type": "EXPERIMENTAL"
+          }
+        ],
+        "chembl_drugind_id": 122971,
+        "conditions": [
+          "Metastatic Breast Cancer"
+        ],
+        "efo_id": "MONDO:0007254",
+        "enrollment": {
+          "count": 57,
+          "type": "ACTUAL"
+        },
+        "interventions": [
+          {
+            "armGroupLabels": [
+              "A",
+              "B",
+              "C"
+            ],
+            "name": "GDC-0941",
+            "type": "DRUG"
+          },
+          {
+            "armGroupLabels": [
+              "C"
+            ],
+            "name": "Trastuzumab",
+            "type": "DRUG"
+          },
+          {
+            "armGroupLabels": [
+              "A",
+              "B"
+            ],
+            "name": "trastuzumab-MCC-DM1",
+            "type": "DRUG"
+          }
+        ],
+        "mesh_id": "D001943",
+        "nct_id": "NCT00928330",
+        "new_to_baseline_disease_links": true,
+        "parent_chembl_id": "CHEMBL1201585",
+        "phases": [
+          "PHASE1"
+        ],
+        "programme_event_accepted": false,
+        "registry_cached": true,
+        "source_file": "sources/structured_resolution_pilot/chembl/drug_indication/page_0031.json.gz",
+        "source_last_update": {
+          "date": "2016-11-02",
+          "type": "ESTIMATED"
+        },
+        "source_pointer": "/drug_indications/861",
+        "sponsor": {
+          "class": "INDUSTRY",
+          "name": "Genentech, Inc."
+        },
+        "start": {
+          "date": "2009-07"
+        },
+        "status": "COMPLETED",
+        "title": "Trastuzumab and Trastuzumab-MCC-DM1 Administered Intravenously and GDC-0941 Administered Orally to Patients With HER2-Positive Metastatic Breast Cancer Who Have Progressed on Previous Trastuzumab-Based Therapy",
+        "why_stopped": null
+      },
+      "specific_primary_name_matches": [],
+      "ingredient_primary_matches": [
+        {
+          "name": "Trastuzumab",
+          "type": "DRUG",
+          "armGroupLabels": [
+            "C"
+          ],
+          "arm_types": [
+            "EXPERIMENTAL"
+          ]
+        }
+      ],
+      "secondary_synonym_matches": [],
+      "flags": [
+        "no_exact_product_or_code_in_primary_intervention_name"
+      ],
+      "analysis_event_accepted": false,
+      "source_warning": "Programme identity and role not established by a ChEMBL reference alone."
+    }
+  },
+  {
+    "candidate_pair_id": "EV-61874-df3594c631c8",
+    "product": [
+      "Starjemza"
+    ],
+    "indication": "Psoriasis",
+    "split": "control",
+    "new_links": 23,
+    "selected_link": {
+      "candidate_pair_id": "EV-61874-df3594c631c8",
+      "vendor_product_id": "61874",
+      "product": [
+        "Starjemza"
+      ],
+      "indication": "Psoriasis",
+      "split": "control",
+      "link": {
+        "arm_groups": [
+          {
+            "label": "BAT2206",
+            "type": "EXPERIMENTAL"
+          },
+          {
+            "label": "Stelara (EU-sourced)",
+            "type": "ACTIVE_COMPARATOR"
+          }
+        ],
+        "chembl_drugind_id": 24012,
+        "conditions": [
+          "Plaque Psoriasis"
+        ],
+        "efo_id": "EFO:0000676",
+        "enrollment": {
+          "count": 556,
+          "type": "ACTUAL"
+        },
+        "interventions": [
+          {
+            "armGroupLabels": [
+              "BAT2206"
+            ],
+            "name": "BAT2206",
+            "type": "DRUG"
+          },
+          {
+            "armGroupLabels": [
+              "Stelara (EU-sourced)"
+            ],
+            "name": "Stelara (EU-sourced)",
+            "type": "DRUG"
+          }
+        ],
+        "mesh_id": "D011565",
+        "nct_id": "NCT04728360",
+        "new_to_baseline_disease_links": true,
+        "parent_chembl_id": "CHEMBL1201835",
+        "phases": [
+          "PHASE3"
+        ],
+        "programme_event_accepted": false,
+        "registry_cached": true,
+        "source_file": "sources/structured_resolution_pilot/chembl/drug_indication/page_0000.json.gz",
+        "source_last_update": {
+          "date": "2023-07-21",
+          "type": "ACTUAL"
+        },
+        "source_pointer": "/drug_indications/648",
+        "sponsor": {
+          "class": "INDUSTRY",
+          "name": "Bio-Thera Solutions"
+        },
+        "start": {
+          "date": "2021-07-06",
+          "type": "ACTUAL"
+        },
+        "status": "COMPLETED",
+        "title": "Comparative Study of BAT2206 With Stelara® in Patients With Moderate to Severe Plaque Psoriasis",
+        "why_stopped": null
+      },
+      "specific_primary_name_matches": [
+        {
+          "name": "BAT2206",
+          "type": "DRUG",
+          "armGroupLabels": [
+            "BAT2206"
+          ],
+          "arm_types": [
+            "EXPERIMENTAL"
+          ]
+        }
+      ],
+      "ingredient_primary_matches": [],
+      "secondary_synonym_matches": [],
+      "flags": [],
+      "analysis_event_accepted": false,
+      "source_warning": "Programme identity and role not established by a ChEMBL reference alone."
+    }
+  },
+  {
+    "candidate_pair_id": "EV-5827-fbc82faaff50",
+    "product": [
+      "Fujovee"
+    ],
+    "indication": "Non-small cell lung cancer (NSCLC)",
+    "split": "control",
+    "new_links": 6,
+    "selected_link": {
+      "candidate_pair_id": "EV-5827-fbc82faaff50",
+      "vendor_product_id": "5827",
+      "product": [
+        "Fujovee"
+      ],
+      "indication": "Non-small cell lung cancer (NSCLC)",
+      "split": "control",
+      "link": {
+        "arm_groups": [
+          {
+            "label": "AC0010",
+            "type": "EXPERIMENTAL"
+          }
+        ],
+        "chembl_drugind_id": 115765,
+        "conditions": [
+          "Carcinoma，Non-Small-Cell Lung"
+        ],
+        "efo_id": "EFO:0003060",
+        "enrollment": {
+          "count": 7,
+          "type": "ACTUAL"
+        },
+        "interventions": [
+          {
+            "armGroupLabels": [
+              "AC0010"
+            ],
+            "name": "AC0010",
+            "otherNames": [
+              "AC0010MA"
+            ],
+            "type": "DRUG"
+          }
+        ],
+        "mesh_id": "D002289",
+        "nct_id": "NCT03053219",
+        "new_to_baseline_disease_links": true,
+        "parent_chembl_id": "CHEMBL4297865",
+        "phases": [
+          "PHASE1"
+        ],
+        "programme_event_accepted": false,
+        "registry_cached": true,
+        "source_file": "sources/structured_resolution_pilot/chembl/drug_indication/page_0025.json.gz",
+        "source_last_update": {
+          "date": "2019-02-01",
+          "type": "ACTUAL"
+        },
+        "source_pointer": "/drug_indications/478",
+        "sponsor": {
+          "class": "INDUSTRY",
+          "name": "Hangzhou ACEA Pharmaceutical Research Co., Ltd."
+        },
+        "start": {
+          "date": "2016-11"
+        },
+        "status": "COMPLETED",
+        "title": "Preliminary Evaluation of Safety and Efficacy by [14C] AC0010 Trail and Subsequent AC0010 Treatment",
+        "why_stopped": null
+      },
+      "specific_primary_name_matches": [
+        {
+          "name": "AC0010",
+          "type": "DRUG",
+          "armGroupLabels": [
+            "AC0010"
+          ],
+          "arm_types": [
+            "EXPERIMENTAL"
+          ]
+        }
+      ],
+      "ingredient_primary_matches": [],
+      "secondary_synonym_matches": [
+        {
+          "name": "AC0010",
+          "type": "DRUG",
+          "armGroupLabels": [
+            "AC0010"
+          ],
+          "arm_types": [
+            "EXPERIMENTAL"
+          ]
+        }
+      ],
+      "flags": [],
+      "analysis_event_accepted": false,
+      "source_warning": "Programme identity and role not established by a ChEMBL reference alone."
+    }
+  },
+  {
+    "candidate_pair_id": "EV-5784-51fb019d7178",
+    "product": [
+      "PF-06291874"
+    ],
+    "indication": "Diabetes, type 2",
+    "split": "control",
+    "new_links": 1,
+    "selected_link": {
+      "candidate_pair_id": "EV-5784-51fb019d7178",
+      "vendor_product_id": "5784",
+      "product": [
+        "PF-06291874"
+      ],
+      "indication": "Diabetes, type 2",
+      "split": "control",
+      "link": {
+        "arm_groups": [
+          {
+            "label": "Treatment A- Placebo",
+            "type": "PLACEBO_COMPARATOR"
+          },
+          {
+            "label": "Treatment B- PF-06291874",
+            "type": "EXPERIMENTAL"
+          },
+          {
+            "label": "Treatment C- PF-06291874",
+            "type": "EXPERIMENTAL"
+          },
+          {
+            "label": "Treatment D- PF-06291874",
+            "type": "EXPERIMENTAL"
+          },
+          {
+            "label": "Treatment E- PF-06291874",
+            "type": "EXPERIMENTAL"
+          }
+        ],
+        "chembl_drugind_id": 141983,
+        "conditions": [
+          "Diabetes Mellitus, Type II"
+        ],
+        "efo_id": "MONDO:0005148",
+        "enrollment": {
+          "count": 172,
+          "type": "ACTUAL"
+        },
+        "interventions": [
+          {
+            "armGroupLabels": [
+              "Treatment A- Placebo"
+            ],
+            "name": "Placebo",
+            "type": "DRUG"
+          },
+          {
+            "armGroupLabels": [
+              "Treatment B- PF-06291874"
+            ],
+            "name": "PF-06291874",
+            "type": "DRUG"
+          },
+          {
+            "armGroupLabels": [
+              "Treatment C- PF-06291874"
+            ],
+            "name": "PF-06291874",
+            "type": "DRUG"
+          },
+          {
+            "armGroupLabels": [
+              "Treatment D- PF-06291874"
+            ],
+            "name": "PF-06291874",
+            "type": "DRUG"
+          },
+          {
+            "armGroupLabels": [
+              "Treatment E- PF-06291874"
+            ],
+            "name": "PF-06291874",
+            "type": "DRUG"
+          }
+        ],
+        "mesh_id": "D003924",
+        "nct_id": "NCT02175121",
+        "new_to_baseline_disease_links": true,
+        "parent_chembl_id": "CHEMBL2381848",
+        "phases": [
+          "PHASE2"
+        ],
+        "programme_event_accepted": false,
+        "registry_cached": true,
+        "source_file": "sources/structured_resolution_pilot/chembl/drug_indication/page_0045.json.gz",
+        "source_last_update": {
+          "date": "2016-06-15",
+          "type": "ESTIMATED"
+        },
+        "source_pointer": "/drug_indications/470",
+        "sponsor": {
+          "class": "INDUSTRY",
+          "name": "Pfizer"
+        },
+        "start": {
+          "date": "2014-08"
+        },
+        "status": "COMPLETED",
+        "title": "Safety, Tolerability, Pharmacokinetics And Pharmacodynamics Study Of PF-06291874 As Oral Monotherapy To Treat Adults With Type 2 Diabetes Mellitus",
+        "why_stopped": null
+      },
+      "specific_primary_name_matches": [
+        {
+          "name": "PF-06291874",
+          "type": "DRUG",
+          "armGroupLabels": [
+            "Treatment B- PF-06291874"
+          ],
+          "arm_types": [
+            "EXPERIMENTAL"
+          ]
+        },
+        {
+          "name": "PF-06291874",
+          "type": "DRUG",
+          "armGroupLabels": [
+            "Treatment C- PF-06291874"
+          ],
+          "arm_types": [
+            "EXPERIMENTAL"
+          ]
+        },
+        {
+          "name": "PF-06291874",
+          "type": "DRUG",
+          "armGroupLabels": [
+            "Treatment D- PF-06291874"
+          ],
+          "arm_types": [
+            "EXPERIMENTAL"
+          ]
+        },
+        {
+          "name": "PF-06291874",
+          "type": "DRUG",
+          "armGroupLabels": [
+            "Treatment E- PF-06291874"
+          ],
+          "arm_types": [
+            "EXPERIMENTAL"
+          ]
+        }
+      ],
+      "ingredient_primary_matches": [],
+      "secondary_synonym_matches": [],
+      "flags": [],
+      "analysis_event_accepted": false,
+      "source_warning": "Programme identity and role not established by a ChEMBL reference alone."
+    }
+  },
+  {
+    "candidate_pair_id": "EV-27209-2a8452dd6878",
+    "product": [
+      "GNR-027"
+    ],
+    "indication": "Breast cancer",
+    "split": "control",
+    "new_links": 71,
+    "selected_link": {
+      "candidate_pair_id": "EV-27209-2a8452dd6878",
+      "vendor_product_id": "27209",
+      "product": [
+        "GNR-027"
+      ],
+      "indication": "Breast cancer",
+      "split": "control",
+      "link": {
+        "arm_groups": [
+          {
+            "label": "A",
+            "type": "EXPERIMENTAL"
+          },
+          {
+            "label": "B",
+            "type": "EXPERIMENTAL"
+          },
+          {
+            "label": "C",
+            "type": "EXPERIMENTAL"
+          }
+        ],
+        "chembl_drugind_id": 122971,
+        "conditions": [
+          "Metastatic Breast Cancer"
+        ],
+        "efo_id": "MONDO:0007254",
+        "enrollment": {
+          "count": 57,
+          "type": "ACTUAL"
+        },
+        "interventions": [
+          {
+            "armGroupLabels": [
+              "A",
+              "B",
+              "C"
+            ],
+            "name": "GDC-0941",
+            "type": "DRUG"
+          },
+          {
+            "armGroupLabels": [
+              "C"
+            ],
+            "name": "Trastuzumab",
+            "type": "DRUG"
+          },
+          {
+            "armGroupLabels": [
+              "A",
+              "B"
+            ],
+            "name": "trastuzumab-MCC-DM1",
+            "type": "DRUG"
+          }
+        ],
+        "mesh_id": "D001943",
+        "nct_id": "NCT00928330",
+        "new_to_baseline_disease_links": true,
+        "parent_chembl_id": "CHEMBL1201585",
+        "phases": [
+          "PHASE1"
+        ],
+        "programme_event_accepted": false,
+        "registry_cached": true,
+        "source_file": "sources/structured_resolution_pilot/chembl/drug_indication/page_0031.json.gz",
+        "source_last_update": {
+          "date": "2016-11-02",
+          "type": "ESTIMATED"
+        },
+        "source_pointer": "/drug_indications/861",
+        "sponsor": {
+          "class": "INDUSTRY",
+          "name": "Genentech, Inc."
+        },
+        "start": {
+          "date": "2009-07"
+        },
+        "status": "COMPLETED",
+        "title": "Trastuzumab and Trastuzumab-MCC-DM1 Administered Intravenously and GDC-0941 Administered Orally to Patients With HER2-Positive Metastatic Breast Cancer Who Have Progressed on Previous Trastuzumab-Based Therapy",
+        "why_stopped": null
+      },
+      "specific_primary_name_matches": [],
+      "ingredient_primary_matches": [
+        {
+          "name": "Trastuzumab",
+          "type": "DRUG",
+          "armGroupLabels": [
+            "C"
+          ],
+          "arm_types": [
+            "EXPERIMENTAL"
+          ]
+        }
+      ],
+      "secondary_synonym_matches": [],
+      "flags": [
+        "no_exact_product_or_code_in_primary_intervention_name"
+      ],
+      "analysis_event_accepted": false,
+      "source_warning": "Programme identity and role not established by a ChEMBL reference alone."
+    }
+  },
+  {
+    "candidate_pair_id": "EV-67716-b23fb35af837",
+    "product": [
+      "Methotrexate Oral"
+    ],
+    "indication": "Leukaemia, chronic myeloid (CML)",
+    "split": "control",
+    "new_links": 3,
+    "selected_link": {
+      "candidate_pair_id": "EV-67716-b23fb35af837",
+      "vendor_product_id": "67716",
+      "product": [
+        "Methotrexate Oral"
+      ],
+      "indication": "Leukaemia, chronic myeloid (CML)",
+      "split": "control",
+      "link": {
+        "arm_groups": [
+          {
+            "label": "Treatment (reduced intensity allogeneic PBSCT)",
+            "type": "EXPERIMENTAL"
+          }
+        ],
+        "chembl_drugind_id": 61115,
+        "conditions": [
+          "Accelerated Phase Chronic Myelogenous Leukemia",
+          "Adult Acute Lymphoblastic Leukemia in Remission",
+          "Adult Acute Myeloid Leukemia in Remission",
+          "Adult Acute Myeloid Leukemia With 11q23 (MLL) Abnormalities",
+          "Adult Acute Myeloid Leukemia With Del(5q)",
+          "Adult Acute Myeloid Leukemia With Inv(16)(p13;q22)",
+          "Adult Acute Myeloid Leukemia With t(15;17)(q22;q12)",
+          "Adult Acute Myeloid Leukemia With t(16;16)(p13;q22)",
+          "Adult Acute Myeloid Leukemia With t(8;21)(q22;q22)",
+          "Adult Grade III Lymphomatoid Granulomatosis",
+          "Adult Nasal Type Extranodal NK/T-cell Lymphoma",
+          "Anaplastic Large Cell Lymphoma",
+          "Angioimmunoblastic T-cell Lymphoma",
+          "Aplastic Anemia",
+          "Burkitt Lymphoma",
+          "Childhood Acute Lymphoblastic Leukemia in Remission",
+          "Childhood Acute Myeloid Leukemia in Remission",
+          "Childhood Chronic Myelogenous Leukemia",
+          "Childhood Diffuse Large Cell Lymphoma",
+          "Childhood Grade III Lymphomatoid Granulomatosis",
+          "Childhood Immunoblastic Large Cell Lymphoma",
+          "Childhood Myelodysplastic Syndromes",
+          "Childhood Nasal Type Extranodal NK/T-cell Lymphoma",
+          "Chronic Myelomonocytic Leukemia",
+          "Chronic Phase Chronic Myelogenous Leukemia",
+          "Congenital Amegakaryocytic Thrombocytopenia",
+          "Diamond-Blackfan Anemia",
+          "Extranodal Marginal Zone B-cell Lymphoma of Mucosa-associated Lymphoid Tissue",
+          "Hepatosplenic T-cell Lymphoma",
+          "Juvenile Myelomonocytic Leukemia",
+          "Myelodysplastic/Myeloproliferative Neoplasm, Unclassifiable",
+          "Nodal Marginal Zone B-cell Lymphoma",
+          "Paroxysmal Nocturnal Hemoglobinuria",
+          "Peripheral T-cell Lymphoma",
+          "Polycythemia Vera",
+          "Post-transplant Lymphoproliferative Disorder",
+          "Previously Treated Myelodysplastic Syndromes",
+          "Primary Myelofibrosis",
+          "Recurrent Adult Acute Lymphoblastic Leukemia",
+          "Recurrent Adult Acute Myeloid Leukemia",
+          "Recurrent Adult Burkitt Lymphoma",
+          "Recurrent Adult Diffuse Large Cell Lymphoma",
+          "Recurrent Adult Diffuse Mixed Cell Lymphoma",
+          "Recurrent Adult Diffuse Small Cleaved Cell Lymphoma",
+          "Recurrent Adult Grade III Lymphomatoid Granulomatosis",
+          "Recurrent Adult Hodgkin Lymphoma",
+          "Recurrent Adult Immunoblastic Large Cell Lymphoma",
+          "Recurrent Adult Lymphoblastic Lymphoma",
+          "Recurrent Adult T-cell Leukemia/Lymphoma",
+          "Recurrent Childhood Acute Lymphoblastic Leukemia",
+          "Recurrent Childhood Acute Myeloid Leukemia",
+          "Recurrent Childhood Anaplastic Large Cell Lymphoma",
+          "Recurrent Childhood Grade III Lymphomatoid Granulomatosis",
+          "Recurrent Childhood Large Cell Lymphoma",
+          "Recurrent Childhood Lymphoblastic Lymphoma",
+          "Recurrent Childhood Small Noncleaved Cell Lymphoma",
+          "Recurrent Cutaneous T-cell Non-Hodgkin Lymphoma",
+          "Recurrent Grade 1 Follicular Lymphoma",
+          "Recurrent Grade 2 Follicular Lymphoma",
+          "Recurrent Grade 3 Follicular Lymphoma",
+          "Recurrent Mantle Cell Lymphoma",
+          "Recurrent Marginal Zone Lymphoma",
+          "Recurrent Mycosis Fungoides/Sezary Syndrome",
+          "Recurrent Small Lymphocytic Lymphoma",
+          "Recurrent/Refractory Childhood Hodgkin Lymphoma",
+          "Refractory Chronic Lymphocytic Leukemia",
+          "Refractory Hairy Cell Leukemia",
+          "Refractory Multiple Myeloma",
+          "Secondary Acute Myeloid Leukemia",
+          "Secondary Myelodysplastic Syndromes",
+          "Secondary Myelofibrosis",
+          "Severe Combined Immunodeficiency",
+          "Severe Congenital Neutropenia",
+          "Shwachman-Diamond Syndrome",
+          "Splenic Marginal Zone Lymphoma",
+          "T-cell Large Granular Lymphocyte Leukemia",
+          "Waldenstrom Macroglobulinemia",
+          "Wiskott-Aldrich Syndrome"
+        ],
+        "efo_id": "EFO:0000339",
+        "enrollment": {
+          "count": 94,
+          "type": "ACTUAL"
+        },
+        "interventions": [
+          {
+            "armGroupLabels": [
+              "Treatment (reduced intensity allogeneic PBSCT)"
+            ],
+            "name": "fludarabine phosphate",
+            "otherNames": [
+              "2-F-ara-AMP",
+              "Beneflur",
+              "Fludara"
+            ],
+            "type": "DRUG"
+          },
+          {
+            "armGroupLabels": [
+              "Treatment (reduced intensity allogeneic PBSCT)"
+            ],
+            "name": "melphalan",
+            "otherNames": [
+              "Alkeran",
+              "CB-3025",
+              "L-PAM",
+              "L-phenylalanine mustard",
+              "L-Sarcolysin"
+            ],
+            "type": "DRUG"
+          },
+          {
+            "armGroupLabels": [
+              "Treatment (reduced intensity allogeneic PBSCT)"
+            ],
+            "name": "total-body irradiation",
+            "otherNames": [
+              "TBI"
+            ],
+            "type": "RADIATION"
+          },
+          {
+            "armGroupLabels": [
+              "Treatment (reduced intensity allogeneic PBSCT)"
+            ],
+            "name": "tacrolimus",
+            "otherNames": [
+              "FK 506",
+              "Prograf"
+            ],
+            "type": "DRUG"
+          },
+          {
+            "armGroupLabels": [
+              "Treatment (reduced intensity allogeneic PBSCT)"
+            ],
+            "name": "mycophenolate mofetil",
+            "otherNames": [
+              "Cellcept",
+              "MMF"
+            ],
+            "type": "DRUG"
+          },
+          {
+            "armGroupLabels": [
+              "Treatment (reduced intensity allogeneic PBSCT)"
+            ],
+            "name": "methotrexate",
+            "otherNames": [
+              "amethopterin",
+              "Folex",
+              "methylaminopterin",
+              "Mexate",
+              "MTX"
+            ],
+            "type": "DRUG"
+          },
+          {
+            "armGroupLabels": [
+              "Treatment (reduced intensity allogeneic PBSCT)"
+            ],
+            "name": "laboratory biomarker analysis",
+            "type": "OTHER"
+          },
+          {
+            "armGroupLabels": [
+              "Treatment (reduced intensity allogeneic PBSCT)"
+            ],
+            "name": "allogeneic hematopoietic stem cell transplantation",
+            "type": "PROCEDURE"
+          },
+          {
+            "armGroupLabels": [
+              "Treatment (reduced intensity allogeneic PBSCT)"
+            ],
+            "name": "peripheral blood stem cell transplantation",
+            "otherNames": [
+              "PBPC transplantation",
+              "PBSC transplantation",
+              "peripheral blood progenitor cell transplantation",
+              "transplantation, peripheral blood stem cell"
+            ],
+            "type": "PROCEDURE"
+          }
+        ],
+        "mesh_id": "D015464",
+        "nct_id": "NCT01529827",
+        "new_to_baseline_disease_links": true,
+        "parent_chembl_id": "CHEMBL34259",
+        "phases": [
+          "PHASE2"
+        ],
+        "programme_event_accepted": false,
+        "registry_cached": true,
+        "source_file": "sources/structured_resolution_pilot/chembl/drug_indication/page_0012.json.gz",
+        "source_last_update": {
+          "date": "2019-09-24",
+          "type": "ACTUAL"
+        },
+        "source_pointer": "/drug_indications/490",
+        "sponsor": {
+          "class": "OTHER",
+          "name": "Roswell Park Cancer Institute"
+        },
+        "start": {
+          "date": "2012-02-28",
+          "type": "ACTUAL"
+        },
+        "status": "COMPLETED",
+        "title": "Fludarabine Phosphate, Melphalan, and Low-Dose Total-Body Irradiation Followed by Donor Peripheral Blood Stem Cell Transplant in Treating Patients With Hematologic Malignancies",
+        "why_stopped": null
+      },
+      "specific_primary_name_matches": [],
+      "ingredient_primary_matches": [],
+      "secondary_synonym_matches": [],
+      "flags": [
+        "no_exact_product_or_code_in_primary_intervention_name",
+        "no_matched_experimental_intervention",
+        "nonindustry_or_unspecified_lead",
+        "multiple_condition_scope"
+      ],
+      "analysis_event_accepted": false,
+      "source_warning": "Programme identity and role not established by a ChEMBL reference alone."
+    }
+  },
+  {
+    "candidate_pair_id": "EV-202754-f61baaff97d0",
+    "product": [
+      "TNX-2900"
+    ],
+    "indication": "Prader-Willi syndrome",
+    "split": "control",
+    "new_links": 3,
+    "selected_link": {
+      "candidate_pair_id": "EV-202754-f61baaff97d0",
+      "vendor_product_id": "202754",
+      "product": [
+        "TNX-2900"
+      ],
+      "indication": "Prader-Willi syndrome",
+      "split": "control",
+      "link": {
+        "arm_groups": [
+          {
+            "label": "Intranasal oxytocin",
+            "type": "ACTIVE_COMPARATOR"
+          },
+          {
+            "label": "Placebo",
+            "type": "PLACEBO_COMPARATOR"
+          }
+        ],
+        "chembl_drugind_id": 137512,
+        "conditions": [
+          "Prader Willi Syndrome"
+        ],
+        "efo_id": "MONDO:0008300",
+        "enrollment": {
+          "count": 24,
+          "type": "ACTUAL"
+        },
+        "interventions": [
+          {
+            "armGroupLabels": [
+              "Intranasal oxytocin"
+            ],
+            "name": "Intranasal oxytocin",
+            "otherNames": [
+              "Pitocin",
+              "Syntocinon"
+            ],
+            "type": "DRUG"
+          },
+          {
+            "armGroupLabels": [
+              "Placebo"
+            ],
+            "name": "Placebo",
+            "type": "OTHER"
+          }
+        ],
+        "mesh_id": "D011218",
+        "nct_id": "NCT02013258",
+        "new_to_baseline_disease_links": true,
+        "parent_chembl_id": "CHEMBL395429",
+        "phases": [
+          "PHASE1"
+        ],
+        "programme_event_accepted": false,
+        "registry_cached": true,
+        "source_file": "sources/structured_resolution_pilot/chembl/drug_indication/page_0041.json.gz",
+        "source_last_update": {
+          "date": "2018-04-05",
+          "type": "ACTUAL"
+        },
+        "source_pointer": "/drug_indications/395",
+        "sponsor": {
+          "class": "OTHER",
+          "name": "University of Florida"
+        },
+        "start": {
+          "date": "2015-03"
+        },
+        "status": "COMPLETED",
+        "title": "Oxytocin Trial in Prader-Willi Syndrome",
+        "why_stopped": null
+      },
+      "specific_primary_name_matches": [],
+      "ingredient_primary_matches": [],
+      "secondary_synonym_matches": [],
+      "flags": [
+        "no_exact_product_or_code_in_primary_intervention_name",
+        "no_matched_experimental_intervention",
+        "nonindustry_or_unspecified_lead"
+      ],
+      "analysis_event_accepted": false,
+      "source_warning": "Programme identity and role not established by a ChEMBL reference alone."
+    }
+  },
+  {
+    "candidate_pair_id": "EV-67697-3b6c836a2dfa",
+    "product": [
+      "Kizfizo"
+    ],
+    "indication": "Neuroblastoma",
+    "split": "control",
+    "new_links": 10,
+    "selected_link": {
+      "candidate_pair_id": "EV-67697-3b6c836a2dfa",
+      "vendor_product_id": "67697",
+      "product": [
+        "Kizfizo"
+      ],
+      "indication": "Neuroblastoma",
+      "split": "control",
+      "link": {
+        "arm_groups": [
+          {
+            "label": "Hu3F8, Irinotecan/Temozolomide and Sargramostim (HITS)",
+            "type": "EXPERIMENTAL"
+          }
+        ],
+        "chembl_drugind_id": 45636,
+        "conditions": [
+          "Neuroblastoma (NB)"
+        ],
+        "efo_id": "EFO:0000621",
+        "enrollment": {
+          "count": 48,
+          "type": "ACTUAL"
+        },
+        "interventions": [
+          {
+            "armGroupLabels": [
+              "Hu3F8, Irinotecan/Temozolomide and Sargramostim (HITS)"
+            ],
+            "name": "Irinotecan",
+            "type": "DRUG"
+          },
+          {
+            "armGroupLabels": [
+              "Hu3F8, Irinotecan/Temozolomide and Sargramostim (HITS)"
+            ],
+            "name": "temozolomide",
+            "type": "DRUG"
+          },
+          {
+            "armGroupLabels": [
+              "Hu3F8, Irinotecan/Temozolomide and Sargramostim (HITS)"
+            ],
+            "name": "Hu3F8",
+            "type": "BIOLOGICAL"
+          },
+          {
+            "armGroupLabels": [
+              "Hu3F8, Irinotecan/Temozolomide and Sargramostim (HITS)"
+            ],
+            "name": "GM-CSF",
+            "type": "DRUG"
+          }
+        ],
+        "mesh_id": "D009447",
+        "nct_id": "NCT03189706",
+        "new_to_baseline_disease_links": true,
+        "parent_chembl_id": "CHEMBL810",
+        "phases": [
+          "EARLY_PHASE1"
+        ],
+        "programme_event_accepted": false,
+        "registry_cached": true,
+        "source_file": "sources/structured_resolution_pilot/chembl/drug_indication/page_0004.json.gz",
+        "source_last_update": {
+          "date": "2026-07-06",
+          "type": "ACTUAL"
+        },
+        "source_pointer": "/drug_indications/489",
+        "sponsor": {
+          "class": "OTHER",
+          "name": "Memorial Sloan Kettering Cancer Center"
+        },
+        "start": {
+          "date": "2017-06-12",
+          "type": "ACTUAL"
+        },
+        "status": "ACTIVE_NOT_RECRUITING",
+        "title": "Study of Chemoimmunotherapy for High-Risk Neuroblastoma",
+        "why_stopped": null
+      },
+      "specific_primary_name_matches": [],
+      "ingredient_primary_matches": [
+        {
+          "name": "temozolomide",
+          "type": "DRUG",
+          "armGroupLabels": [
+            "Hu3F8, Irinotecan/Temozolomide and Sargramostim (HITS)"
+          ],
+          "arm_types": [
+            "EXPERIMENTAL"
+          ]
+        }
+      ],
+      "secondary_synonym_matches": [],
+      "flags": [
+        "no_exact_product_or_code_in_primary_intervention_name",
+        "nonindustry_or_unspecified_lead"
+      ],
+      "analysis_event_accepted": false,
+      "source_warning": "Programme identity and role not established by a ChEMBL reference alone."
+    }
+  },
+  {
+    "candidate_pair_id": "EV-4949-8937b847620a",
+    "product": [
+      "Amatuximab"
+    ],
+    "indication": "Mesothelioma",
+    "split": "control",
+    "new_links": 2,
+    "selected_link": {
+      "candidate_pair_id": "EV-4949-8937b847620a",
+      "vendor_product_id": "4949",
+      "product": [
+        "Amatuximab"
+      ],
+      "indication": "Mesothelioma",
+      "split": "control",
+      "link": {
+        "arm_groups": [
+          {
+            "label": "Arm 1",
+            "type": "EXPERIMENTAL"
+          },
+          {
+            "label": "Arm 2",
+            "type": "EXPERIMENTAL"
+          }
+        ],
+        "chembl_drugind_id": 56316,
+        "conditions": [
+          "Mesothelioma, Malignant"
+        ],
+        "efo_id": "EFO:0000588",
+        "enrollment": {
+          "count": 124,
+          "type": "ACTUAL"
+        },
+        "interventions": [
+          {
+            "armGroupLabels": [
+              "Arm 2"
+            ],
+            "name": "Placebo",
+            "type": "DRUG"
+          },
+          {
+            "armGroupLabels": [
+              "Arm 1"
+            ],
+            "name": "Amatuximab",
+            "type": "DRUG"
+          },
+          {
+            "armGroupLabels": [
+              "Arm 1",
+              "Arm 2"
+            ],
+            "name": "Pemetrexed",
+            "type": "DRUG"
+          },
+          {
+            "armGroupLabels": [
+              "Arm 1",
+              "Arm 2"
+            ],
+            "name": "Cisplatin",
+            "type": "DRUG"
+          }
+        ],
+        "mesh_id": "D008654",
+        "nct_id": "NCT02357147",
+        "new_to_baseline_disease_links": true,
+        "parent_chembl_id": "CHEMBL1742984",
+        "phases": [
+          "PHASE2"
+        ],
+        "programme_event_accepted": false,
+        "registry_cached": true,
+        "source_file": "sources/structured_resolution_pilot/chembl/drug_indication/page_0009.json.gz",
+        "source_last_update": {
+          "date": "2020-03-17",
+          "type": "ACTUAL"
+        },
+        "source_pointer": "/drug_indications/396",
+        "sponsor": {
+          "class": "INDUSTRY",
+          "name": "Morphotek"
+        },
+        "start": {
+          "date": "2015-11-03",
+          "type": "ACTUAL"
+        },
+        "status": "TERMINATED",
+        "title": "Study of the Safety and Efficacy of Amatuximab in Combination With Pemetrexed and Cisplatin in Subjects With Unresectable Malignant Pleural Mesothelioma (MPM)",
+        "why_stopped": "Due to business reasons"
+      },
+      "specific_primary_name_matches": [
+        {
+          "name": "Amatuximab",
+          "type": "DRUG",
+          "armGroupLabels": [
+            "Arm 1"
+          ],
+          "arm_types": [
+            "EXPERIMENTAL"
+          ]
+        }
+      ],
+      "ingredient_primary_matches": [
+        {
+          "name": "Amatuximab",
+          "type": "DRUG",
+          "armGroupLabels": [
+            "Arm 1"
+          ],
+          "arm_types": [
+            "EXPERIMENTAL"
+          ]
+        }
+      ],
+      "secondary_synonym_matches": [],
+      "flags": [],
+      "analysis_event_accepted": false,
+      "source_warning": "Programme identity and role not established by a ChEMBL reference alone."
+    }
+  },
+  {
+    "candidate_pair_id": "EV-1407-2952563c5895",
+    "product": [
+      "Spinraza"
+    ],
+    "indication": "Spinal muscular atrophy",
+    "split": "control",
+    "new_links": 1,
+    "selected_link": {
+      "candidate_pair_id": "EV-1407-2952563c5895",
+      "vendor_product_id": "1407",
+      "product": [
+        "Spinraza"
+      ],
+      "indication": "Spinal muscular atrophy",
+      "split": "control",
+      "link": {
+        "arm_groups": [
+          {
+            "label": "BIIB058 28 mg (Prior Maintenance Dose 28 mg)",
+            "type": "EXPERIMENTAL"
+          },
+          {
+            "label": "BIIB058 50/28 mg (Prior Maintenance Dose 12 mg)",
+            "type": "EXPERIMENTAL"
+          }
+        ],
+        "chembl_drugind_id": 112501,
+        "conditions": [
+          "Muscular Atrophy, Spinal"
+        ],
+        "efo_id": "EFO:0008525",
+        "enrollment": {
+          "count": 115,
+          "type": "ACTUAL"
+        },
+        "interventions": [
+          {
+            "armGroupLabels": [
+              "BIIB058 28 mg (Prior Maintenance Dose 28 mg)",
+              "BIIB058 50/28 mg (Prior Maintenance Dose 12 mg)"
+            ],
+            "name": "Nusinersen",
+            "otherNames": [
+              "BIIB058",
+              "Spinraza"
+            ],
+            "type": "DRUG"
+          }
+        ],
+        "mesh_id": "D009134",
+        "nct_id": "NCT04729907",
+        "new_to_baseline_disease_links": true,
+        "parent_chembl_id": "CHEMBL3301572",
+        "phases": [
+          "PHASE3"
+        ],
+        "programme_event_accepted": false,
+        "registry_cached": true,
+        "source_file": "sources/structured_resolution_pilot/chembl/drug_indication/page_0023.json.gz",
+        "source_last_update": {
+          "date": "2026-08-11",
+          "type": "ACTUAL"
+        },
+        "source_pointer": "/drug_indications/481",
+        "sponsor": {
+          "class": "INDUSTRY",
+          "name": "Biogen"
+        },
+        "start": {
+          "date": "2021-04-19",
+          "type": "ACTUAL"
+        },
+        "status": "COMPLETED",
+        "title": "A Study to Learn About the Long-Term Safety of Higher Doses of Nusinersen (BIIB058) Given as Injections to Participants With Spinal Muscular Atrophy (SMA) Who Took Part in an Earlier Nusinersen Trial (ONWARD)",
+        "why_stopped": null
+      },
+      "specific_primary_name_matches": [],
+      "ingredient_primary_matches": [
+        {
+          "name": "Nusinersen",
+          "type": "DRUG",
+          "armGroupLabels": [
+            "BIIB058 28 mg (Prior Maintenance Dose 28 mg)",
+            "BIIB058 50/28 mg (Prior Maintenance Dose 12 mg)"
+          ],
+          "arm_types": [
+            "EXPERIMENTAL"
+          ]
+        }
+      ],
+      "secondary_synonym_matches": [
+        {
+          "name": "Nusinersen",
+          "type": "DRUG",
+          "armGroupLabels": [
+            "BIIB058 28 mg (Prior Maintenance Dose 28 mg)",
+            "BIIB058 50/28 mg (Prior Maintenance Dose 12 mg)"
+          ],
+          "arm_types": [
+            "EXPERIMENTAL"
+          ]
+        }
+      ],
+      "flags": [
+        "no_exact_product_or_code_in_primary_intervention_name"
+      ],
+      "analysis_event_accepted": false,
+      "source_warning": "Programme identity and role not established by a ChEMBL reference alone."
+    }
+  },
+  {
+    "candidate_pair_id": "EV-202218-38e48b392aa4",
+    "product": [
+      "DSP-0390"
+    ],
+    "indication": "Glioma",
+    "split": "control",
+    "new_links": 1,
+    "selected_link": {
+      "candidate_pair_id": "EV-202218-38e48b392aa4",
+      "vendor_product_id": "202218",
+      "product": [
+        "DSP-0390"
+      ],
+      "indication": "Glioma",
+      "split": "control",
+      "link": {
+        "arm_groups": [
+          {
+            "label": "Single arm DSP-0390",
+            "type": "EXPERIMENTAL"
+          }
+        ],
+        "chembl_drugind_id": 156185,
+        "conditions": [
+          "High Grade Glioma",
+          "Glioblastoma Multiforme"
+        ],
+        "efo_id": "MONDO:0100342",
+        "enrollment": {
+          "count": 39,
+          "type": "ESTIMATED"
+        },
+        "interventions": [
+          {
+            "armGroupLabels": [
+              "Single arm DSP-0390"
+            ],
+            "name": "DSP-0390",
+            "type": "DRUG"
+          }
+        ],
+        "mesh_id": "D005910",
+        "nct_id": "NCT05023551",
+        "new_to_baseline_disease_links": true,
+        "parent_chembl_id": "CHEMBL5314914",
+        "phases": [
+          "EARLY_PHASE1"
+        ],
+        "programme_event_accepted": false,
+        "registry_cached": true,
+        "source_file": "sources/structured_resolution_pilot/chembl/drug_indication/page_0058.json.gz",
+        "source_last_update": {
+          "date": "2026-07-29",
+          "type": "ACTUAL"
+        },
+        "source_pointer": "/drug_indications/848",
+        "sponsor": {
+          "class": "INDUSTRY",
+          "name": "Sumitomo Pharma America, Inc."
+        },
+        "start": {
+          "date": "2021-09-08",
+          "type": "ACTUAL"
+        },
+        "status": "ACTIVE_NOT_RECRUITING",
+        "title": "Study of DSP-0390 in Patients With Recurrent High-Grade Glioma",
+        "why_stopped": null
+      },
+      "specific_primary_name_matches": [
+        {
+          "name": "DSP-0390",
+          "type": "DRUG",
+          "armGroupLabels": [
+            "Single arm DSP-0390"
+          ],
+          "arm_types": [
+            "EXPERIMENTAL"
+          ]
+        }
+      ],
+      "ingredient_primary_matches": [],
+      "secondary_synonym_matches": [],
+      "flags": [
+        "multiple_condition_scope",
+        "no_actual_positive_enrollment"
+      ],
+      "analysis_event_accepted": false,
+      "source_warning": "Programme identity and role not established by a ChEMBL reference alone."
+    }
+  },
+  {
+    "candidate_pair_id": "EV-223107-06cf81d09f22",
+    "product": [
+      "FYB206"
+    ],
+    "indication": "Non-Hodgkin lymphoma (NHL)",
+    "split": "control",
+    "new_links": 3,
+    "selected_link": {
+      "candidate_pair_id": "EV-223107-06cf81d09f22",
+      "vendor_product_id": "223107",
+      "product": [
+        "FYB206"
+      ],
+      "indication": "Non-Hodgkin lymphoma (NHL)",
+      "split": "control",
+      "link": {
+        "arm_groups": [
+          {
+            "label": "Part 1: Local Radiation + G100 5μg/tumor",
+            "type": "EXPERIMENTAL"
+          },
+          {
+            "label": "Part 1: Local Radiation + G100 10μg/tumor",
+            "type": "EXPERIMENTAL"
+          },
+          {
+            "label": "Part 2: Local Radiation + G100 10μg/tumor",
+            "type": "EXPERIMENTAL"
+          },
+          {
+            "label": "Part 2: Local Radiation + G100 10μg/tumor+Pembrolizumab 200mg",
+            "type": "EXPERIMENTAL"
+          },
+          {
+            "label": "Part 2: Local Radiation, G100 20 μg/tumor in Large Tumors",
+            "type": "EXPERIMENTAL"
+          },
+          {
+            "label": "Part 3: Local Radiation + G100 20μg/tumor",
+            "type": "EXPERIMENTAL"
+          },
+          {
+            "label": "Part 4: G100 20μg/tumor and pembrolizumab 200mg",
+            "type": "EXPERIMENTAL"
+          },
+          {
+            "label": "Part 5: G100 + Rituximab 375mg/m^2",
+            "type": "EXPERIMENTAL"
+          }
+        ],
+        "chembl_drugind_id": 71077,
+        "conditions": [
+          "Follicular Low Grade Non-Hodgkin's Lymphoma"
+        ],
+        "efo_id": "EFO:0005952",
+        "enrollment": {
+          "count": 52,
+          "type": "ACTUAL"
+        },
+        "interventions": [
+          {
+            "armGroupLabels": [
+              "Part 1: Local Radiation + G100 10μg/tumor",
+              "Part 1: Local Radiation + G100 5μg/tumor",
+              "Part 2: Local Radiation + G100 10μg/tumor",
+              "Part 2: Local Radiation + G100 10μg/tumor+Pembrolizumab 200mg",
+              "Part 2: Local Radiation, G100 20 μg/tumor in Large Tumors",
+              "Part 3: Local Radiation + G100 20μg/tumor",
+              "Part 4: G100 20μg/tumor and pembrolizumab 200mg",
+              "Part 5: G100 + Rituximab 375mg/m^2"
+            ],
+            "name": "G100",
+            "otherNames": [
+              "glucopyranosyl lipid A stable emulsion, GLA-SE"
+            ],
+            "type": "DRUG"
+          },
+          {
+            "armGroupLabels": [
+              "Part 2: Local Radiation + G100 10μg/tumor+Pembrolizumab 200mg",
+              "Part 4: G100 20μg/tumor and pembrolizumab 200mg"
+            ],
+            "name": "Pembrolizumab",
+            "otherNames": [
+              "Keytruda",
+              "MK-3475"
+            ],
+            "type": "DRUG"
+          },
+          {
+            "armGroupLabels": [
+              "Part 5: G100 + Rituximab 375mg/m^2"
+            ],
+            "name": "Rituximab",
+            "type": "DRUG"
+          }
+        ],
+        "mesh_id": "D008228",
+        "nct_id": "NCT02501473",
+        "new_to_baseline_disease_links": true,
+        "parent_chembl_id": "CHEMBL3137343",
+        "phases": [
+          "PHASE1",
+          "PHASE2"
+        ],
+        "programme_event_accepted": false,
+        "registry_cached": true,
+        "source_file": "sources/structured_resolution_pilot/chembl/drug_indication/page_0018.json.gz",
+        "source_last_update": {
+          "date": "2020-09-09",
+          "type": "ACTUAL"
+        },
+        "source_pointer": "/drug_indications/793",
+        "sponsor": {
+          "class": "INDUSTRY",
+          "name": "Immune Design, a subsidiary of Merck & Co., Inc. (Rahway, New Jersey USA)"
+        },
+        "start": {
+          "date": "2016-02-03",
+          "type": "ACTUAL"
+        },
+        "status": "TERMINATED",
+        "title": "Study of Intratumoral G100 With Or Without Pembrolizumab or Rituximab In Participants With Follicular Non-Hodgkin's Lymphoma (MK-3475-174/IMDZ-G142)",
+        "why_stopped": "Business reasons"
+      },
+      "specific_primary_name_matches": [],
+      "ingredient_primary_matches": [
+        {
+          "name": "Pembrolizumab",
+          "type": "DRUG",
+          "armGroupLabels": [
+            "Part 2: Local Radiation + G100 10μg/tumor+Pembrolizumab 200mg",
+            "Part 4: G100 20μg/tumor and pembrolizumab 200mg"
+          ],
+          "arm_types": [
+            "EXPERIMENTAL"
+          ]
+        }
+      ],
+      "secondary_synonym_matches": [],
+      "flags": [
+        "no_exact_product_or_code_in_primary_intervention_name"
+      ],
+      "analysis_event_accepted": false,
+      "source_warning": "Programme identity and role not established by a ChEMBL reference alone."
+    }
+  }
+]

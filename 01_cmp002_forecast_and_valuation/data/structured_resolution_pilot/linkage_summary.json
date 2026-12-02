@@ -1,0 +1,45 @@
+{
+  "molecules": 16809,
+  "drug_indications": 60055,
+  "all_inventory_product_mapping": {
+    "unique_parent_candidate": 23922,
+    "no_exact_match": 92026,
+    "ambiguous_multiple_parents": 702
+  },
+  "disease_labels_with_mesh_candidates": 334,
+  "cached_trials_scanned": 468712,
+  "sample_unique_referenced_trials": 15409,
+  "sample_trials_found_in_cache": 15367,
+  "split_results": {
+    "development": {
+      "n": 64,
+      "exact_parent_candidate": 39,
+      "disease_link_candidates": 24,
+      "additional_disease_link_candidates": 20,
+      "new_trial_pair_links": 480
+    },
+    "holdout": {
+      "n": 64,
+      "exact_parent_candidate": 34,
+      "disease_link_candidates": 22,
+      "additional_disease_link_candidates": 16,
+      "new_trial_pair_links": 409
+    },
+    "control": {
+      "n": 32,
+      "exact_parent_candidate": 25,
+      "disease_link_candidates": 18,
+      "additional_disease_link_candidates": 15,
+      "new_trial_pair_links": 270
+    }
+  },
+  "new_sample_trial_pair_candidates": 1159,
+  "validated_programme_outcomes": 0,
+  "new_pos_estimate": null,
+  "limitations": [
+    "Current source for identity/disease/trial discovery; not historical as-of outcome evidence",
+    "Trial links require intervention, formulation, disease-scope, comparator and timing review",
+    "Sample holdout is separated from development; no parameter fitting performed",
+    "Not a random estimate of entire inventory coverage; strata/controls must not be pooled as such"
+  ]
+}

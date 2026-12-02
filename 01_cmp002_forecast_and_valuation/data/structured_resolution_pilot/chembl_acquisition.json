@@ -1,0 +1,33 @@
+{
+  "tables": [
+    {
+      "endpoint": "molecule",
+      "total": 16809,
+      "pages": 17,
+      "filter": {
+        "max_phase__gte": "0.5",
+        "only": "molecule_chembl_id,pref_name,molecule_synonyms,molecule_type,molecule_hierarchy,max_phase,first_approval,withdrawn_flag",
+        "limit": 1000
+      }
+    },
+    {
+      "endpoint": "drug_indication",
+      "total": 60055,
+      "pages": 61,
+      "filter": {
+        "limit": 1000
+      }
+    }
+  ],
+  "status": {
+    "activities": 24527044,
+    "chembl_db_version": "ChEMBL_37",
+    "chembl_release_date": "2026-05-01",
+    "compound_records": 3824604,
+    "disinct_compounds": 2921148,
+    "publications": 101100,
+    "status": "UP",
+    "targets": 18552
+  },
+  "limits": "Two concurrent requests; at most three attempts; clinical molecules and drug-indications only, no activity/assay/structures. No clinical outcome inferred."
+}

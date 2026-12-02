@@ -1,0 +1,152 @@
+Structured-source resolution pilot — results and scaling decision
+
+Decision
+The public structured sources work and are cheap to retrieve. They improve
+identity checks and discovery of trial records, but their ingredient-level
+cross-references cannot be imported as programme histories without scope checks.
+The fixed pilot found both useful missing evidence and concrete false joins.
+No new broad PoS, approvals, failures or phase transitions have been inferred.
+
+What was executed
+1. Rebuilt an unrestricted Evaluate export with product/indication comments,
+   research codes, route, dosage form, originator, reference brand, subtype,
+   Orphanet/MeSH, status and date fields; stable IDs and repeated data enabled.
+   Initial report exceeded query limit by 56%. Removing duplicate data annotations
+   generated an export while preserving the explicitly selected narrative fields.
+   Chrome blocked its automated download (ERR_BLOCKED_BY_CLIENT). Manual CSV
+   handoff requested; the richer full export has NOT yet been retrieved or used.
+   Previous nine-product/59-pair richer export remains available and preserved.
+2. Acquired ChEMBL's 16,809 clinical-stage molecule records (max_phase>=0.5) and
+   60,055 drug-indication records, including aliases, hierarchy and source NCT IDs.
+   79 cached successful responses including release metadata; 49.7 MB decoded,
+   about 6.1 MB compressed. No bioactivity corpus, PDF extraction or paid access.
+3. Scanned the already-cached 468,712 CTG interventional trials. Built exact-term
+   MeSH mappings and reused the original trial records; no registry re-download.
+4. Ran exact RxNorm name checks for the fixed 160-record sample: 243 distinct
+   name queries and 87 concept lookups. No approximate matching or salt stripping.
+5. Captured five primary-source HTML documents to check identity contradictions,
+   and 12 targeted complete registry records for intervention/eligibility context.
+   Company-hosted Processa filing succeeded; direct SEC access was not retried.
+
+Full-inventory enrichment, NOT resolved PoS observations
+All 199,342 original candidate pairs and all 116,650 vendor products are retained.
+ChEMBL matching:
+  23,922 vendor products have one parent-molecule candidate;
+     702 have competing parent candidates;
+  92,026 have no exact clinical-table alias match.
+These candidate matches affect 64,566 inventory pairs. No-hit is unknown, not
+failure or an exclusion. Brand/generic evidence alone does not resolve a novel
+formulation, biosimilar, combination, vector or development-indication scope.
+
+Exact preferred MeSH terms plus existing Orphanet exact references now provide
+identifier candidates for 334 of 853 vendor disease labels, affecting 62,180 pairs.
+No parent-disease expansion, rarity assignment or prevalence imputation was made.
+Existing strict registry links/phase candidates are preserved as prior evidence,
+not silently promoted to independent validation.
+
+Frozen evaluation design and observed results
+Before enrichment, selected 128 records by deterministic hash: eight from each
+of four vendor status-claim groups crossed with four prior linkage groups.
+Status strata: marketed, clinical-stop, active-clinical, mixed/unknown. These are
+sampling labels based on vendor claims, NOT independently adjudicated outcomes.
+Linkage strata: strict anchor, disease link, product-only link, no link.
+64 development records and 64 held-aside records;32 separate known difficult
+controls. Total 160 distinct products/pairs, including 18 genetic medicines.
+Observed-entry dates:32 in 2010–2024,11 earlier,one 2025+/boundary,116 no strict
+entry anchor. Thus calendar-era balance is not fully established for the sample.
+The stratified sample and controls are not population-weighted coverage estimates.
+
+                                Development    Held aside    Controls
+Records                                  64            64          32
+Any ChEMBL parent candidate               39            34          25
+Drug-disease reference candidates         24            22          18
+Records gaining trial-link candidates     20            16          15
+Confirmed additional trial identity links  4             2           5
+
+There were 1,159 additional pair-trial reference candidates across 51 records.
+Reviewed ONE deterministically selected link for every one of those 51 records:
+11 confirmed scoped trial-identity links;40 selected links not accepted.
+This is NOT validation of all 1,159 references or an estimate of global precision.
+The held-aside results are exploratory: no complete independent gold-standard
+accuracy validation, sensitivity estimate or fitted confidence model is claimed.
+
+The 11 confirmed links cover seven clinical-stop-claim records, two active-claim
+records and two marketed-claim records. Examples:
+- PF-06291874/type 2 diabetes: additional Pfizer phase II monotherapy trial,
+  NCT02175121,172 actual enrollment; month-only start 2014-08 retained as such.
+- Amatuximab/mesothelioma: NCT02357147,124 actual enrollment, phase II; experimental
+  drug versus placebo added to common chemotherapy. Trial termination for business
+  reasons is NOT automatically a molecule-indication programme failure.
+- DSP-0390/glioma: NCT05023551 supplies a relevant high-grade-glioma subtype link.
+  Start is marked actual but enrollment 39 is estimated; no confirmed exposed count.
+- Starjemza/BAT2206: NCT04728360 is the actual biosimilar trial, unlike dozens of
+  originator-ustekinumab references. Keep biosimilar evidence in its own sensitivity.
+Academic studies, combined phases, repeat PK studies and postapproval extensions
+remain explicitly distinguished. A genuine trial link is not a phase transition.
+
+Identity corrections and contradictions
+Four case-level corrections/quarantines affect 17 inventory pairs:
+1. KPG-121: vendor generic lenalidomide must not import lenalidomide's history.
+   NCI explicitly calls KPG-121 a lenalidomide analog; sponsor identifies its own
+   CRL4-CRBN modulator. Distinct analogue, not the same approved molecule.
+   https://www.cancer.gov/publications/dictionaries/cancer-drug/def/lenalidomide-analog-kpg-121
+   https://www.kangpugroup.com/research_development/pipeline.html
+2. N-801/ALT-801: reject pemvidutide ChEMBL identity. Altor's ALT-801 is an IL2/TCR
+   fusion, and NCT01670994 explicitly describes that construct. Research-code
+   reuse even contaminated a curated source's drug-disease-trial association.
+   https://www.cancer.gov/publications/dictionaries/cancer-drug/def/il-2-recombinant-fusion-protein-alt-801
+   https://pubmed.ncbi.nlm.nih.gov/21994418/
+3. YH12852/PCS12852: quarantine the vendor revaprazan generic link. Company filing
+   identifies a selective5HT4 agonist, while the vendor record mixes that mechanism
+   with potassium ATPase inhibition. This is a documented identity contradiction,
+   not a claim that complete chemical-identity reconciliation is finished.
+   https://www.processapharmaceuticals.com/investors/sec-filings/all-sec-filings/content/0001493152-21-006807/form10-k.htm
+4. CTP-692/deutarserine: retain the specific molecule; reject inheritance of
+   undeuterated D-serine histories through ChEMBL's parent hierarchy. Parent
+   normalization can collapse development-relevant isotope differences.
+
+Other rejection mechanisms: original drug versus biosimilar; modified construct
+versus original antibody; oral versus inhaled/nasal formulation; experimental
+therapy versus active comparator; chemotherapy backbone; healthy volunteers;
+zero actual enrollment; broad disease versus a subtype; postapproval studies.
+The raw vendor/source claims remain intact. The new enriched master links to the
+correction ledger and prohibits pooled history acceptance; it does not rewrite
+the earlier release or silently replace its underlying source values.
+
+RxNorm usefulness and selection effects
+Exact concepts found for 72/160 sampled records. By status-claim group:
+marketed 31/41; clinical-stop 12/39; active 9/41; mixed/unknown 20/39.
+Useful for ingredient/brand distinctions; unsuitable as a cohort inclusion rule.
+Coverage strongly favors marketed products in this sample. No RxNorm match is
+not evidence against clinical entry. Typed ingredient concepts do not prove
+formulation identity, and many investigational constructs are absent.
+
+What can enter the analysis now
+- Four identity-correction flags and 11 reviewed trial-identity links can inform
+  cleaning/history reconstruction, with their recorded scope and limitations.
+- Current-source aliases and disease IDs can support retrieval. Current ChEMBL
+  maximum phase, RxNorm presence, vendor abandonment or trial termination cannot
+  independently enter the approved/failed denominator.
+- No new lifetime or ten-year PoS, no new BIO-style transition rates, and no
+  change to the older selected 319-molecule estimates in this release.
+
+Next step and stopping rule
+Import the prepared richer Evaluate CSV when the manual download is available.
+Use construct/research-code, sponsor and explicit route/reference-brand evidence
+to resolve identity before inheriting history. Disease identifiers are retrieval
+keys, not automatic subtype equivalence. Continue with dated regulatory labels
+and company-hosted programme-stop/restart disclosures for outcomes. Keep failed
+and unresolved strata represented. Do not scale unvalidated parent-level joins
+just to manufacture a larger resolved sample. Broad historical approvals/failures
+still require indication-scoped evidence; this pilot has not removed that gap.
+
+Reproducibility
+Data: data/structured_resolution_pilot/ (fixed_sample; all_sample_dispositions;
+chembl_product_candidates; disease_mesh_candidates; sample_enrichment_packets;
+triaged_new_links; manual_link_reviews; accepted_trial_identity_links;
+identity_corrections; enriched_full_inventory; summaries and verification).
+Sources: sources/structured_resolution_pilot/ (raw responses with URL/hash metadata).
+Scripts: structured_resolution_pilot.py; link_structured_resolution_pilot.py;
+fetch_rxnorm_resolution_pilot.py; verify_structured_source_cases.py;
+triage_structured_resolution.py; adjudicate_structured_pilot.py.
+No parallel agents, new paid service, bulk OCR or additional full trial download.

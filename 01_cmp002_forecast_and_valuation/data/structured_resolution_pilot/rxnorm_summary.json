@@ -1,0 +1,26 @@
+{
+  "sample_records": 160,
+  "distinct_name_queries": 243,
+  "concept_requests": 87,
+  "records_with_any_exact_concept": 72,
+  "by_vendor_status_stratum": {
+    "active_clinical_claim": {
+      "n": 41,
+      "matched": 9
+    },
+    "clinical_stop_claim": {
+      "n": 39,
+      "matched": 12
+    },
+    "marketed_claim": {
+      "n": 41,
+      "matched": 31
+    },
+    "mixed_or_unknown": {
+      "n": 39,
+      "matched": 20
+    }
+  },
+  "normalization": "Exact case-insensitive only (search=0). RxNav normalized search also strips salt forms, so it is deliberately not used for automatic matching.",
+  "programme_outcomes_added": 0
+}

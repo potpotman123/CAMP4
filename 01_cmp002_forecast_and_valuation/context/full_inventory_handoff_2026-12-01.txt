@@ -1,5 +1,29 @@
 Full inventory continuation | 1 December 2026
 
+LATEST CONTINUATION: see reports/structured_resolution_pilot.txt and
+data/structured_resolution_pilot/. User accepted structured-source sequence.
+No agents. Fixed160 sample (128hash-stratified,32controls); all199342 preserved
+in enriched_full_inventory.jsonl.gz.79ChEMBL responses:16809clinical molecules,
+60055drug-indications;23922unique-parent candidate products,702ambiguous,
+92026noexactmatch.334/853disease labels have MeSH candidates. RxNorm243names+
+87concept requests;72/160match, disproportionately marketed. Scanned cached
+registry, no census redownload.1159additional reference links across51sample
+pairs; reviewed one selected link perpair:11confirmed trial identities,40not
+accepted. This is NOT all1159 reviewed or an independent global accuracy rate.
+4identity corrections/quarantines affect17pairs:KPG121!=lenalidomide;
+N801/ALT801 AltorIL2fusion!=pemvidutide;YH12852 revaprazan generic quarantined
+pending reconciliation;CTP692deuteration prevents D-serine parent inheritance.
+11trial links include7clinical-stop-claim records, but0newprogramme outcomes/
+phase transitions/PoS. Manual review and correction ledgers have scope details.
+Richer Evaluate26field unrestricted export rebuilt; querylimit56%over resolved
+by removing duplicate field annotations. Actual CSV generated but Chrome
+ERR_BLOCKED_BY_CLIENT. User asked via async to click greenExcel->CSV on open
+ReportEditor, withoutRun. Full richer CSV NOT yet retrieved; pending handoff.
+Original9productpilot retained. NormalUI export only; noauthenticated API.
+Next: capture manualCSV, join stable IDs, use comments/reference brand/route
+to resolve specificity; phase/history outcomes need scoped evidence. Do not
+auto-import ChEMBL parent histories or accept assay/generic names as identity.
+
 USER: clean all199342 and build original funnel; explain bottleneck. No agents.
 Public source/vendor publication already authorized. Keep Project1 separate.
 
