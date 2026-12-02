@@ -1,0 +1,119 @@
+Cheap structured-data routes for resolving the expanded PoS inventory
+Prepared after full-inventory release 8ceb245; advisory discovery, not a new cohort release.
+
+Decision
+Prioritize information recovered per ambiguous identity/programme, rather than
+number of API responses. Several unknowns reflect conservative exact matching,
+coarse vendor labels and omitted enrichment fields, not demonstrated absence of
+source evidence. No wholesale expansion or new PoS estimation was run here.
+
+1. Expand the already-tested richer Evaluate export
+The nine-product pilot demonstrated accessible indication comments, product
+comments, research codes, reference brand, technology subtype, administration
+route, Orphanet codes, indication NDA/FDA dates and product Termination Date.
+Export with stable product/company/listing/indication IDs and join to the frozen
+inventory. This is an export route; Evaluate API access has not been established.
+Notes are vendor evidence and may be stale or infer abandonment from absence.
+Termination Date may mean rights disposal or marketed withdrawal, and a date's
+last day can be an imputed period end. It is not automatically programme failure.
+Event Analyzer source-linked event fields remain a potentially valuable pilot;
+full coverage/exportability are unproven. Upgrade pages do not establish access.
+Evidence: reports/evaluate_history_access_and_cleaning_2026-12-01.txt.
+
+2. ChEMBL as a curated molecule/disease/trial linkage source
+Use molecule synonyms, parent/salt relationships, molecule type and drug_indication
+references to obtain explicit NCT IDs and disease identifiers. Fetch clinical
+molecules/drug indications or cached unresolved-name batches, not all bioactivity
+data. One lookup per distinct molecule, then reuse across all candidate pairs.
+Live test succeeded: BIIB078 -> CHEMBL4650451, preferred name TADNERSEN SODIUM,
+type Oligonucleotide. drug_indication returns ALS, MeSH D000690,
+MONDO:0004976, and NCT03626012/NCT04288856; maximum phase for indication 1.0.
+This helps locate a failed-programme peer without relying on current brand names.
+It does NOT itself establish failure/date, FDA approval or a dated phase history.
+ChEMBL's underlying ClinicalTrials references are not independent validation of
+the same registry facts. Review scope and identity; coverage is not exhaustive.
+https://chembl.gitbook.io/chembl-interface-documentation/web-services/chembl-data-web-services
+
+3. RxNorm/RxNav for marketed brands, ingredients and formulations
+Use exact/normalized names and typed relationships among ingredients, branded
+products, strengths and forms. Retain distinct formulation and biologic/biosimilar
+identities even when they share ingredient terms. Approximate matches generate
+review candidates, never automatic merges. Investigational research-code coverage
+must be measured separately; do not use unmatched RxNorm records as exclusions.
+Live test: sildenafil -> RxCUI136411.
+https://lhncbc.nlm.nih.gov/RxNav/APIs/RxNormAPIs.html
+https://lhncbc-portal.lhcaws-prod-pub.nlm.nih.gov/RxNav/news/RxNormApproxMatch.html
+
+4. Use disease identifiers and existing trial fields before more collection
+The registry cache already includes derived MeSH condition terms. Combine those
+with ChEMBL's explicit drug-disease-trial links, Orphanet mappings already obtained,
+and OLS ontology synonyms/hierarchies (MeSH/MONDO/EFO where available). Disease
+normalization is done once per distinct label, not per candidate. Parent/subtype
+relations are not equivalence: a basket or broad 'other neurological indications'
+label cannot be converted into a particular rare disease without scoped evidence.
+Title, sponsor and compound-name compatibility can rank ambiguous links; name
+similarity alone cannot prove identity. Do not normalize away route, salts,
+combination components, construct names, doses that disambiguate arms, or mutation
+qualifiers. Specific healthy-volunteer metadata should supplement the title flag
+through targeted enrichment where necessary, not another complete download.
+https://www.ebi.ac.uk/ols4/defined-response-fields
+https://www.ebi.ac.uk/ols4/ols3help
+
+5. Structured labels for the approval queue
+Join existing FDA application/action dates to openFDA indications_and_usage text
+and DailyMed SPL XML. DailyMed provides label-version history and archived XML
+inside ZIP downloads, so many indication checks require neither PDFs nor OCR.
+Live test: openFDA Spinraza response supplied NDA209531, indications_and_usage,
+clinical studies and other sectioned text (effective_time20260331).
+Use the dated FDA action and appropriate historical indication scope together.
+A current label must not backdate a later indication; label effective/publication
+date is not approval date. SPL/openFDA text is submitted labeling, not guaranteed
+identical to FDA-approved labeling; reconcile discrepancies to FDA action/label.
+All marketed labels/OTC listings are not FDA approvals. Negative query is unknown.
+https://open.fda.gov/apis/drug/label/
+https://dailymed.nlm.nih.gov/dailymed/app-support-web-services.cfm
+
+6. Programme failures: bounded issuer-document extraction
+Use company-hosted HTML filings and HTML releases/feeds already known to be
+accessible. Retrieve an issuer document once, search locally for every known
+asset alias, then examine only relevant paragraphs and adjacent context. Use
+rules first, structured language-model extraction only for ambiguous snippets.
+Record asset, disease, trial-vs-programme scope, event, event date/precision,
+announcement date, announced/planned/inferred certainty, quote and source link.
+Separate discontinued molecule, stopped trial, transferred rights, replacement
+molecule and same-molecule restart. Missing pipeline mentions do not prove failure.
+No universal public company-discontinuation API was established. SEC submissions
+API is a filing index; companyfacts is financial XBRL, not a drug-status database.
+Direct SEC403 remains unresolved; use company-hosted sources, no repeat access
+probing or assumed solution. AACT is a convenient repackaging of CTG and offers
+snapshots, but is not independent programme-outcome evidence. Do not redownload
+the registry simply to change its container format.
+https://www.sec.gov/search-filings/edgar-application-programming-interfaces
+https://aact.ctti-clinicaltrials.org/landing
+
+Suggested sequence and guardrails
+- First: richer Evaluate export + ChEMBL crosswalk + existing-cache disease IDs.
+- Alongside approval-label resolution, maintain a failed/unresolved disclosure
+  branch; do not let easiest-to-document approvals dominate enrichment.
+- Cache by molecule, disease, application, issuer/document and label version;
+  apply results to all affected pairs while retaining scope and provenance.
+- Deterministic exact identifiers first. Multi-field probabilistic matching ranks
+  unresolved candidates; confidence scores require calibration against reviewed
+  links. Correlated source agreement is not multiple independent confirmations.
+- Before a large run, use a fixed 100-200-record stratified evaluation across
+  approvals, failed claims, active and unknown; recent/older entrants; small
+  molecules and genetic medicines. Include adversarial identity/formulation,
+  sponsor-transfer, basket and healthy-volunteer cases. Retain a held-out portion.
+- Measure validated additional identities/events, false merges, wrong disease or
+  outcome assignments, unresolved remainder and requests/model tokens per valid
+  resolution. Count improvements to failure capture separately from approvals.
+- Scale only routes that deliver actual validated information cheaply. No claimed
+  percentage reduction in uncertainty before the pilot. No new paid data, bulk
+  collection, model fitting, OCR or parallel agents initiated by this advisory.
+
+Access check notes
+Four small live requests succeeded: ChEMBL molecule; ChEMBL drug_indication;
+RxNav normalized sildenafil; openFDA Spinraza label. DailyMed/OLS/AACT were
+documentation-reviewed, not bulk-tested. Europe PMC documentation returned403
+in the web reader; that does not establish its API is blocked. Literature APIs
+remain secondary because publication is not comprehensive programme surveillance.

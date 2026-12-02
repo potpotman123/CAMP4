@@ -1,0 +1,34 @@
+{
+  "context": "Bounded advisory checks after full-inventory release 8ceb245; no inventory outcomes changed",
+  "live_tests": [
+    {
+      "source": "ChEMBL molecule",
+      "url": "https://www.ebi.ac.uk/chembl/api/data/molecule.json?molecule_synonyms__molecule_synonym__iexact=BIIB078&limit=3",
+      "succeeded": true,
+      "response_bytes": 1447,
+      "observed": {"molecule_chembl_id": "CHEMBL4650451", "pref_name": "TADNERSEN SODIUM", "molecule_type": "Oligonucleotide", "max_phase": "1.0", "aliases": ["BIIB-078", "Biib078", "BIIB078", "Tadnersen sodium"]}
+    },
+    {
+      "source": "ChEMBL drug indication",
+      "url": "https://www.ebi.ac.uk/chembl/api/data/drug_indication.json?molecule_chembl_id=CHEMBL4650451&limit=10",
+      "succeeded": true,
+      "observed": {"drugind_id": 143576, "efo_id": "MONDO:0004976", "efo_term": "amyotrophic lateral sclerosis", "mesh_id": "D000690", "max_phase_for_ind": "1.0", "nct_ids": ["NCT03626012", "NCT04288856"]}
+    },
+    {
+      "source": "RxNav",
+      "url": "https://rxnav.nlm.nih.gov/REST/rxcui.json?name=sildenafil&search=2",
+      "succeeded": true,
+      "response_bytes": 35,
+      "observed": {"rxnormId": ["136411"]}
+    },
+    {
+      "source": "openFDA label",
+      "url": "https://api.fda.gov/drug/label.json?search=openfda.brand_name%3A%22SPINRAZA%22&limit=1",
+      "succeeded": true,
+      "response_bytes": 82124,
+      "observed": {"application_number": ["NDA209531"], "has_indications_and_usage": true, "has_clinical_studies": true, "effective_time": "20260331"}
+    }
+  ],
+  "documentation_only": ["DailyMed SPL XML and archived versions", "OLS disease synonyms and hierarchies", "AACT database and snapshots", "SEC filing index versus financial XBRL"],
+  "limitations": ["Selective feasibility examples, not coverage/accuracy validation", "Observed response summaries saved; full response bodies were not archived in this advisory check", "No new approvals, failures, entry dates or phase transitions accepted", "No general API for company programme discontinuations established", "Existing direct SEC403 unresolved"]
+}
