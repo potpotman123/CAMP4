@@ -1,0 +1,112 @@
+IQVIA Global R&D Trends 2026: relevance to the CMP-002 PoS study
+Reviewed 2 December 2026 | user-supplied March 2026 report
+
+Answer
+Yes. Printed pp.98-100 (PDF pages100-102) disclose sources and methodology.
+Printed pp.59-62 (PDF pages61-64) contain recent success-rate benchmarks and
+important chart footnotes. This improves our methodological options and supplies
+newer broad benchmarks, but does not provide programme-level data or eliminate
+the need to resolve our inventory's identities and indications.
+
+What the report explicitly does
+1. Unit: unique investigational drug-indication combination (pp.56,99).
+   One molecule developed in two diseases supplies two programme observations.
+   The report does not give a complete molecule clustering/dependence protocol.
+2. Estimator: phase progressions divided by progressions plus terminations with
+   outcomes in the analysis period; multiply the component phase rates to obtain
+   a Phase I-to-approval composite (p.99, Exhibit46 p.59). This is a calendar-window
+   transition estimate, not an inception cohort's observed lifetime approval share.
+   Still-unresolved episodes do not enter a resolved-outcome denominator, although
+   an otherwise ongoing programme can contribute an earlier completed transition.
+3. Missing terminal outcomes: termination is inferred after two years since the
+   most recent development event without further information. Examples of events
+   include company disclosure, pipeline listing and clinical-trial change (p.99).
+   This is an explicitly assumed outcome, not a universally verified failure.
+4. Termination timing: established terminations are estimated to have occurred
+   no later than the 95th-percentile phase duration of progressed programmes
+   (p.99). This addresses delayed visibility of stops. It is not stated as a rule
+   that every active long-duration programme automatically fails at that age.
+   Full implementation details, strata and sensitivity results are not supplied.
+5. Data: programme success uses Citeline Pharmapremia; trial volume/complexity
+   uses Trialtrove. Pharmapremia supplies development histories derived from
+   disclosures and other materials. Trialtrove is described as using more than
+   40000 sources with analyst support (p.98). IQVIA therefore starts from curated
+   historical sources, not just a current-status inventory plus exact NCT matches.
+6. Geography: although the Pharmapremia regulatory data are US-based, IQVIA adds
+   major submissions/approvals in the EU, Japan and China (p.99). These reported
+   composites are not directly the FDA-only endpoint in our frozen study.
+7. Trial inclusion: industry-sponsored interventional Phase I-III, excluding
+   device-only, generic bioequivalence, biosimilar and natural-product trials;
+   database fields plus independent keyword rules are used (p.99; p.26 footnote).
+   These are explicitly TRIAL-metric rules. Do not assume that every detail is
+   an exhaustively documented inclusion rule for the separate Pharmapremia
+   programme-success dataset.
+
+Recent published benchmark observations (rounded report values)
+Group                              2016-2020    2021-2025    Printed page
+All programmes                          9%           8%          59
+Rare diseases, including oncology      12%           9%          61
+Rare diseases, excluding oncology      17%          12%          61
+Neurology/psychiatry                     8%           9%          61
+RNA and oligonucleotides                13%          10%          60
+Small molecules                         8%           8%          60
+Biologics                              10%           8%          60
+
+The 2025-only all-programme composite is9%, distinct from the 2021-2025 pooled8%.
+The latter component rates are47%,30%,56%,96%; their rounded product is7.58016%,
+consistent with a reported8%. This is an arithmetic check, not independent
+validation. Never multiply or blend the overlapping disease/modality group rates
+as though they were independent risk factors or progressively nested CMP cohorts.
+RNA/oligonucleotides is not intrathecal ASOs in rare neurodevelopmental disorders.
+Neurology/psychiatry is not neurology alone. These are Phase I-entry benchmarks,
+not a directly measured preclinical CMP-002 lifetime PoS. The report's17% older
+non-oncology rare estimate should not be conflated with BIO's17% for a different
+period/methodology merely because the displayed values match.
+
+Further useful precedent for a focused audit
+Exhibit75, p.89 (PDF91), uses a company-based shortlist followed by individual
+assessment of each programme's AI/ML contribution, on top of the curated broad
+database. It explicitly withholds late-stage/composite estimates where there
+are too few transitions. This supports targeted manual classification for a
+small custom comparator set and withholding unsupported close-peer estimates;
+it does not establish that a convenience sample yields unbiased broad PoS.
+
+Implications for our plan — interpretation, not changes already executed
+The report makes a less expensive route available: use these modern published
+benchmarks as external broad comparators and concentrate original adjudication
+on the narrower CNS/ASO/restoration groups. If independent broad estimates remain
+required, use a designed probability sample or obtain curated historical event
+data. The report does not show that our current 100k-candidate manual approach
+scales or that our 200-case diagnostic design estimates its cost reliably.
+
+An IQVIA-like missing-outcome rule can be an explicit sensitivity, rather than
+requiring a primary-source stop announcement for every programme. Keep separate
+fields for confirmed cessation, presumed inactivity-based cessation, active and
+unresolved. Missing registry linkage or unsuccessful searching is not two years
+of demonstrated inactivity: the last-event date and surveillance coverage must
+first be credible. Check restarts and alternative inactivity thresholds. An
+ongoing long trial can have sparse publicity; an administrative registry update
+also need not establish renewed clinical development.
+
+The 95th-percentile rule requires a reference distribution of phase durations
+and transparent handling of delayed reports; we cannot implement it by setting
+all unknown programmes to failed. It should remain separate from our finite-
+horizon approval analysis, whose event/censoring rules answer a different question.
+
+Remaining methodological gaps in this report
+The relevant broad success-rate exhibits do not report transition counts,
+confidence intervals, complete rare-disease classification rules, or full rules
+for combined phases, skipped phases, molecule aliases, restarts, global approvals
+and indication splitting. They are useful published benchmarks, not a sufficient
+raw dataset for reproducing our requested nested funnel. Do not fit a precise
+statistical blend using these rounded rates as if denominators were known.
+
+Status / provenance
+No cohort status, phase event, PoS estimate or 200-case selection was changed.
+No new external collection, paid access, OCR, model fitting or agents. Embedded
+text was extracted locally; complete methods page99 and benchmark pages59-61
+were also visually inspected to confirm chart labels and period assignments.
+Original PDF and hash: sources/iqvia_global_rd_trends_2026/source_manifest.json.
+Machine-readable observations: data/iqvia_2026_pos_methods/benchmarks.json.
+This supersedes the earlier pos_three_tier_synthesis.txt access limitation: the
+full report is now available from the user and the recent rates are verified.
