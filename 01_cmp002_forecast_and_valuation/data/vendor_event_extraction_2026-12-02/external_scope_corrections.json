@@ -1,0 +1,40 @@
+[
+  {
+    "candidate_pair_id": "EV-43975-17d79a8b67ec",
+    "action": "suppress_presumed_termination",
+    "reason": "Indian approval reported; global programme failure contradicted. FDA outcome and US development intent remain unresolved.",
+    "source_ids": [
+      "pneuteger_india_authorization",
+      "pneuteger_recommendation"
+    ],
+    "replacement_status": "non_US_authorization_reported"
+  },
+  {
+    "candidate_pair_id": "EV-63821-01c62d9cc830",
+    "action": "hold_indication_scope",
+    "reason": "Acute alcohol-intoxication study and alcoholic hepatitis are not alcohol dependence. Company cessation disclosure cannot fix the original indication mapping.",
+    "source_ids": [
+      "adx_alcohol_challenge",
+      "adx_discontinuation"
+    ]
+  },
+  {
+    "candidate_pair_id": "EV-63821-b1d7345505f4",
+    "action": "replace_presumed_with_reported_stop",
+    "phase": 2,
+    "date": "2025-10-28",
+    "reason": "PhaseII alcoholic-hepatitis study and commercial clinical-development cessation are explicit; disclosure date is decision-known-by.",
+    "source_ids": [
+      "adx_discontinuation"
+    ]
+  },
+  {
+    "candidate_pair_id": "EV-40247-d2d90c9ba194",
+    "action": "support_clinical_intent_keep_inactivity_assumed",
+    "reason": "Healthy-volunteer PhaseI belongs to a sponsor-documented CKD programme. Clinical hold was followed by restart; final cessation remains assumed, not independently established.",
+    "source_ids": [
+      "bi655088_indication_and_restart",
+      "bi655088_first_human_date"
+    ]
+  }
+]

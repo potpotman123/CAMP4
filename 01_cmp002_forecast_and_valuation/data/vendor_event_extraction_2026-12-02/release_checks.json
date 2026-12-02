@@ -1,0 +1,25 @@
+{
+  "checks": {
+    "both_scripts_parse": true,
+    "external_correction_references_resolve": true,
+    "additional_primary_references_resolve": true,
+    "all_36_archived_comment_checks_pass": true,
+    "all_reconciliation_checks_pass": true,
+    "working_counts_reconcile": true,
+    "no_unverified_geography_promoted": true,
+    "working_external_sources_resolve": true,
+    "full_coverage_reconciles": true,
+    "clinical_rarity_counts_reconcile": true
+  },
+  "new_broad_PoS": null,
+  "script_sha256": {
+    "extract_vendor_development_events.py": "ab3337a39d77d5741258e0d21c0ad1dba94f25af44db2c1269658440e65f5cf2",
+    "reconcile_vendor_event_evidence.py": "6d019ed3007f6db67fa938b0cdde30bdf699fb083d7c3c486358580704959adc"
+  },
+  "working_evidence_counts": {
+    "presumed_termination_2y": 19165,
+    "vendor_supported_progression": 10852,
+    "reported_termination": 7148
+  },
+  "note": "Integrity checks are not independent validation of clinical outcomes or extraction accuracy."
+}

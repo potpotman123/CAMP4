@@ -1,0 +1,34 @@
+Current Project 1 continuation — full-inventory dated evidence, 2 December 2026
+
+Read reports/vendor_history_data_recovery_2026-12-02.txt and the current IQVIA-style
+protocol. New data/source directories: vendor_event_extraction_2026-12-02.
+All 199342 raw candidates preserved; 191389 comments processed. 30118 candidates
+have extracted clinical activity. Working evidence:37165 programme-phase rows /
+36373 vendor candidate pairs;19165 presumed stops,7148 reported stops,10852
+progression/approval observations across all dates. Not final eligible programmes.
+No broad PoS: early-phase advancement ascertainment remains severely incomplete.
+
+36 frozen extraction checks, three errors corrected;36 source pointers verified;
+eight fixed inactivity reviews;ten reconciliation checks. Not external validation
+of overall extraction accuracy. Seven web queries only; no new bulk/OCR/paid/agents.
+Pneuteger presumed failure suppressed (Indian approval);ADX alcohol-dependence
+scope held;alcoholic-liver-disease cessation corroborated;BI655088 CKD intent and
+restart established, later cessation remains presumed. Primary references and
+five additional events are saved. Do not propagate stops across other indications.
+
+Working rarity uses provisional vendor-negative labels:clinical12958 rare-reference,
+51355 provisionally nonrare,36615 unknown. Preserve original masks; positive vendor
+flags for broad AD/PD are not disease-wide rarity. No new US prevalence validation.
+
+Scripts:extract_vendor_development_events.py then reconcile_vendor_event_evidence.py.
+Frozen reviews/corrections are separate inputs. No source deletion; current snapshot
+allows retrospective knowledge;outcome cutoff2026-11-16. No95th-percentile timing
+adjustment yet. All working regulatory_geography_verified flags are false.
+
+Next:bounded recovery of progression histories using existing trial cache/vendor
+activity;assess successes and stops together. Avoid another failure-only sample or
+approval-backfilled transition dates. Identity/eligibility/geography remain partial.
+User allows practical assumptions and bounded inexpensive work;ask before expensive
+expansion. No parallel agents. Public vendor-data publication remains authorized.
+The intensive200-case proposal remains unexecuted;do not reopen old SEC403 loops
+or redownload the full trial cache. Earlier319-panel estimates remain separate.

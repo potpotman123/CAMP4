@@ -1,0 +1,56 @@
+{
+  "original_inventory_preserved": 199342,
+  "comments_read": 191389,
+  "dated_observation_counts": {
+    "phase_results_or_completion": 15730,
+    "phase_mention_only": 22669,
+    "other_dated_statement": 84287,
+    "forecast_or_mixed_clause": 35633,
+    "stop_scope_unspecified": 4121,
+    "commercial_or_transfer": 14121,
+    "last_mentioned_assertion": 62977,
+    "phase_activity_reported": 24088,
+    "phase_start_reported": 9148,
+    "reported_programme_stop": 10931,
+    "US_approval_text_candidate": 8698,
+    "US_regulatory_submission_reported": 2008,
+    "trial_stop_only": 1015,
+    "healthy_volunteer_phase_activity": 733,
+    "commercial_or_partner_stop": 454,
+    "vendor_presumed_stop": 4122,
+    "permission_or_mixed_phase_clause": 1334,
+    "FDA_approval_date_field": 16389,
+    "NDA_submission_date_field": 7183
+  },
+  "coverage": {
+    "with_any_dated_observation": 121700,
+    "with_pre_cutoff_observation": 121666,
+    "with_clinical_activity": 30118,
+    "with_absence_assertion": 60847
+  },
+  "outcome_candidate_counts": {
+    "presumed_termination_2y": 20119,
+    "phase_progression_candidate": 618,
+    "FDA_approval_date_field": 10518,
+    "NDA_submission_date_field": 6137,
+    "reported_stop_candidate": 9551
+  },
+  "inactivity_dispositions": {
+    "vendor_inactivity_rule_candidate": 20119,
+    "live_or_marketed_listing_conflict": 2965,
+    "no_unique_clinical_stopping_phase": 37093,
+    "higher_phase_elsewhere_in_history": 59,
+    "two_year_interval_not_elapsed": 583,
+    "identity_hold": 11,
+    "regulatory_activity_conflict": 17
+  },
+  "new_external_requests": 0,
+  "new_PoS": null,
+  "limitations": [
+    "Rule-based vendor extraction with preserved provenance; not comprehensive independently validated programme histories.",
+    "No inactive inference from search failure; presumed cessation requires explicit dated absence assertion and consistent status.",
+    "Combined phases, forecast clauses, healthy-volunteer scope, commercial events and identity conflicts remain separately visible.",
+    "No 95th-percentile backdating applied without a validated phase-duration distribution.",
+    "Prior disease/identity eligibility and sampling gates remain; do not calculate broad PoS by treating extracted records as representative."
+  ]
+}

@@ -1,0 +1,96 @@
+Full-inventory history recovery — 2 December 2026
+
+We processed the existing 199,342-candidate inventory and 191,389 vendor comment
+records, then used seven targeted external searches to check selected conflicts.
+This recovers a substantial working evidence layer without requiring manual
+reconstruction of every programme. It does not yet support an unbiased broad PoS.
+
+What is now available
+
+All 199,342 candidates remain preserved. Dated observations are available for
+121,700 candidates; 30,118 have extracted reports of clinical activity. After
+consolidation and conflict checks, the working table contains 37,165 distinct
+vendor-candidate/phase rows covering 36,373 candidate drug–indication pairs:
+
+  19,165 presumed cessations under the two-year inactivity rule;
+   7,148 reported cessations, mainly vendor-supported rather than independently
+         verified programme failures;
+  10,852 progression/approval observations, predominantly regulatory approvals.
+
+These are evidence counts across all dates, not 37,165 unique drugs, final
+eligible programmes or an approval-rate denominator. Vendor product identities,
+formulations, geography and indication scope remain incompletely reconciled.
+
+The two-year inference requires an explicit dated absence assertion, a consistent
+clinical stopping phase, and no identified live-listing, subsequent-activity or
+regulatory conflict. An unsuccessful search does not qualify. A reported stop
+takes precedence over a presumed stop for the same candidate/phase. Commercial
+withdrawals, partner exits, trial stops, forecasts and combined-phase labels are
+separated. Post-approval activity and contradictory stop/progression histories
+are held out. These rules implement a provisional vendor-supported inactivity
+assumption, not independent surveillance of all development activity.
+
+Dates remain intervals when only a month/year is known. Event cutoff remains
+16 November 2026; the December source snapshot can contain retrospective knowledge.
+The 95th-percentile phase-duration adjustment described by IQVIA is not applied:
+we do not yet have a trustworthy reference distribution. Stop timing currently
+uses the dated statement or two-year inference interval, explicitly marked.
+
+Shared disease classifications
+
+Within 100,928 preliminary clinical candidates, 12,958 retain the existing rare-
+disease reference match. A separate working screen classifies 51,355 as provisionally
+nonrare using vendor-negative disease labels, leaving 36,615 unresolved instead
+of 87,970. This is a vendor-assisted sensitivity, not new US prevalence validation.
+Broad labels and conflicts remain unresolved; original classifications are intact.
+The vendor's positive rare flag cannot be used wholesale: general Alzheimer's and
+Parkinson's labels link to rare subtypes rather than establishing disease-wide rarity.
+
+Source checks that changed interpretation
+
+Pneuteger15: a BIRAC government report describes Indian market authorization.
+Its presumed failure is suppressed; neither FDA approval nor US development intent
+is established. The exact authorization date remains unknown. A separate primary
+source supplies a June 2021 Phase III start.
+
+ADX629: acute alcohol-intoxication testing is not an alcohol-dependence treatment
+programme. That pair is held for indication scope. For the separate alcoholic-
+liver-disease pair, the sponsor's 28 October 2025 disclosure supports cessation
+after Phase II testing. Potential investigator-led Sjogren-Larsson testing was
+excepted; this is not a blanket permanent molecule-wide failure.
+
+BI655088: a sponsor prospectus establishes CKD development intent despite healthy-
+volunteer Phase I testing, and records a restart after a hold. Later cessation
+remains an assumption. A March/April 2016 entry-date discrepancy is preserved.
+
+Primary URLs, locations and access limitations are in the source manifest. Some
+PDF evidence was available as indexed primary-source passages; no OCR was used.
+
+Checks and practical limits
+
+A fixed 36-excerpt extraction review found three categorization errors, now
+corrected. All 36 excerpts trace to archived comments. Eight fixed inactivity
+cases received scoped reviews; these small, exploratory checks are not a
+representative estimate of accuracy. Ten reconciliation checks pass.
+
+The decisive remaining problem is unequal recovery of successes and stops.
+For 2021–2025, the current working evidence contains only 48 Phase I-to-II
+advances against 678 reported and 3,677 presumed Phase I cessations. This is
+evidence of incomplete historical extraction, not a credible clinical success
+rate. Multiplying these unbalanced phase ratios would manufacture a downward bias.
+
+The next useful work is recovery of advancement histories from the existing trial
+cache and broader dated vendor activity, with explicit inferred versus observed
+transition dates. It should be tested on a bounded, outcome-balanced sample before
+expansion. Shared identity, geography and disease mappings remain necessary; we do
+not need perfect first-dose dates or primary-source confirmation of every assumed
+cessation. No intensive 200-case review, paid collection or new bulk scrape began.
+
+Model use: retain these records as provisional historical evidence and assumption
+inputs. No new broad PoS, tighter-filter PoS or calibrated CMP-002 PoS is reported.
+
+Data: ../data/vendor_event_extraction_2026-12-02/
+Sources: ../sources/vendor_event_extraction_2026-12-02/evidence_manifest.json
+Method: ../protocol/pos_iqvia_style_adoption_2026-12-02.txt
+Reproduction: scripts/extract_vendor_development_events.py, followed by
+scripts/reconcile_vendor_event_evidence.py. Both use existing local data.
