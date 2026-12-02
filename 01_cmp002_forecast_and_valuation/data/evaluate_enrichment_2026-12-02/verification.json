@@ -1,0 +1,42 @@
+{
+  "checks": [
+    {
+      "check": "every prior field unchanged in all 199342 rows",
+      "passed": true
+    },
+    {
+      "check": "all 17 prior identity-quarantined pairs retained",
+      "passed": true
+    },
+    {
+      "check": "lossless archive matches original download hash",
+      "passed": true
+    },
+    {
+      "check": "all fixed-sample field values and source scopes verified",
+      "passed": true
+    },
+    {
+      "check": "six accepted scoped trial links have actual positive enrollment/start",
+      "passed": true
+    },
+    {
+      "check": "no accepted programme outcomes or resolved phase transitions",
+      "passed": true
+    },
+    {
+      "check": "zero-enrollment AML trial explicitly rejected",
+      "passed": true
+    },
+    {
+      "check": "all 13 manually read vendor cases have source text",
+      "passed": true
+    }
+  ],
+  "source_field_observations_checked": 3190,
+  "distinct_source_records_checked": 906,
+  "manual_trial_reviews": 15,
+  "new_scoped_trial_identity_links": 6,
+  "new_programme_outcomes": 0,
+  "limitations": "Retention/source checks and a bounded exploratory interpretation audit. Not an accuracy estimate for the full universe."
+}

@@ -1,0 +1,134 @@
+Full Evaluate export received, reconciled and linked
+2 December 2026 | Project 1 | Historical outcome cutoff remains 16 November 2026
+
+RESULT
+The manual download succeeded. All 199,342 original candidate records are
+preserved, with new evidence attached. This is a completed full-export import
+and evidence-linkage pass, not a completed all-drugs PoS cohort.
+
+WHAT THE DOWNLOAD CONTAINS
+741,139 CSV records: 390,725 indication-bearing records and 350,414 ancillary
+records. Repeated company listings and product attributes explain the larger
+row count; they are not independent drug-indication observations.
+
+All 116,650 baseline product IDs are present. All 199,292 baseline candidates
+with a named indication match. The other 50 already lacked an indication; their
+products remain present and their original candidate records are retained.
+Two newly appearing product-indication pairs are held separately for discovery:
+99mTc-SC/breast cancer and IBEX011/impulse-control disorders. They are not added
+automatically to an inception cohort or PoS denominator.
+
+The original 291.9 MB CSV is archived losslessly as a 37.2 MB gzip with its hash,
+header and provenance. Every old master field, all five previously accepted
+current-status annotations and the 17 identity-quarantined pairs are retained.
+
+NEW EVIDENCE AVAILABLE ACROSS THE FULL INVENTORY
+- 143,949 named-indication candidates have substantive indication comments.
+- 44,777 products have product comments; 21,920 have detailed route fields.
+- 3,379 products have a Reference Brand. This helps distinguish products from
+  their references, but is not itself a biosimilar classification or merge rule.
+- 18,323 termination claims concern company-product listings across 13,041
+  products. They can represent rights transfers or marketed discontinuation;
+  none is automatically converted into a drug-indication failure.
+- 92,382 product-MeSH associations retained at product scope. Physical alignment
+  beside an indication in the export is not a disease-equivalence crosswalk.
+- The fixed 160-record pilot now has indication comments for 124 records.
+  Coverage includes 34/39 clinical-stop claims and 30/39 mixed/unknown claims.
+  This stratified/purposive sample is not population-weighted validation.
+
+WHY THESE COMMENTS CANNOT SIMPLY FILL A FAILED COLUMN
+71,727 candidates have comments with assumed-abandonment or not-mentioned-since
+wording. 86,707 have some stop/suspension wording; these sets overlap. Neither
+number counts confirmed failed programmes. Dates, forecasts and trial-level
+events frequently coexist in one paragraph. Keyword screens produce review
+leads, not scientific classifications or event dates.
+
+Thirteen source-linked comment cases were read and interpreted. Examples:
+Ramorelix is explicitly assumed abandoned; Photofrin notes describe rights
+transactions; Sogroya combines assumed abandonment with later trial activity;
+KPG-121 has IND permission for a later trial, not proof that it started;
+GTX-102 notes mix a trial-result claim, other trial activity and broker forecasts.
+CTP-692 is explicitly deuterated D-serine, supporting the existing separation
+from ordinary D-serine. N-801's scTCR/IL2 construct remains distinct from the
+other ALT-801, pemvidutide. No new programme failure is accepted from this export.
+
+DIRECT TRIAL REFERENCES: AN INEXPENSIVE LINKAGE GAIN
+857 candidates cite 711 distinct NCT IDs, producing 883 pair-trial references.
+709 IDs / 881 references are in the existing all-status registry cache. Of
+these, 740 pair-trial references across 717 candidates were absent from the
+previous family/disease linkage. This is additional retrieval coverage, not
+740 newly verified histories. No new external requests or OCR were needed.
+
+571 references have an exact product/research-alias match; 110 have an exact
+indication-text match; 71 have both. Exact wording is intentionally conservative
+and misses valid synonyms. Conversely, vendor citations and exact names can
+still concern a comparator, formulation or wrong scope. Seventy-two retrieved
+references have registry versions later than the cutoff or without a usable
+version date; they must not silently enter the frozen historical analysis.
+
+Fifteen trial cases were reviewed. Six scoped trial-identity links are accepted:
+- CTP-692 / schizophrenia: NCT04158687, Phase II, 326 actual participants.
+- PCS12852/YH12852 / gastroparesis: NCT05270460, Phase II, 25 actual participants.
+- Altor ALT-801 / metastatic melanoma: NCT01029873, Phase I/II, 22 actual.
+- Altor ALT-801 / BCG-failure non-muscle-invasive bladder cancer:
+  NCT01625260, Phase I/II, 12 actual.
+- ION363/jacifusen / FUS-mutated ALS: NCT04768972, Phase III, 89 actual.
+- NIO752 / progressive supranuclear palsy: NCT04539041, Phase I, 59 actual.
+The genotype/subtype scopes are retained. These are observed trial records,
+not six resolved transitions or six original indication-entry dates.
+
+Rejected uses include NCT01478074 (withdrawn AML trial, zero actual enrollment),
+healthy-volunteer CTP-692/YH12852 studies copied into disease indications, and
+Altimmune pemvidutide studies copied into Altor N-801. A future/basket NIO752
+study cannot establish patient exposure in each named indication.
+
+CANDIDATE FUNNEL: BEFORE -> AFTER PRODUCT SUBTYPE/ROUTE ENRICHMENT
+All therapeutic clinical-signal candidates          100,928 -> 100,928
+Orphanet-reference rare-disease screen                12,958 -> 12,958
+Non-oncology rare-disease screen                       5,140 -> 5,140
+Above + CNS                                              902 -> 902
+Above + gene/RNA medicine                                 93 -> 95
+Above + ASO                                              18 -> 33
+Above + intrathecal product-route signal                  17 -> 19
+Above + protein restoration                               7 -> 7
+Above + closest neurodevelopmental mechanism               4 -> 4
+
+These are discovery screens, not eligible cohort n. Existing rarity mapping is
+unchanged; large unknown pools remain in the saved tables. Product-level route
+does not prove route in every indication. Nineteen candidate masks change,
+including four that move from a negative screen to unknown rather than pass.
+The 15 additional ASO-screen candidates include recent programmes and n-Lorem
+products requiring individual-treatment/commercial-development scope checks.
+Jacifusen and NIO752 add the two explicit IT-screen candidates. Approval/failure
+rates cannot be computed from these counts. No genetic-disease restriction was
+reintroduced into the CNS layer; the separate all-CNS/Alzheimer branch is intact.
+
+WHAT ENTERS THE MODEL NOW
+Use the source-linked identity safeguards, six reviewed trial links, enriched
+candidate screens and structured history leads for cleaning. Preserve uncertain
+outcomes, planned activity, distinct molecules and indication subtypes. This
+release supplies no new BIO-style LOA, ten-year approval estimate or revision
+to Needham's 25%. The older selected-panel estimates are unchanged.
+
+NEXT BOTTLENECK
+The export access problem is resolved. Remaining work is scoped historical
+adjudication: whether an actual programme advanced, failed, restarted or gained
+FDA approval in the particular indication. Use the exact trial links and dated
+comment leads to target existing cached evidence, historical structured labels
+and company-hosted HTML. Prioritize failed/unresolved strata alongside approval
+checks. Do not default to easy complete cases, count a clinical hold as failure,
+or launch another indiscriminate registry/PDF collection.
+
+FILES / REPRODUCTION
+sources/evaluate_enrichment_2026-12-02/: lossless CSV archive and manifest.
+data/evaluate_enrichment_2026-12-02/: full product/pair evidence, reconciliations,
+comment leads, trial links, manual reviews, evidence overlay, candidate screens,
+full enriched master and verification. Original source records are numbered
+as CSV records with header=1, not physical text lines in multiline comments.
+scripts/import_full_evaluate_enrichment.py <download.csv>
+scripts/link_evaluate_comment_trials.py
+scripts/review_evaluate_enrichment.py
+
+Validation checks retention, field/source alignment and archive integrity.
+The bounded case review is exploratory, not a population-wide precision or
+sensitivity estimate. No parallel agents, new paid access or OCR used.

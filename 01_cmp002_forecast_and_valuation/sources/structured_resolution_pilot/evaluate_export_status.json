@@ -1,5 +1,5 @@
 {
-  "status": "awaiting_manual_download",
+  "status": "manual_download_received_and_full_import_completed",
   "observed_query_limit_excess_pct": 56,
   "reduction": "Disabled extra Show Data Comments; explicit product/indication comment columns retained",
   "generated_export": true,
@@ -10,5 +10,9 @@
   "filter": "all companies/products/indications/statuses; blank retention to reconcile on receipt",
   "automated_security_bypass_attempted": false,
   "user_question": "Please click green Excel -> CSV without Run.",
-  "new_full_export_used_in_analysis": false
+  "new_full_export_used_in_analysis": true,
+  "previous_status": "awaiting_manual_download",
+  "completion_date": "2026-12-02",
+  "source_manifest": "../evaluate_enrichment_2026-12-02/export_manifest.json",
+  "result_report": "../../reports/evaluate_full_export_enrichment_2026-12-02.txt"
 }

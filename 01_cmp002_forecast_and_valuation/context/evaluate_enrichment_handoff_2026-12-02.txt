@@ -1,0 +1,42 @@
+Project 1 continuation: full richer Evaluate export imported, 2 December 2026
+
+Start: reports/evaluate_full_export_enrichment_2026-12-02.txt
+Data/sources: evaluate_enrichment_2026-12-02 subdirectories.
+Prior release: structured_resolution_pilot, commit67e9668; preserved.
+All199342 baseline candidates retained, all199292 named-indication pairs matched,
+all116650 baseline productIDs found.50original blank-indication candidates kept.
+New2products/pairs held in reconciliation.json, not automatic cohort entrants.
+741139source rows /390725indication /350414ancillary. Losslessgzip37.2MB.
+Sourcedownload /Users/kwu/Downloads/New_Report (1).csv,291884098bytes.
+
+Full enrichment:143949pairs have comments;71727have assumed-abandonment/absence
+wording (nonexclusive keyword screen, NOT failures);18323listing termination
+claims;3379product ReferenceBrand fields. Product route/subtype/MeSH independent
+of indication child list. No fill-down/row-adjacency indication inference.
+Every previous master field and17identity-quarantined pairs unchanged.
+
+ExplicitNCTlinks:857pairs,711IDs,883references;709IDs/881refs foundcached;
+740refs across717pairs absentpriorfamily/diseaselinks.0newnetworkrequests.
+571exactproduct/code,110exactcondition,71both.72late/undatedversions excluded
+from automatic historical use. References not independent trial validation.
+13manualvendorcomment cases and15trialcases;6accepted scopedtrialidentitylinks
+in accepted_scoped_trial_links.json and reviewed_evidence_overlay.json.
+No new programme outcomes, resolved transitions, original-entry adjudications
+or PoS estimates. TrialphaseI/II is not two resolved transitions. AMLzeroenrollment
+NCT01478074 rejected; healthyCTP/YH studies not copied into diseaseentry.
+
+Candidate Orpha-reference funnel:100928 ->12958 ->5140 ->902CNS ->95geneRNA
+->33ASO ->19ITproductroutes ->7restoration ->4closest. Not denominator n.
+19maskchanges;15additionalASO passes include recent/individualized programmes;
+2additionalITpassesJacifusen/NIO752. Newcurrentidentity canfindoldhistory but
+doesnotproveeligibility2010–2024 or changeNov16outcomecutoff. Unknowns retained.
+
+Scripts: import_full_evaluate_enrichment.py; link_evaluate_comment_trials.py;
+review_evaluate_enrichment.py. Importverification and independentretention/source
+checks recorded. No .xlsx or duplicate long HTMLreport created.
+
+Next: exactcomment triallinks and dateddisclosure leads -> scopedprimaryoutcome
+adjudication; historicalFDA label text andcompanyhostedHTML. Do not repeat full
+registrydownload or SEC403 probes. Treat vendor assumptions as leads, not an
+automatic failed/status column. Identity conflicts precede history inheritance.
+No parallelagents. Publicvendor publication already authorized; no reapproval.

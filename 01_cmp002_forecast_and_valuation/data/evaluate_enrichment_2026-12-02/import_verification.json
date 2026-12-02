@@ -1,0 +1,45 @@
+{
+  "checks": [
+    {
+      "check": "all 741139 source rows partitioned",
+      "passed": true
+    },
+    {
+      "check": "no unexplained indication ID-label mismatch",
+      "passed": true
+    },
+    {
+      "check": "all baseline product IDs present",
+      "passed": true
+    },
+    {
+      "check": "all 199342 baseline candidates retained",
+      "passed": true
+    },
+    {
+      "check": "only blank-indication baseline rows lack pair match",
+      "passed": true
+    },
+    {
+      "check": "all 160 frozen sample records enriched",
+      "passed": true
+    },
+    {
+      "check": "all candidate funnel masks nested",
+      "passed": true
+    },
+    {
+      "check": "all candidate funnel partitions reconcile",
+      "passed": true
+    },
+    {
+      "check": "five earlier accepted statuses retained",
+      "passed": true
+    },
+    {
+      "check": "no new approval/failure/phase events accepted",
+      "passed": true
+    }
+  ],
+  "type": "Arithmetic, scope and retention checks; not independent scientific validation"
+}

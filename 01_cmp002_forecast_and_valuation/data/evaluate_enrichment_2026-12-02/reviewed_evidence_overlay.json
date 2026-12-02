@@ -1,0 +1,86 @@
+{
+  "candidate_updates": [
+    {
+      "candidate_pair_id": "EV-61663-a5e583e9217a",
+      "validated_trial_identity": "NCT04158687",
+      "phase_transition_accepted": false,
+      "outcome_changed": false
+    },
+    {
+      "candidate_pair_id": "EV-15805-68f8c2e7f53b",
+      "validated_trial_identity": "NCT05270460",
+      "phase_transition_accepted": false,
+      "outcome_changed": false
+    },
+    {
+      "candidate_pair_id": "EV-18057-c51588f20d35",
+      "validated_trial_identity": "NCT01029873",
+      "phase_transition_accepted": false,
+      "outcome_changed": false
+    },
+    {
+      "candidate_pair_id": "EV-18057-aa1811187def",
+      "validated_trial_identity": "NCT01625260",
+      "phase_transition_accepted": false,
+      "outcome_changed": false
+    },
+    {
+      "candidate_pair_id": "EV-201034-2e6b6359ad95",
+      "validated_trial_identity": "NCT04768972",
+      "phase_transition_accepted": false,
+      "outcome_changed": false
+    },
+    {
+      "candidate_pair_id": "EV-224079-78e9efe32e85",
+      "validated_trial_identity": "NCT04539041",
+      "phase_transition_accepted": false,
+      "outcome_changed": false
+    }
+  ],
+  "prior_identity_quarantines_retained": [
+    {
+      "id": "IDENT-KPG121",
+      "vendor_product_id": "63957",
+      "action": "quarantine generic lenalidomide and history inferred through it",
+      "basis": "NCI calls KPG-121 a lenalidomide analog; sponsor describes its own CRL4-CRBN modulator. An analog is a distinct molecule.",
+      "source_ids": [
+        "kpg121_nci",
+        "kpg121_company"
+      ],
+      "confirmed_wrong_merge": true
+    },
+    {
+      "id": "IDENT-ALT801",
+      "vendor_product_id": "18057",
+      "action": "reject CHEMBL5095142 pemvidutide parent link; keep Altor IL2 fusion trial identity",
+      "basis": "NCT01670994 describes Altor c264scTCR-IL2; NCI/published first-in-human paper confirm IL2/TCR fusion. ALT-801 reused by pemvidutide; research code alone is not globally unique.",
+      "source_ids": [
+        "alt801_nci",
+        "alt801_paper"
+      ],
+      "confirmed_wrong_merge": true
+    },
+    {
+      "id": "IDENT-YH12852",
+      "vendor_product_id": "15805",
+      "action": "quarantine vendor generic revaprazan and history inferred through it pending molecular reconciliation",
+      "basis": "Company-hosted filing identifies YH12852/PCS12852 as a selective 5HT4 agonist. Vendor record also mixes potassium ATPase mechanism with 5HT4. No direct PCS12852/YH12852 synonym supports the ChEMBL revaprazan hit.",
+      "source_ids": [
+        "yh12852_company"
+      ],
+      "confirmed_wrong_merge": false,
+      "classification": "identity contradiction; do not claim fully reconciled chemical identity"
+    },
+    {
+      "id": "IDENT-CTP692",
+      "vendor_product_id": "61663",
+      "action": "retain CHEMBL4650463 molecular identity; prohibit automatic history inheritance from parent CHEMBL285123",
+      "basis": "Vendor deuterated D-serine/CTP-692 matches ChEMBL DEUTARSERINE, but parent rollup supplies ordinary D-serine studies. Selected NCT00322023 lists undeuterated D-serine. Isotope-specific development remains separate.",
+      "source_ids": [
+        "chembl molecule CHEMBL4650463",
+        "NCT00322023"
+      ],
+      "confirmed_wrong_merge": true
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "unit": "candidate product-indication records, NOT verified programmes or PoS denominator",
+  "rarity_definition": "Existing Orphanet-reference discovery screen unchanged; vendor rare flag not accepted as prevalence evidence",
+  "route_definition": "At least one intrathecal route listed at product scope; does not prove every indication used this route",
+  "layers": [
+    {
+      "label": "All therapeutic clinical-programme candidates",
+      "previous_pass": 100928,
+      "product_signal_enriched_pass": 100928,
+      "unknown": 95478,
+      "screen_fail": 2936,
+      "PoS": null
+    },
+    {
+      "label": "All rare-disease candidates, including oncology",
+      "previous_pass": 12958,
+      "product_signal_enriched_pass": 12958,
+      "unknown": 183448,
+      "screen_fail": 2936,
+      "PoS": null
+    },
+    {
+      "label": "Non-oncology rare disease",
+      "previous_pass": 5140,
+      "product_signal_enriched_pass": 5140,
+      "unknown": 132659,
+      "screen_fail": 61543,
+      "PoS": null
+    },
+    {
+      "label": "Above + CNS",
+      "previous_pass": 902,
+      "product_signal_enriched_pass": 902,
+      "unknown": 46606,
+      "screen_fail": 151834,
+      "PoS": null
+    },
+    {
+      "label": "Above + gene/RNA medicine",
+      "previous_pass": 93,
+      "product_signal_enriched_pass": 95,
+      "unknown": 4047,
+      "screen_fail": 195200,
+      "PoS": null
+    },
+    {
+      "label": "Above + ASO",
+      "previous_pass": 18,
+      "product_signal_enriched_pass": 33,
+      "unknown": 4109,
+      "screen_fail": 195200,
+      "PoS": null
+    },
+    {
+      "label": "Above + intrathecal",
+      "previous_pass": 17,
+      "product_signal_enriched_pass": 19,
+      "unknown": 4123,
+      "screen_fail": 195200,
+      "PoS": null
+    },
+    {
+      "label": "Above + protein restoration",
+      "previous_pass": 7,
+      "product_signal_enriched_pass": 7,
+      "unknown": 4121,
+      "screen_fail": 195214,
+      "PoS": null
+    },
+    {
+      "label": "Above + closest neurodevelopmental mechanism",
+      "previous_pass": 4,
+      "product_signal_enriched_pass": 4,
+      "unknown": 4121,
+      "screen_fail": 195217,
+      "PoS": null
+    }
+  ],
+  "membership_changes": 19
+}
