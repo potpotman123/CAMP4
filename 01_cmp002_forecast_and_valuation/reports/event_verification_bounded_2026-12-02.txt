@@ -117,3 +117,39 @@ Protocol: protocol/event_verification_bounded_2026-12-02.txt.
 Preparation/adjudication: scripts/prepare_event_verification.py and
   scripts/adjudicate_event_verification.py. The next-batch preparation script
   only selects local records and does not execute external research.
+
+Workload clarification — local recount, no new external collection
+The unresolved workload has NOT been estimated as 200 programmes. The proposed
+batch is a test, not the size of the backlog. Across the 199342 source candidates:
+100928 pass the preliminary clinical screen (51330 vendor product entities),
+95478 have unclear clinical eligibility, and 2936 are in diagnostic/generic
+review lanes. All are catalogue records, not final unique eligible programmes.
+
+Within the 100928 clinical-screen candidates, mutually exclusive coverage is:
+  2761 have stricter dated phase-evidence candidates;
+  18163 have drug-indication trial links without those phase anchors;
+  567 have an additional cached explicit NCT citation but no prior such link;
+  49666 have drug-level trial matches but no indication-specific link or citation;
+  29771 have neither an exact drug-level trial match nor that additional citation.
+Thus 80004 lack the prior drug-indication trial linkage; 567 of those have a new
+explicit citation lead. Even the 20924 with linkage do not have fully verified
+programme histories. These are evidence-coverage counts, not manual-task counts.
+
+Shared mappings can resolve many rows: the whole inventory has 853 indication
+labels, and clinical candidates include 30460 records in multi-record ingredient
+families and 17388 broad-indication labels (overlapping flags, not additive).
+Some cases will prove outside the intended cohort; others need better aliases,
+disease mapping or extraction from existing sources; some will remain unknown.
+Do not silently drop missing-link cases or count them as failed programmes.
+
+The next pilot should measure both rule reliability and the residual requiring
+individual investigation, with time/source effort recorded by stratum. The
+currently prepared 200-case design is diagnostic, with targeted CNS enrichment
+and product deduplication. It does not by itself support extrapolating a raw
+unresolved percentage to the full pair inventory. Before using it to estimate
+workload, specify probability sampling/weights for the broad component and keep
+the targeted CNS component separate. No residual manual-review percentage or
+cost projection is currently supported. No larger batch has been executed.
+
+Reproducible local counts: data/event_verification_2026-12-02/
+verification_workload_counts.json; scripts/summarize_verification_workload.py.

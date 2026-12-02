@@ -46,3 +46,13 @@ Scripts: prepare_event_verification.py, adjudicate_event_verification.py,
 prepare_next_verification_batch.py. Prior multi-indication references preserved
 as lists (VO659/NIO752/WVE004), not overwritten by an asset-name dictionary.
 Direct source extraction QA is in provenance_checks.json; sources remain intact.
+
+User asked how large the ambiguous workload is; local recount only completed.
+verification_workload_counts.json: 100928 preliminary clinical candidates;
+95478 eligibility unclear;2936 diagnostic/generic lanes. Clinical coverage:
+2761 strict phase candidates;18163 other indication links;567 new NCT-only leads;
+49666 product-only matches;29771 no exact product match/additional citation.
+Manual-review residual is UNKNOWN, not 200 and not automatically 100928.
+Current 200 design is diagnostic, not a probability sample of all pairs. Refine
+broad-component sampling/weights before extrapolating workload;40targeted CNS
+remain separate. No new batch approval or external collection in this recount.

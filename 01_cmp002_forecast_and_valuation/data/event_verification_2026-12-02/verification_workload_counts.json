@@ -1,0 +1,126 @@
+{
+  "inventory_candidates": 199342,
+  "unit": "vendor product-indication candidates; not unique adjudicated clinical programmes",
+  "clinical_eligibility_partition": {
+    "clinical_screen_pass": 100928,
+    "clinical_eligibility_unclear": 95478,
+    "diagnostic_or_generic_review_lane": 2936
+  },
+  "distinct_vendor_products_by_partition_not_additive": {
+    "clinical_screen_pass": 51330,
+    "clinical_eligibility_unclear": 69707,
+    "diagnostic_or_generic_review_lane": 2230
+  },
+  "clinical_screen_exclusive_evidence_coverage": {
+    "drug_trial_match_but_indication_not_linked": 49666,
+    "drug_indication_trial_link_without_strict_phase_anchor": 18163,
+    "strict_phase_evidence_candidate": 2761,
+    "no_exact_drug_trial_match": 29771,
+    "additional_cached_explicit_NCT_lead_only": 567
+  },
+  "clinical_screen_overlapping_flags_do_not_sum": {
+    "broad_indication_label": 17388,
+    "ingredient_family_size_greater_than_one": 30460,
+    "has_comment_text": 78445,
+    "assumed_abandonment_wording": 28003
+  },
+  "proposal_sampling_frame_strata": {
+    "clinical_stop_claim": 39593,
+    "approval_claim": 33738,
+    "other_clinical_claim_with_trial_link": 7288,
+    "clinical_claim_without_indication_trial_link": 22484
+  },
+  "nested_layers": [
+    {
+      "layer": 0,
+      "screen_pass": 100928,
+      "has_prior_indication_link": 20924,
+      "has_strict_phase_evidence_candidate": 2761,
+      "membership_unclear": 95478,
+      "membership_unclear_among_clinical_screen_passes": 0
+    },
+    {
+      "layer": 1,
+      "membership_unclear": 183448,
+      "membership_unclear_among_clinical_screen_passes": 87970,
+      "screen_pass": 12958,
+      "has_prior_indication_link": 5182,
+      "has_strict_phase_evidence_candidate": 706
+    },
+    {
+      "layer": 2,
+      "membership_unclear": 132659,
+      "membership_unclear_among_clinical_screen_passes": 67776,
+      "screen_pass": 5140,
+      "has_prior_indication_link": 2124,
+      "has_strict_phase_evidence_candidate": 436
+    },
+    {
+      "layer": 3,
+      "membership_unclear": 46606,
+      "membership_unclear_among_clinical_screen_passes": 17112,
+      "screen_pass": 902,
+      "has_prior_indication_link": 404,
+      "has_strict_phase_evidence_candidate": 93
+    },
+    {
+      "layer": 4,
+      "membership_unclear": 4047,
+      "membership_unclear_among_clinical_screen_passes": 512,
+      "screen_pass": 95,
+      "has_prior_indication_link": 53,
+      "has_strict_phase_evidence_candidate": 11
+    },
+    {
+      "layer": 5,
+      "membership_unclear": 4109,
+      "membership_unclear_among_clinical_screen_passes": 574,
+      "screen_pass": 33,
+      "has_prior_indication_link": 24,
+      "has_strict_phase_evidence_candidate": 9
+    },
+    {
+      "layer": 6,
+      "membership_unclear": 4123,
+      "membership_unclear_among_clinical_screen_passes": 588,
+      "screen_pass": 19,
+      "has_prior_indication_link": 15,
+      "has_strict_phase_evidence_candidate": 8
+    },
+    {
+      "layer": 7,
+      "membership_unclear": 4121,
+      "membership_unclear_among_clinical_screen_passes": 587,
+      "screen_pass": 7,
+      "has_prior_indication_link": 6,
+      "has_strict_phase_evidence_candidate": 4
+    },
+    {
+      "layer": 8,
+      "membership_unclear": 4121,
+      "membership_unclear_among_clinical_screen_passes": 587,
+      "screen_pass": 4,
+      "has_prior_indication_link": 3,
+      "has_strict_phase_evidence_candidate": 2
+    }
+  ],
+  "original_vendor_indication_labels_including_blank": 853,
+  "manual_review_residual_estimated": false,
+  "interpretation": "Evidence gaps are not one-for-one manual tasks. Links and phase anchors remain candidates. Existing small adjudication overlays do not establish completed cohort ascertainment. Shared identity/indication rules and cached source extraction can resolve multiple rows together.",
+  "pilot_limitation": "The proposed 200 comprise 40 targeted CNS records and 160 selected across broad strata with one product per selection. They are a diagnostic audit sample, not a simple random pair sample. Do not extrapolate a raw unresolved fraction to all 199342; a workload estimate needs documented inclusion probabilities, strata weights and handling of shared products.",
+  "sources": {
+    "enriched_full_inventory.jsonl.gz": {
+      "path": "data/evaluate_enrichment_2026-12-02/enriched_full_inventory.jsonl.gz",
+      "sha256": "cc04df217316a7fa2b6065433b0c63e033b852e92c5edb5f69d34c571d9f179c"
+    },
+    "candidate_funnel_membership.jsonl.gz": {
+      "path": "data/evaluate_enrichment_2026-12-02/candidate_funnel_membership.jsonl.gz",
+      "sha256": "7fb233146a1adefa66abb477bea8e41a31aa084d6a3920fe602274d77d1ba796"
+    },
+    "comment_trial_links.jsonl.gz": {
+      "path": "data/evaluate_enrichment_2026-12-02/comment_trial_links.jsonl.gz",
+      "sha256": "17d38f5f65ae91511b0648afc8d4c2bc2c3cb483c062dbf2efb1009b9843a2a0"
+    }
+  },
+  "new_external_requests": 0
+}
