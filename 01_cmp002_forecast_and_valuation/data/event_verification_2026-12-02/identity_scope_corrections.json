@@ -1,0 +1,39 @@
+[
+  {
+    "id": "SPLIT-TOFERSEN-ISIS333611",
+    "vendor_product_id": "40790",
+    "rejected_aliases": [
+      "ISIS333611",
+      "ISIS-333611",
+      "ISIS 333611"
+    ],
+    "rejected_trial_inheritance": "NCT01041222",
+    "action": "Preserve ISIS333611 as a distinct discontinued predecessor; do not assign tofersen approval or original 2010 entry across the two molecules.",
+    "source": {
+      "id": "predecessor_separation",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8682074/",
+      "date": null,
+      "access": "indexed primary-author account; direct page challenge; earlier local audit also retained",
+      "location": "Amyotrophic Lateral Sclerosis section",
+      "claim": "Drug developers describe terminating ISIS333611 in favor of a separately screened, more potent candidate, tofersen. Exact cessation date is not established.",
+      "short_quote": "terminate development of ISIS 333611"
+    },
+    "new_inventory_row_created": false
+  },
+  {
+    "id": "MERGE-ION269-SCOPE",
+    "vendor_product_id": "1029899",
+    "action": "Map the two catalogue labels to the observed combined population, Down syndrome at risk for Alzheimer disease. One observed trial event, not two independent programme entries.",
+    "source_trial": "NCT06673069",
+    "raw_rows_deleted": false
+  },
+  {
+    "id": "QUARANTINE-DIRANERSEN-FTD",
+    "vendor_product_id": "40791",
+    "action": "CELIA/Alzheimer studies cannot support FTD entry or FTD failure. Hold FTD status unknown until specific evidence exists.",
+    "source_trials": [
+      "NCT03186989",
+      "NCT05399888"
+    ]
+  }
+]

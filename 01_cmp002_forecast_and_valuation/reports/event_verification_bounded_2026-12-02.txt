@@ -1,0 +1,119 @@
+Bounded event-history verification — 2 December 2026
+
+Result
+Reviewed all 33 candidates in the richer-export rare-CNS ASO screen, plus 15
+related or missed catalogue rows: 48 rows across 37 product entities. Separately
+reviewed a frozen 32-link matching sample. All 199,342 original inventory
+candidates remain preserved. This is an evidence and matching audit, not a new
+PoS denominator; it does not recalibrate Needham's 25% assumption.
+
+What can now enter the evidence layer
+The scoped ledger contains 37 trial-start observations across 35 distinct trials,
+three indication-specific FDA approvals, six programme cessation/winddown events,
+and two trial-stop events. These are different evidence units, not 48 independent
+drug outcomes. Shared trials and compound-indication dependencies remain marked.
+
+The three approvals are nusinersen/SMA, tofersen/SOD1-mutated ALS and
+zilganersen/Alexander disease. These were already known in the older selected
+panel; this pass maps their evidence into the expanded inventory's event ledger.
+Six programme cessation/winddown observations concern WVE-120101, WVE-120102,
+BIIB078, BIIB105, GTX-102 and WVE-004. The WVE-004 event covers an ALS/FTD basket;
+it does not prove both subgroups enrolled. Its exact decision date is unknown.
+The separate ISIS333611 predecessor cessation is recorded in the identity
+correction, not counted again among these six inventory-linked events.
+
+Five events have explicitly supported phase outcomes: the three regulatory
+application approvals, BIIB078 Phase I cessation and GTX-102 Phase III winddown.
+Earlier-phase successes are not backfilled merely because approval occurred.
+These records still need cohort eligibility and complete episode reconciliation
+before entering a transition-rate denominator. Trial starts alone do not
+establish phase advancement or first-ever indication entry.
+
+Material corrections
+1. Tofersen and ISIS333611 are distinct molecules. The vendor lists the old
+   compound among tofersen's codes. Its 2010 trial must not give tofersen an
+   earlier entry date or give the discontinued predecessor approval credit.
+2. Five specific CNS diseases were missed by the taxonomy screen: prion disease
+   (ION717), Lafora disease (ION283), Alexander disease (zilganersen), SCA3
+   (ION260/BIIB132) and multiple system atrophy (ION464). They need explicit
+   disease mapping; this is not an automatic five-programme denominator increase.
+   ION283 has an academic sponsor and unresolved commercial-registration intent.
+3. ION269's two catalogue labels map to one observed Down-syndrome/Alzheimer-risk
+   population. The shared trial is not two independently entered indications.
+4. Diranersen's Alzheimer trials do not establish frontotemporal-dementia entry
+   or failure. That indication remains unresolved.
+5. Three original-screen candidates are individualized treatments. Seven have
+   observed 2025/2026 starts. Both groups remain visible; commercial registration
+   intent and inception-window treatment must be explicit rather than silently
+   excluding them or declaring immature programmes failures.
+6. Current registry phase labels can reflect later amendments. They cannot be
+   backdated to the trial's original start. Seven pre-cutoff registry versions
+   were recovered locally instead of importing later updates into the historical
+   analysis. Outcome cutoff remains 16 November 2026.
+
+Matching-rule audit
+The rule was frozen before reading the 32 selected links. Eight were recommended
+for priority review: six supported a scoped trial link, while two still needed
+indication-specific enrollment evidence from multi-cancer trials. Across all 32,
+ten supported scoped links at varying evidence levels, including one biosimilar
+and one actual-start observation with estimated enrollment. None was silently
+converted into a complete programme history or newly adjudicated outcome.
+
+The rule also misses useful links because names and disease wording differ.
+Other problems include comparator-role metadata conflicting with the described
+design, healthy-participant vaccine studies being appropriate for prophylaxis,
+and investigator-sponsored or diagnostic studies requiring separate eligibility.
+Seven cases involved unresolved basket-indication enrollment.
+
+This is an exploratory same-researcher audit of explicit vendor NCT references.
+Prior recorded product-ID reviews were excluded; no exact named-asset overlap
+with the older selected ledgers was found, but all alias overlap is not ruled
+out. Do not report 6/8 as population-wide precision, estimate global recall, or
+claim independent validation. Revised rules require another test.
+
+Checks, cost and remaining limitation
+Eleven internal conservation/scope checks passed. A separate direct comparison
+resolved 71 review-source references against 62 archived registry files; trial
+identifiers and reviewed dates matched. These verify provenance and arithmetic,
+not completeness of the universe. The original master inventory was not edited.
+
+Collection stayed within the bounded plan: four targeted search queries and
+five primary-page open attempts, with all remaining work using local sources.
+No bulk collection, OCR, paid services, model fitting or parallel agents.
+The PMC direct page challenged access; its indexed author passage and existing
+local audit support the predecessor split, with that limitation recorded.
+
+The broad PoS funnel remains unfinished. Identity corrections can enter the
+cleaning overlay now; supported events can enter the historical evidence layer.
+Neither a globally ascertained eligible denominator nor complete resolved phase
+episodes has been established. Calculating approved/(approved+failed) from this
+targeted review would select on the records we happened to verify.
+
+Proposed next step — NOT EXECUTED; requires approval
+A prepared 200-candidate batch contains 160 broad records (40 each with approval
+claims, clinical-stop claims, clinical claims lacking indication-trial links,
+and other linked clinical claims) plus 40 targeted CNS gene/RNA records. There
+is one product per selection. This audit selection is not the PoS denominator.
+
+Reuse cached evidence first; apply the corrected identity/scope rules; retrieve
+structured registry material or issuer/regulator text only for specific gaps;
+record supported events, restarts, date bounds and remaining unknowns. Proposed
+cap: 200 reviewed candidates or 120 new external text-source retrievals, stopping
+when either limit prevents further progress. No OCR, paid services, parallel
+agents or model fitting. Source retrieval and manual adjudication are the main
+uncertain costs; local calculation is small. A 50-record alternative costs less
+but tests fewer failure and missing-link mechanisms. Neither batch by itself
+completes all 199,342 histories or establishes population-wide matching accuracy.
+
+Files (relative to Project 1)
+Data: data/event_verification_2026-12-02/
+  aso_candidate_reviews.json; scoped_event_ledger.json;
+  supported_phase_outcomes.json; identity_scope_corrections.json;
+  fresh_link_manual_reviews.json; summary.json; verification.json;
+  provenance_checks.json; proposed_next_batch_200.json.
+Primary source links, locations and access limitations:
+  sources/event_verification_2026-12-02/evidence_manifest.json.
+Protocol: protocol/event_verification_bounded_2026-12-02.txt.
+Preparation/adjudication: scripts/prepare_event_verification.py and
+  scripts/adjudicate_event_verification.py. The next-batch preparation script
+  only selects local records and does not execute external research.

@@ -1,0 +1,111 @@
+[
+  {
+    "event_id": "EVT-0039",
+    "canonical_asset": "nusinersen",
+    "development_indication": "Spinal muscular atrophy",
+    "phase": "NDA/BLA review",
+    "outcome": "FDA approval",
+    "event_or_disclosure_date": "2016-12-23",
+    "date_precision": "day",
+    "basis": "Indication-specific FDA approval establishes a successful regulatory application outcome; submission date remains separate.",
+    "source": {
+      "id": "spinraza_approval",
+      "url": "https://investors.biogen.com/news-releases/news-release-details/us-fda-approves-biogens-spinrazatm-nusinersen-first-treatment",
+      "date": "2016-12-23",
+      "access": "issuer approval announcement read",
+      "location": "lines 81–95",
+      "claim": "FDA approval of nusinersen for pediatric and adult SMA; original approval, not the later higher-dose formulation action."
+    },
+    "cohort_eligibility_adjudicated": false,
+    "denominator_ready": false,
+    "earlier_phase_successes_imputed": false
+  },
+  {
+    "event_id": "EVT-0040",
+    "canonical_asset": "tofersen",
+    "development_indication": "SOD1-mutated ALS",
+    "phase": "NDA/BLA review",
+    "outcome": "FDA approval",
+    "event_or_disclosure_date": "2023-04-25",
+    "date_precision": "day",
+    "basis": "Indication-specific FDA approval establishes a successful regulatory application outcome; submission date remains separate.",
+    "source": {
+      "id": "qalsody_approval",
+      "url": "https://www.fda.gov/drugs/news-events-human-drugs/fda-approves-treatment-amyotrophic-lateral-sclerosis-associated-mutation-sod1-gene",
+      "date": "2023-04-25",
+      "access": "re-read cached FDA passage and dated approval-source record",
+      "local_file": "sources/pos_audit/pos_primary4.json",
+      "date_support": "sources/pos_audit/pos_search5.json",
+      "claim": "FDA approval is for SOD1-mutated ALS, not all ALS; accelerated approval is identified separately."
+    },
+    "cohort_eligibility_adjudicated": false,
+    "denominator_ready": false,
+    "earlier_phase_successes_imputed": false
+  },
+  {
+    "event_id": "EVT-0041",
+    "canonical_asset": "zilganersen",
+    "development_indication": "Alexander disease",
+    "phase": "NDA/BLA review",
+    "outcome": "FDA approval",
+    "event_or_disclosure_date": "2026-09-03",
+    "date_precision": "day",
+    "basis": "Indication-specific FDA approval establishes a successful regulatory application outcome; submission date remains separate.",
+    "source": {
+      "id": "zilganersen_approval",
+      "url": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-drug-treat-alexander-disease",
+      "date": "2026-09-03",
+      "access": "re-read cached FDA passage",
+      "local_file": "sources/pos_audit/pos_primary4.json",
+      "location": "FDA source lines 59–65",
+      "claim": "FDA approval of zilganersen for Alexander disease; vendor broad neurological label is insufficient to identify this disease."
+    },
+    "cohort_eligibility_adjudicated": false,
+    "denominator_ready": false,
+    "earlier_phase_successes_imputed": false
+  },
+  {
+    "event_id": "EVT-0044",
+    "canonical_asset": "BIIB078",
+    "development_indication": "C9orf72-associated ALS",
+    "phase": "Phase I",
+    "outcome": "programme discontinued",
+    "event_or_disclosure_date": "2022-03-28",
+    "date_precision": "disclosure_day",
+    "basis": "Sponsor explicitly identifies Phase I results and cessation of the clinical programme including OLE.",
+    "source": {
+      "id": "biib078_stop",
+      "url": "https://investors.biogen.com/node/25326",
+      "date": "2022-03-28",
+      "access": "primary page read",
+      "location": "release lines 81–93",
+      "claim": "Sponsor announced discontinuation of BIIB078 clinical development, including the extension, after lack of clinical benefit in C9orf72 ALS.",
+      "short_quote": "the BIIB078 clinical development program will be discontinued"
+    },
+    "cohort_eligibility_adjudicated": false,
+    "denominator_ready": false,
+    "earlier_phase_successes_imputed": false
+  },
+  {
+    "event_id": "EVT-0046",
+    "canonical_asset": "apazunersen / GTX-102",
+    "development_indication": "Angelman syndrome",
+    "phase": "Phase III",
+    "outcome": "programme winddown",
+    "event_or_disclosure_date": "2026-11-04",
+    "date_precision": "disclosure_day",
+    "basis": "Issuer filing identifies failed Phase III Aspire and consequent programme winddown; use disclosure date as decision-known-by, not an invented exact decision date.",
+    "source": {
+      "id": "gtx_winddown",
+      "url": "https://ir.ultragenyx.com/static-files/83f1b349-cb50-417a-8195-c53c514af23d",
+      "date": "2026-11-04",
+      "access": "re-read cached issuer filing passage; no new PDF retrieval",
+      "local_file": "sources/pos_audit/pos_search7.json",
+      "location": "issuer 10-Q section GTX-102 for the treatment of Angelman syndrome",
+      "claim": "Sponsor says it is winding down GTX-102 after Aspire missed its primary and key secondary endpoints. Disclosure date is not necessarily the original decision date."
+    },
+    "cohort_eligibility_adjudicated": false,
+    "denominator_ready": false,
+    "earlier_phase_successes_imputed": false
+  }
+]
