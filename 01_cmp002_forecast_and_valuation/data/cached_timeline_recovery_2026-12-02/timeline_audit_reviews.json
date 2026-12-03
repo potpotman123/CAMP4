@@ -1,0 +1,198 @@
+{
+  "cases": 24,
+  "representative_accuracy_estimate": false,
+  "reviews": [
+    {
+      "sample_number": 1,
+      "working_programme_id": "VENDOR-42633|IND-cf8d35508e99d518",
+      "verdict": "supported_vendor_ordering",
+      "rationale": "Phase I data precede a reported Phase II start; vaccine/prevention scope remains distinct from treatment.",
+      "source_packet": "audit_source_packets.json",
+      "independent_validation": false
+    },
+    {
+      "sample_number": 2,
+      "working_programme_id": "ING-0f90fe1654c33bde|IND-c2d1da88e8e9561f",
+      "verdict": "supported_joined_ordering",
+      "rationale": "Exact SUVN-G3031/samelisant experimental Phase II in narcolepsy and vendor Phase III AWAKE start; 2026 partial-year only.",
+      "source_packet": "audit_source_packets.json",
+      "independent_validation": false
+    },
+    {
+      "sample_number": 3,
+      "working_programme_id": "ING-4157d2081fc6a407|IND-003e23e8c663c373",
+      "verdict": "supported_but_broad_indication",
+      "rationale": "Vendor phase ordering supported, but general seizures remains broad clinical scope and the product is a reformulation.",
+      "source_packet": "audit_source_packets.json",
+      "independent_validation": false
+    },
+    {
+      "sample_number": 4,
+      "working_programme_id": "ING-991f36e54b0d28f5|IND-f0102f717a93149c",
+      "verdict": "supported_registry_start_proxy",
+      "rationale": "Exact JNT517 experimental Phase III in PKU, actual start, estimated enrollment. Retain as registry timing proxy, not completed-phase efficacy proof.",
+      "source_packet": "audit_source_packets.json",
+      "independent_validation": false
+    },
+    {
+      "sample_number": 5,
+      "working_programme_id": "VENDOR-5460|IND-b456613800be8414",
+      "verdict": "extension_not_original_transition_date",
+      "rationale": "The sampled Phase III is a long-term extension. It corroborates phase attainment, not the date of the original II-to-III transition.",
+      "source_packet": "audit_source_packets.json",
+      "independent_validation": false
+    },
+    {
+      "sample_number": 6,
+      "working_programme_id": "VENDOR-22069|IND-535f2137a199742a",
+      "verdict": "supported_registry_start_proxy",
+      "rationale": "Izokibep moved from Phase II to a distinct Phase III study. Later termination of that study does not erase the earlier advancement or alone establish programme failure.",
+      "source_packet": "audit_source_packets.json",
+      "independent_validation": false
+    },
+    {
+      "sample_number": 7,
+      "working_programme_id": "VENDOR-1461|IND-74d119bb28438b0d",
+      "verdict": "supported_vendor_ordering",
+      "rationale": "Reported Phase I data and Phase II start; historical formulation and exact development population still not independently adjudicated.",
+      "source_packet": "audit_source_packets.json",
+      "independent_validation": false
+    },
+    {
+      "sample_number": 8,
+      "working_programme_id": "ING-d13cc041361fb9fc|IND-bad24379fff68ba2",
+      "verdict": "reject_new_transition_date",
+      "rationale": "A regional Japanese Phase I and later AURORA2 extension cannot establish the first Phase I-to-II transition. Suppress extension starts as new phase dates and account for already-reached higher phases.",
+      "source_packet": "audit_source_packets.json",
+      "independent_validation": false
+    },
+    {
+      "sample_number": 9,
+      "working_programme_id": "VENDOR-164|IND-d620de2252ecdf22",
+      "verdict": "supported_vendor_ordering",
+      "rationale": "Reported Phase II and III starts ordered; dates precede primary calendar windows.",
+      "source_packet": "audit_source_packets.json",
+      "independent_validation": false
+    },
+    {
+      "sample_number": 10,
+      "working_programme_id": "ING-1a6de9286facb366|IND-46b9bb4c0247da8b",
+      "verdict": "extension_not_original_transition_date",
+      "rationale": "Vamorolone extension establishes Phase II activity, not first Phase II entry. Keep activity, remove exact transition-date claim.",
+      "source_packet": "audit_source_packets.json",
+      "independent_validation": false
+    },
+    {
+      "sample_number": 11,
+      "working_programme_id": "VENDOR-7138|IND-7950bf8100a6f2b5",
+      "verdict": "supported_registry_start_proxy",
+      "rationale": "bb2121 is the focal experimental CAR-T in both studies; other standard regimens are separately assigned. Earlier lines/subgroups remain a development-indication granularity issue.",
+      "source_packet": "audit_source_packets.json",
+      "independent_validation": false
+    },
+    {
+      "sample_number": 12,
+      "working_programme_id": "ING-a1fee8d2b7e7a15f|IND-6b296cd3570b9db8",
+      "verdict": "extension_not_original_transition_date",
+      "rationale": "Idelalisib extension cannot date original Phase III entry. Retain phase attainment only.",
+      "source_packet": "audit_source_packets.json",
+      "independent_validation": false
+    },
+    {
+      "sample_number": 13,
+      "working_programme_id": "ING-da1671767fafa75a|IND-17b012be6d020529",
+      "verdict": "supported_with_coarse_earlier_date",
+      "rationale": "The compound lower clause contains 1999 and 2002 Phase I results. Both precede reported 2004 Phase II start; do not use 2002 as exact original entry.",
+      "source_packet": "audit_source_packets.json",
+      "independent_validation": false
+    },
+    {
+      "sample_number": 14,
+      "working_programme_id": "VENDOR-51986|IND-aa031c94ba9bcff0",
+      "verdict": "supported_vendor_ordering",
+      "rationale": "Reported Phase I and Phase II starts ordered; no new approval inference.",
+      "source_packet": "audit_source_packets.json",
+      "independent_validation": false
+    },
+    {
+      "sample_number": 15,
+      "working_programme_id": "ING-0dd785e9b9c85781|IND-ef20752964ca7dc7",
+      "verdict": "supported_joined_ordering",
+      "rationale": "Exact BAY2433334 experimental Phase II in AF precedes reported OCEANIC-AF Phase III enrollment. Later failed programme still contributes the earlier advancement.",
+      "source_packet": "audit_source_packets.json",
+      "independent_validation": false
+    },
+    {
+      "sample_number": 16,
+      "working_programme_id": "ING-c6c9430c0964b6ff|IND-a5e583e9217a8db2",
+      "verdict": "extension_not_original_transition_date",
+      "rationale": "SEP363856 Phase III extension cannot date first Phase III entry. Use earlier primary study if available.",
+      "source_packet": "audit_source_packets.json",
+      "independent_validation": false
+    },
+    {
+      "sample_number": 17,
+      "working_programme_id": "ING-282fe35deb80077f|IND-709ee0fbb3d0bc1d",
+      "verdict": "extension_and_family_scope_hold",
+      "rationale": "OTO104 extension cannot date original III entry. Otividex/SPT2101 ingredient-family grouping remains a formulation sensitivity.",
+      "source_packet": "audit_source_packets.json",
+      "independent_validation": false
+    },
+    {
+      "sample_number": 18,
+      "working_programme_id": "ING-f9fe7b2541f17248|IND-9323d911616aafbf",
+      "verdict": "formulation_mismatch",
+      "rationale": "ASP015K Topical is linked to oral peficitinib tablet trials. Exclude these registry observations for this vendor entity; do not delete its separate topical history.",
+      "source_packet": "audit_source_packets.json",
+      "independent_validation": false
+    },
+    {
+      "sample_number": 19,
+      "working_programme_id": "VENDOR-66388|IND-5bde44aaf50c816d",
+      "verdict": "recover_scoped_combination_activity",
+      "rationale": "Metastatic castration-resistant prostate cancer and prostate cancer are compatible scope labels, not separate disease baskets. Three investigational agents require combination expansion lane.",
+      "source_packet": "audit_source_packets.json",
+      "independent_validation": false
+    },
+    {
+      "sample_number": 20,
+      "working_programme_id": "VENDOR-1051|IND-51fb019d71781d69",
+      "verdict": "correct_exclusion",
+      "rationale": "Academic Phase IV active-comparator cost study, not a new Lantus phase advancement.",
+      "source_packet": "audit_source_packets.json",
+      "independent_validation": false
+    },
+    {
+      "sample_number": 21,
+      "working_programme_id": "ING-cb224dcfd8a5cf88|IND-51fb019d71781d69",
+      "verdict": "recover_scoped_focal_activity",
+      "rationale": "Type2 diabetes with broad endocrine/metabolic ancestor tags is not a genuine disease basket. DWP16001 is the experimental agent; active comparator and matching placebo stay separate.",
+      "source_packet": "audit_source_packets.json",
+      "independent_validation": false
+    },
+    {
+      "sample_number": 22,
+      "working_programme_id": "ING-3aab512cdb15c872|IND-6e7ec145d7fccbd6",
+      "verdict": "correct_exclusion",
+      "rationale": "AML/MDS basket; cytarabine is a combination backbone and phases I/II are combined. No separate new cytarabine advancement.",
+      "source_packet": "audit_source_packets.json",
+      "independent_validation": false
+    },
+    {
+      "sample_number": 23,
+      "working_programme_id": "ING-c87b0ea44ecc6b24|IND-77bf5f854dd8808a",
+      "verdict": "correct_exclusion",
+      "rationale": "Postoperative academic Phase IV combinations, not new acetaminophen drug development.",
+      "source_packet": "audit_source_packets.json",
+      "independent_validation": false
+    },
+    {
+      "sample_number": 24,
+      "working_programme_id": "ING-3e1103787d0789fa|IND-8cf96463365fbd94",
+      "verdict": "scope_compatible_but_timing_lane",
+      "rationale": "Prematurity and low birth weight describe the BPD prevention population. Academic repurposing and missing actual-start flag remain; no core transition accepted.",
+      "source_packet": "audit_source_packets.json",
+      "independent_validation": false
+    }
+  ]
+}

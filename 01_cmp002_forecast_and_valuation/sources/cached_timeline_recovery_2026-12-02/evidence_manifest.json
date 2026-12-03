@@ -1,0 +1,24 @@
+{
+  "date": "2026-12-02",
+  "new_network_requests": 0,
+  "new_paid_access": false,
+  "OCR_used": false,
+  "agents_used": false,
+  "existing_sources": [
+    "sources/full_inventory_2026-12-01/registry/",
+    "data/evaluate_enrichment_2026-12-02/comment_leads.jsonl.gz",
+    "data/vendor_event_extraction_2026-12-02/",
+    "data/event_verification_2026-12-02/"
+  ],
+  "source_pointer_index": "data/cached_timeline_recovery_2026-12-02/cached_trial_context.jsonl.gz",
+  "source_comment_provenance": "data/cached_timeline_recovery_2026-12-02/phase_observations.jsonl.gz",
+  "quality_reviews": [
+    "fixed_timeline_audit_24.json",
+    "timeline_audit_reviews.json",
+    "audit_source_packets.json",
+    "fixed_clause_repair_audit.json",
+    "clause_repair_audit_reviews.json",
+    "verification.json"
+  ],
+  "note": "All new work reuses archived vendor and primary registry records. Repaired clauses are extractions of existing sources, not independent corroboration. Registry phase-at-start proxies and vendor inactivity assumptions remain explicit."
+}

@@ -1,0 +1,30 @@
+{
+  "exclude_registry_for_programmes": [
+    {
+      "working_programme_id": "ING-f9fe7b2541f17248|IND-9323d911616aafbf",
+      "reason": "ASP015K Topical is linked to oral peficitinib tablet trials. Exclude these registry observations for this vendor entity; do not delete its separate topical history.",
+      "sample_number": 18
+    }
+  ],
+  "accept_scoped_trials": [
+    {
+      "working_programme_id": "VENDOR-66388|IND-5bde44aaf50c816d",
+      "nct_id": "NCT05177770",
+      "core": false,
+      "reason": "Metastatic castration-resistant prostate cancer and prostate cancer are compatible scope labels, not separate disease baskets. Three investigational agents require combination expansion lane.",
+      "sample_number": 19
+    },
+    {
+      "working_programme_id": "ING-cb224dcfd8a5cf88|IND-51fb019d71781d69",
+      "nct_id": "NCT05505994",
+      "core": true,
+      "reason": "Type2 diabetes with broad endocrine/metabolic ancestor tags is not a genuine disease basket. DWP16001 is the experimental agent; active comparator and matching placebo stay separate.",
+      "sample_number": 21
+    }
+  ],
+  "global_rule_changes": [
+    "extension/rollover evidence supplies phase attainment, not original phase-start date",
+    "known earlier higher-phase activity blocks later phase-start backfilling",
+    "ignore placebo and matching placebo when evaluating focal-drug experimental monotherapy"
+  ]
+}

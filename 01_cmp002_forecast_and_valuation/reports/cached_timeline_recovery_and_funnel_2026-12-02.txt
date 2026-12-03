@@ -1,0 +1,101 @@
+Cached programme timelines and nested phase-evidence rerun — 2 December 2026
+
+Project 1 | outcome cutoff 16 November 2026 | retrospective source snapshot
+
+
+
+Completed work
+
+All 199,342 source candidates are preserved and mapped to 182,820 provisional ingredient-family/indication groups. This groups repeated catalogue listings; it does not establish that every family is a validated molecule or eligible development programme. Different indications remain separate; the reviewed ION269 Down-syndrome/Alzheimer-risk labels are consolidated.
+
+Joined 60,173 single-phase observations from vendor history and cached trials, plus combined-phase source records. 34,593 clinical-screen groups now have single or combined-phase evidence. No new network requests, paid sources, OCR, or agents were used.
+
+
+
+What changed
+
+The core working I-to-II / II-to-III table now has 1,005 distinct programme-phase advances across all dates, compared with 774 candidate keys in the prior vendor/registry union. There are 385 newly recovered keys and 154 earlier keys not retained in the core view. The latter include timing, identity and scope holds, not just proven false events. The core includes explicitly flagged registry phase-at-start proxies; it is not an independently verified cohort.
+
+Across broader timing/role sensitivities, there are 2,828 distinct early-phase advancement candidates. 1,708 evidence records have interval timing rather than a reported transition start. These are not all additional independent successes.
+
+An extraction bug split semicolons inside parentheses, severing the phase from its activity statement. For example, Phase III (trial name; n=170) ongoing was split into fragments. Parenthesis-aware parsing recovered 9,329 additional usable single-phase activity observations from the same archived comments. Forecast clauses remain excluded. Frozen earlier outputs are preserved.
+
+
+
+Checks and corrections
+
+The fixed 24-case audit covered advances in approved, stopped and active-claim programmes, plus excluded-link controls. Six additional repaired-clause cases were reviewed, and the four closest peer comments re-read. This is a same-researcher diagnostic audit, not a representative error-rate estimate.
+
+Extension studies now support phase attainment rather than dating the original phase entry. Earlier higher-stage activity blocks later bridging/extension dates from being counted as new advances. Oral peficitinib trials were removed from ASP015K Topical. Redundant disease hierarchy labels were distinguished from real disease baskets in two reviewed trials. Placebo drugs no longer falsely make an experimental arm a combination.
+
+RG6496 trial cessation is not classified as programme failure. Combined-phase cessation allocation is held where a separate phase cannot be established. Tofersen retains its scoped approval evidence without inheriting ISIS333611 history. Trial termination alone never becomes programme failure. Later starts identify possible restarts or obsolete cessation claims.
+
+
+
+Nested funnel: coverage, not PoS denominators
+
+Layer | original source screen | working family/indication groups | groups with phase evidence
+
+All therapeutic clinical-programme candidates | 100,928 | 86,769 | 34,593
+
+All rare-disease candidates, including oncology | 12,958 | 12,185 | 6,168
+
+Non-oncology rare disease | 5,140 | 4,766 | 2,297
+
+Above + CNS | 902 | 846 | 415
+
+Above + gene/RNA medicine | 95 | 95 | 67
+
+Above + ASO | 33 | 33 | 27
+
+Above + intrathecal | 19 | 19 | 18
+
+Above + protein restoration | 7 | 7 | 7
+
+Above + closest neurodevelopmental mechanism | 4 | 4 | 4
+
+Each successive layer retains the earlier filters. The CNS layer is non-oncology rare CNS, followed by gene/RNA medicines, ASOs, intrathecal delivery, protein restoration and the closest neurodevelopmental rationale. All-CNS, Alzheimer and CNS-excluding-Alzheimer branches are saved separately.
+
+Family membership is the union of its source members. Related catalogue members may have individually unresolved eligibility; source_candidates_including_related_family_members records this separately. Original source screens remain visible. Rarity remains a reference/vendor-supported classification, not fully validated US prevalence.
+
+
+
+2016–2025 broad evidence diagnostic (core registry-proxy view)
+
+Phase | captured advances | reported cessations | presumed cessations | captured resolved fraction
+
+1 | 146 | 1,306 | 6,001 | 1.96%
+
+2 | 181 | 1,652 | 6,054 | 2.29%
+
+3 | 162 | 483 | 1,550 | 7.38%
+
+regulatory | 1,814 | 0 | 0 | not estimated
+
+These fractions describe the captured evidence only. They are NOT population phase success rates, an estimate of lifetime approval, or a basis for CMP-002 valuation. The unusually sparse advancement histories and missing regulatory nonapproval outcomes expose continuing asymmetric ascertainment. Multiplying the fractions would create a misleading composite. Separate 2016–2020, 2021–2025, 2026-partial, reported-stop-only, role/timing and single-product-family sensitivities are saved in nested_funnel_results.json.
+
+
+
+Closest peers: what the joined timelines recover
+
+Rugonersen: Phase I trials and a vendor-reported Phase III start in July 2026. A separate Phase II transition is not established by these records.
+
+Zorevunersen: combined I/II evidence and Phase III activity reported by March 2026. The original Phase III start date is not established by the ongoing-activity statement.
+
+GTX-102: combined I/II history, distinct Phase III Aspire start evidence, and independently sourced programme winddown disclosed 4 November 2026. Its later standalone Phase II Aurora does not retroactively define the earlier route to Phase III.
+
+Obudanersen: combined I/II history and vendor-reported Phase III initiation by December 2025, followed by July 2026 enrollment completion. This is a reported activity date, not proof of first global Phase III entry; the later registry snapshot has an earlier start claim and remains a separate cutoff/timing issue.
+
+All four therefore have evidence of Phase III activity in the recovered history; that does not establish positive Phase II efficacy or eventual approval. Three have a combined I/II-to-III pathway in this extraction; the fourth has Phase I and later III evidence with the intermediate step unobserved. Combined-pathway counts overlap ordinary II-to-III evidence where both exist and must not be added to it.
+
+
+
+Model use and stopping point
+
+The pipeline and evidence rerun are complete for this bounded pass. Use the recovered histories and scope corrections as provisional inputs. The full-inventory population PoS and Needham 25% calibration remain unsupported. Missing outcomes, uncertain identity/geography and the incomplete mapping of broad disease labels persist. The IQVIA duration-based cessation-date adjustment is still not implemented without a suitable duration reference distribution.
+
+The remaining constraint is source coverage. Another increment of convenient matches will not establish an unbiased population denominator. The next substantive expansion needs more complete historical phase records or a prespecified, outcome-balanced probability-sampling design; it should be scoped and costed before expensive collection. No uncapped manual review has begun.
+
+
+
+Files: data/cached_timeline_recovery_2026-12-02/ contains every source-to-group mapping, timelines, observations, progression evidence, exclusions, audited packets, nested tables and checks. Original cached sources remain at their recorded paths. Protocol: protocol/cached_timeline_recovery_2026-12-02.txt. Reproduction: recover_cached_programme_timelines.py, index_cached_timeline_trials.py (context bootstrap), then report_cached_timelines.py; the frozen correction and audit inputs are retained.

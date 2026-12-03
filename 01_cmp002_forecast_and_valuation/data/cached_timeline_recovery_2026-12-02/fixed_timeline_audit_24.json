@@ -1,0 +1,2326 @@
+{
+  "design": "Frozen 24-case stratified diagnostic sample; not representative precision/recall validation. Three per available outcome/grade stratum plus excluded-link controls.",
+  "records": [
+    {
+      "stratum": [
+        "active_or_other_claim",
+        "documented_start"
+      ],
+      "programme": {
+        "working_programme_id": "VENDOR-42633|IND-cf8d35508e99d518",
+        "candidate_pair_ids": [
+          "EV-42633-cf8d35508e99"
+        ],
+        "vendor_product_ids": [
+          "42633"
+        ],
+        "names": [
+          "ID93+GLA-SE"
+        ],
+        "indications": [
+          "Tuberculosis prophylaxis (TB)"
+        ],
+        "peer_mask": [
+          true,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "multi_product_family": false,
+        "identity_hold": false,
+        "scope_hold": false,
+        "clinical_screen": true,
+        "status_bucket": "active_or_other_claim",
+        "all_cns": false,
+        "alzheimer": false,
+        "biosimilar_signal": false
+      },
+      "transition": {
+        "transition_id": "92d8a263ccd287d99434",
+        "working_programme_id": "VENDOR-42633|IND-cf8d35508e99d518",
+        "from_phase": 1,
+        "to_phase": 2,
+        "date_lower": "2015-09-01",
+        "date_upper": "2015-09-30",
+        "evidence_grade": "documented_start",
+        "lower_observation_id": "416917f0b2e2fa7579ae",
+        "higher_observation_id": "f824915d59273675693b",
+        "distinct_trials": true,
+        "window": "other_or_boundary",
+        "historical_phase_at_start_verified": true
+      },
+      "lower": {
+        "working_programme_id": "VENDOR-42633|IND-cf8d35508e99d518",
+        "source_candidate_pair_id": "EV-42633-cf8d35508e99",
+        "phase": 1,
+        "date_lower": "2014-11-01",
+        "date_upper": "2014-11-30",
+        "source_kind": "vendor",
+        "start_reported": false,
+        "registry_proxy": false,
+        "core_registry": false,
+        "source_event_id": "VDE-1127519172ce899dd42b",
+        "source_comment_id": "6de366448b8c3928b2a0",
+        "source_csv_record": 495268,
+        "text": "+ve PI preliminary data",
+        "kind": "phase_results_or_completion",
+        "observation_id": "416917f0b2e2fa7579ae"
+      },
+      "higher": {
+        "working_programme_id": "VENDOR-42633|IND-cf8d35508e99d518",
+        "source_candidate_pair_id": "EV-42633-cf8d35508e99",
+        "phase": 2,
+        "date_lower": "2015-09-01",
+        "date_upper": "2015-09-30",
+        "source_kind": "vendor",
+        "start_reported": true,
+        "registry_proxy": false,
+        "core_registry": false,
+        "source_event_id": "VDE-0fc2f5e79003d6472d7c",
+        "source_comment_id": "6de366448b8c3928b2a0",
+        "source_csv_record": 495268,
+        "text": "PIIa (n=60) initiated in S. Africa",
+        "kind": "phase_start_reported",
+        "observation_id": "f824915d59273675693b"
+      }
+    },
+    {
+      "stratum": [
+        "active_or_other_claim",
+        "documented_start"
+      ],
+      "programme": {
+        "working_programme_id": "ING-0f90fe1654c33bde|IND-c2d1da88e8e9561f",
+        "candidate_pair_ids": [
+          "EV-17765-c2d1da88e8e9"
+        ],
+        "vendor_product_ids": [
+          "17765"
+        ],
+        "names": [
+          "Samelisant"
+        ],
+        "indications": [
+          "Narcolepsy"
+        ],
+        "peer_mask": [
+          true,
+          true,
+          true,
+          true,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "multi_product_family": false,
+        "identity_hold": false,
+        "scope_hold": false,
+        "clinical_screen": true,
+        "status_bucket": "active_or_other_claim",
+        "all_cns": true,
+        "alzheimer": false,
+        "biosimilar_signal": false
+      },
+      "transition": {
+        "transition_id": "54effc4cc3d5973242f7",
+        "working_programme_id": "ING-0f90fe1654c33bde|IND-c2d1da88e8e9561f",
+        "from_phase": 2,
+        "to_phase": 3,
+        "date_lower": "2026-06-01",
+        "date_upper": "2026-06-30",
+        "evidence_grade": "documented_start",
+        "lower_observation_id": "132495eb255e24b13c0e",
+        "higher_observation_id": "6a4c10e6969ce80e8369",
+        "distinct_trials": true,
+        "window": "2026_partial",
+        "historical_phase_at_start_verified": true
+      },
+      "lower": {
+        "working_programme_id": "ING-0f90fe1654c33bde|IND-c2d1da88e8e9561f",
+        "phase": 2,
+        "date_lower": "2019-09-21",
+        "date_upper": "2019-09-21",
+        "source_kind": "registry",
+        "start_reported": true,
+        "registry_proxy": true,
+        "core_registry": true,
+        "nct_id": "NCT04072380",
+        "source_file": "sources/full_inventory_2026-12-01/registry/page_0249.json.gz",
+        "source_pointer": "/studies/754",
+        "experimental": true,
+        "enrollment": {
+          "count": 190,
+          "type": "ACTUAL"
+        },
+        "overall_status": "COMPLETED",
+        "lead_sponsor": {
+          "class": "INDUSTRY",
+          "name": "Suven Life Sciences Limited"
+        },
+        "matched_aliases": [
+          "samelisant",
+          "suvng3031"
+        ],
+        "warning": "Current single phase assigned to actual start as an explicit timing proxy; historical phase-at-start not verified.",
+        "observation_id": "132495eb255e24b13c0e"
+      },
+      "higher": {
+        "working_programme_id": "ING-0f90fe1654c33bde|IND-c2d1da88e8e9561f",
+        "source_candidate_pair_id": "EV-17765-c2d1da88e8e9",
+        "phase": 3,
+        "date_lower": "2026-06-01",
+        "date_upper": "2026-06-30",
+        "source_kind": "vendor",
+        "start_reported": true,
+        "registry_proxy": false,
+        "core_registry": false,
+        "source_event_id": "VDE-1a2c229d7348b7add998",
+        "source_comment_id": "a5c4b1c3d2cb60a922b2",
+        "source_csv_record": 285405,
+        "text": "PIII trial (AWAKE) initiated",
+        "kind": "phase_start_reported",
+        "observation_id": "6a4c10e6969ce80e8369"
+      }
+    },
+    {
+      "stratum": [
+        "active_or_other_claim",
+        "documented_start"
+      ],
+      "programme": {
+        "working_programme_id": "ING-4157d2081fc6a407|IND-003e23e8c663c373",
+        "candidate_pair_ids": [
+          "EV-46421-003e23e8c663"
+        ],
+        "vendor_product_ids": [
+          "46421"
+        ],
+        "names": [
+          "Staccato Alprazolam"
+        ],
+        "indications": [
+          "Seizures, general"
+        ],
+        "peer_mask": [
+          true,
+          null,
+          null,
+          null,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "multi_product_family": false,
+        "identity_hold": false,
+        "scope_hold": false,
+        "clinical_screen": true,
+        "status_bucket": "active_or_other_claim",
+        "all_cns": true,
+        "alzheimer": false,
+        "biosimilar_signal": false
+      },
+      "transition": {
+        "transition_id": "ae35feda6f6b256c291a",
+        "working_programme_id": "ING-4157d2081fc6a407|IND-003e23e8c663c373",
+        "from_phase": 1,
+        "to_phase": 2,
+        "date_lower": "2015-01-01",
+        "date_upper": "2015-01-31",
+        "evidence_grade": "documented_start",
+        "lower_observation_id": "a1ebd995c51432088fda",
+        "higher_observation_id": "05b63125439e020a570c",
+        "distinct_trials": true,
+        "window": "other_or_boundary",
+        "historical_phase_at_start_verified": true
+      },
+      "lower": {
+        "working_programme_id": "ING-4157d2081fc6a407|IND-003e23e8c663c373",
+        "source_candidate_pair_id": "EV-46421-003e23e8c663",
+        "phase": 1,
+        "date_lower": "2014-03-01",
+        "date_upper": "2014-03-31",
+        "source_kind": "vendor",
+        "start_reported": false,
+        "registry_proxy": false,
+        "core_registry": false,
+        "source_event_id": "VDE-09432a1c1a6ff248180b",
+        "source_comment_id": "a39f5fb1c64a2c73388d",
+        "source_csv_record": 207933,
+        "text": "Disclosed as PI (n=50) completed",
+        "kind": "phase_results_or_completion",
+        "observation_id": "a1ebd995c51432088fda"
+      },
+      "higher": {
+        "working_programme_id": "ING-4157d2081fc6a407|IND-003e23e8c663c373",
+        "source_candidate_pair_id": "EV-46421-003e23e8c663",
+        "phase": 2,
+        "date_lower": "2015-01-01",
+        "date_upper": "2015-01-31",
+        "source_kind": "vendor",
+        "start_reported": true,
+        "registry_proxy": false,
+        "core_registry": false,
+        "source_event_id": "VDE-2f930c14ab4ccaea1d6e",
+        "source_comment_id": "a39f5fb1c64a2c73388d",
+        "source_csv_record": 207933,
+        "text": "PIIa (PoC) initiated",
+        "kind": "phase_start_reported",
+        "observation_id": "05b63125439e020a570c"
+      }
+    },
+    {
+      "stratum": [
+        "active_or_other_claim",
+        "registry_proxy"
+      ],
+      "programme": {
+        "working_programme_id": "ING-991f36e54b0d28f5|IND-f0102f717a93149c",
+        "candidate_pair_ids": [
+          "EV-62095-f0102f717a93"
+        ],
+        "vendor_product_ids": [
+          "62095"
+        ],
+        "names": [
+          "Repinatrabit"
+        ],
+        "indications": [
+          "Phenylketonuria (PKU)"
+        ],
+        "peer_mask": [
+          true,
+          true,
+          true,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "multi_product_family": false,
+        "identity_hold": false,
+        "scope_hold": false,
+        "clinical_screen": true,
+        "status_bucket": "active_or_other_claim",
+        "all_cns": false,
+        "alzheimer": false,
+        "biosimilar_signal": false
+      },
+      "transition": {
+        "transition_id": "30915b43abdd7ebb2a46",
+        "working_programme_id": "ING-991f36e54b0d28f5|IND-f0102f717a93149c",
+        "from_phase": 2,
+        "to_phase": 3,
+        "date_lower": "2025-10-20",
+        "date_upper": "2025-10-20",
+        "evidence_grade": "registry_proxy",
+        "lower_observation_id": "b7209717da9ef541e753",
+        "higher_observation_id": "27e14be768980f3a17f2",
+        "distinct_trials": true,
+        "window": "2021-2025",
+        "historical_phase_at_start_verified": false
+      },
+      "lower": {
+        "working_programme_id": "ING-991f36e54b0d28f5|IND-f0102f717a93149c",
+        "source_candidate_pair_id": "EV-62095-f0102f717a93",
+        "phase": 2,
+        "date_lower": "2025-01-01",
+        "date_upper": "2025-01-31",
+        "source_kind": "vendor",
+        "start_reported": false,
+        "registry_proxy": false,
+        "core_registry": false,
+        "source_event_id": "VDE-1379a217fc1a0684a39f",
+        "source_comment_id": "21a6cf16f7166e50c946",
+        "source_csv_record": 444579,
+        "text": "PII (NCT06637514) active, not open for recruitment",
+        "kind": "phase_activity_reported",
+        "observation_id": "b7209717da9ef541e753"
+      },
+      "higher": {
+        "working_programme_id": "ING-991f36e54b0d28f5|IND-f0102f717a93149c",
+        "phase": 3,
+        "date_lower": "2025-10-20",
+        "date_upper": "2025-10-20",
+        "source_kind": "registry",
+        "start_reported": true,
+        "registry_proxy": true,
+        "core_registry": true,
+        "nct_id": "NCT06971731",
+        "source_file": "sources/full_inventory_2026-12-01/registry/page_0411.json.gz",
+        "source_pointer": "/studies/803",
+        "experimental": true,
+        "enrollment": {
+          "count": 120,
+          "type": "ESTIMATED"
+        },
+        "overall_status": "RECRUITING",
+        "lead_sponsor": {
+          "class": "INDUSTRY",
+          "name": "Otsuka Pharmaceutical Development & Commercialization, Inc."
+        },
+        "matched_aliases": [
+          "jnt517"
+        ],
+        "warning": "Current single phase assigned to actual start as an explicit timing proxy; historical phase-at-start not verified.",
+        "observation_id": "27e14be768980f3a17f2"
+      }
+    },
+    {
+      "stratum": [
+        "active_or_other_claim",
+        "registry_proxy"
+      ],
+      "programme": {
+        "working_programme_id": "VENDOR-5460|IND-b456613800be8414",
+        "candidate_pair_ids": [
+          "EV-5460-b456613800be"
+        ],
+        "vendor_product_ids": [
+          "5460"
+        ],
+        "names": [
+          "Sonelokimab"
+        ],
+        "indications": [
+          "Arthritis, psoriatic"
+        ],
+        "peer_mask": [
+          true,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "multi_product_family": false,
+        "identity_hold": false,
+        "scope_hold": false,
+        "clinical_screen": true,
+        "status_bucket": "active_or_other_claim",
+        "all_cns": false,
+        "alzheimer": false,
+        "biosimilar_signal": false
+      },
+      "transition": {
+        "transition_id": "6243815382b55a4b558d",
+        "working_programme_id": "VENDOR-5460|IND-b456613800be8414",
+        "from_phase": 2,
+        "to_phase": 3,
+        "date_lower": "2025-11-13",
+        "date_upper": "2025-11-13",
+        "evidence_grade": "registry_proxy",
+        "lower_observation_id": "3212135208f2e06b607b",
+        "higher_observation_id": "04ade401e77368b50836",
+        "distinct_trials": true,
+        "window": "2021-2025",
+        "historical_phase_at_start_verified": false
+      },
+      "lower": {
+        "working_programme_id": "VENDOR-5460|IND-b456613800be8414",
+        "phase": 2,
+        "date_lower": "2022-12-13",
+        "date_upper": "2022-12-13",
+        "source_kind": "registry",
+        "start_reported": true,
+        "registry_proxy": true,
+        "core_registry": true,
+        "nct_id": "NCT05640245",
+        "source_file": "sources/full_inventory_2026-12-01/registry/page_0337.json.gz",
+        "source_pointer": "/studies/486",
+        "experimental": true,
+        "enrollment": {
+          "count": 207,
+          "type": "ACTUAL"
+        },
+        "overall_status": "COMPLETED",
+        "lead_sponsor": {
+          "class": "INDUSTRY",
+          "name": "MoonLake Immunotherapeutics AG"
+        },
+        "matched_aliases": [
+          "m1095",
+          "sonelokimab"
+        ],
+        "warning": "Current single phase assigned to actual start as an explicit timing proxy; historical phase-at-start not verified.",
+        "observation_id": "3212135208f2e06b607b"
+      },
+      "higher": {
+        "working_programme_id": "VENDOR-5460|IND-b456613800be8414",
+        "phase": 3,
+        "date_lower": "2025-11-13",
+        "date_upper": "2025-11-13",
+        "source_kind": "registry",
+        "start_reported": true,
+        "registry_proxy": true,
+        "core_registry": true,
+        "nct_id": "NCT07223138",
+        "source_file": "sources/full_inventory_2026-12-01/registry/page_0426.json.gz",
+        "source_pointer": "/studies/438",
+        "experimental": true,
+        "enrollment": {
+          "count": 1560,
+          "type": "ESTIMATED"
+        },
+        "overall_status": "ENROLLING_BY_INVITATION",
+        "lead_sponsor": {
+          "class": "INDUSTRY",
+          "name": "MoonLake Immunotherapeutics AG"
+        },
+        "matched_aliases": [
+          "sonelokimab"
+        ],
+        "warning": "Current single phase assigned to actual start as an explicit timing proxy; historical phase-at-start not verified.",
+        "observation_id": "04ade401e77368b50836"
+      }
+    },
+    {
+      "stratum": [
+        "active_or_other_claim",
+        "registry_proxy"
+      ],
+      "programme": {
+        "working_programme_id": "VENDOR-22069|IND-535f2137a199742a",
+        "candidate_pair_ids": [
+          "EV-22069-535f2137a199"
+        ],
+        "vendor_product_ids": [
+          "22069"
+        ],
+        "names": [
+          "Izokibep"
+        ],
+        "indications": [
+          "Hidradenitis suppurativa"
+        ],
+        "peer_mask": [
+          true,
+          null,
+          null,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "multi_product_family": false,
+        "identity_hold": false,
+        "scope_hold": false,
+        "clinical_screen": true,
+        "status_bucket": "active_or_other_claim",
+        "all_cns": false,
+        "alzheimer": false,
+        "biosimilar_signal": false
+      },
+      "transition": {
+        "transition_id": "50da060d68f930e0a73e",
+        "working_programme_id": "VENDOR-22069|IND-535f2137a199742a",
+        "from_phase": 2,
+        "to_phase": 3,
+        "date_lower": "2023-06-22",
+        "date_upper": "2023-06-22",
+        "evidence_grade": "registry_proxy",
+        "lower_observation_id": "96b107fa214a3e8e0abf",
+        "higher_observation_id": "da25838d28b9ea88c285",
+        "distinct_trials": true,
+        "window": "2021-2025",
+        "historical_phase_at_start_verified": false
+      },
+      "lower": {
+        "working_programme_id": "VENDOR-22069|IND-535f2137a199742a",
+        "phase": 2,
+        "date_lower": "2022-05-05",
+        "date_upper": "2022-05-05",
+        "source_kind": "registry",
+        "start_reported": true,
+        "registry_proxy": true,
+        "core_registry": true,
+        "nct_id": "NCT05355805",
+        "source_file": "sources/full_inventory_2026-12-01/registry/page_0321.json.gz",
+        "source_pointer": "/studies/283",
+        "experimental": true,
+        "enrollment": {
+          "count": 205,
+          "type": "ACTUAL"
+        },
+        "overall_status": "COMPLETED",
+        "lead_sponsor": {
+          "class": "INDUSTRY",
+          "name": "ACELYRIN Inc."
+        },
+        "matched_aliases": [
+          "izokibep"
+        ],
+        "warning": "Current single phase assigned to actual start as an explicit timing proxy; historical phase-at-start not verified.",
+        "observation_id": "96b107fa214a3e8e0abf"
+      },
+      "higher": {
+        "working_programme_id": "VENDOR-22069|IND-535f2137a199742a",
+        "phase": 3,
+        "date_lower": "2023-06-22",
+        "date_upper": "2023-06-22",
+        "source_kind": "registry",
+        "start_reported": true,
+        "registry_proxy": true,
+        "core_registry": true,
+        "nct_id": "NCT05905783",
+        "source_file": "sources/full_inventory_2026-12-01/registry/page_0352.json.gz",
+        "source_pointer": "/studies/247",
+        "experimental": true,
+        "enrollment": {
+          "count": 258,
+          "type": "ACTUAL"
+        },
+        "overall_status": "TERMINATED",
+        "lead_sponsor": {
+          "class": "INDUSTRY",
+          "name": "ACELYRIN Inc."
+        },
+        "matched_aliases": [
+          "izokibep"
+        ],
+        "warning": "Current single phase assigned to actual start as an explicit timing proxy; historical phase-at-start not verified.",
+        "observation_id": "da25838d28b9ea88c285"
+      }
+    },
+    {
+      "stratum": [
+        "approval_claim",
+        "documented_start"
+      ],
+      "programme": {
+        "working_programme_id": "VENDOR-1461|IND-74d119bb28438b0d",
+        "candidate_pair_ids": [
+          "EV-1461-74d119bb2843"
+        ],
+        "vendor_product_ids": [
+          "1461"
+        ],
+        "names": [
+          "Vyleesi"
+        ],
+        "indications": [
+          "Sexual dysfunction, female"
+        ],
+        "peer_mask": [
+          true,
+          null,
+          null,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "multi_product_family": false,
+        "identity_hold": false,
+        "scope_hold": false,
+        "clinical_screen": true,
+        "status_bucket": "approval_claim",
+        "all_cns": false,
+        "alzheimer": false,
+        "biosimilar_signal": false
+      },
+      "transition": {
+        "transition_id": "c47d6a4ac781080bad54",
+        "working_programme_id": "VENDOR-1461|IND-74d119bb28438b0d",
+        "from_phase": 1,
+        "to_phase": 2,
+        "date_lower": "2006-02-01",
+        "date_upper": "2006-02-28",
+        "evidence_grade": "documented_start",
+        "lower_observation_id": "0f204bf26ca040142641",
+        "higher_observation_id": "8f62876a95deb7add22d",
+        "distinct_trials": true,
+        "window": "other_or_boundary",
+        "historical_phase_at_start_verified": true
+      },
+      "lower": {
+        "working_programme_id": "VENDOR-1461|IND-74d119bb28438b0d",
+        "source_candidate_pair_id": "EV-1461-74d119bb2843",
+        "phase": 1,
+        "date_lower": "2002-09-01",
+        "date_upper": "2002-09-30",
+        "source_kind": "vendor",
+        "start_reported": false,
+        "registry_proxy": false,
+        "core_registry": false,
+        "source_event_id": "VDE-6221cff839ba7e9fbae4",
+        "source_comment_id": "95c31b8022ee718c4bce",
+        "source_csv_record": 9279,
+        "text": "+ve PI data",
+        "kind": "phase_results_or_completion",
+        "observation_id": "0f204bf26ca040142641"
+      },
+      "higher": {
+        "working_programme_id": "VENDOR-1461|IND-74d119bb28438b0d",
+        "source_candidate_pair_id": "EV-1461-74d119bb2843",
+        "phase": 2,
+        "date_lower": "2006-02-01",
+        "date_upper": "2006-02-28",
+        "source_kind": "vendor",
+        "start_reported": true,
+        "registry_proxy": false,
+        "core_registry": false,
+        "source_event_id": "VDE-39955aeb77812b8ccdca",
+        "source_comment_id": "95c31b8022ee718c4bce",
+        "source_csv_record": 9279,
+        "text": "PIIb initiated",
+        "kind": "phase_start_reported",
+        "observation_id": "8f62876a95deb7add22d"
+      }
+    },
+    {
+      "stratum": [
+        "approval_claim",
+        "documented_start"
+      ],
+      "programme": {
+        "working_programme_id": "ING-d13cc041361fb9fc|IND-bad24379fff68ba2",
+        "candidate_pair_ids": [
+          "EV-233843-bad24379fff6",
+          "EV-46-bad24379fff6"
+        ],
+        "vendor_product_ids": [
+          "233843",
+          "46"
+        ],
+        "names": [
+          "Lupkynis",
+          "Voclosporin"
+        ],
+        "indications": [
+          "Systemic lupus erythematosus (SLE)"
+        ],
+        "peer_mask": [
+          true,
+          true,
+          true,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "multi_product_family": true,
+        "identity_hold": false,
+        "scope_hold": false,
+        "clinical_screen": true,
+        "status_bucket": "approval_claim",
+        "all_cns": false,
+        "alzheimer": false,
+        "biosimilar_signal": false
+      },
+      "transition": {
+        "transition_id": "e65799e8e1584af69054",
+        "working_programme_id": "ING-d13cc041361fb9fc|IND-bad24379fff68ba2",
+        "from_phase": 1,
+        "to_phase": 2,
+        "date_lower": "2018-06-01",
+        "date_upper": "2018-06-30",
+        "evidence_grade": "documented_start",
+        "lower_observation_id": "b537a815b8ea17daf79f",
+        "higher_observation_id": "2ea6646b95d8730fe8ab",
+        "distinct_trials": true,
+        "window": "2016-2020",
+        "historical_phase_at_start_verified": true
+      },
+      "lower": {
+        "working_programme_id": "ING-d13cc041361fb9fc|IND-bad24379fff68ba2",
+        "source_candidate_pair_id": "EV-46-bad24379fff6",
+        "phase": 1,
+        "date_lower": "2016-11-01",
+        "date_upper": "2016-11-30",
+        "source_kind": "vendor",
+        "start_reported": true,
+        "registry_proxy": false,
+        "core_registry": false,
+        "source_event_id": "VDE-3e2d4a94956a2b752f27",
+        "source_comment_id": "aba8dbf2584dc1264843",
+        "source_csv_record": 283566,
+        "text": "PI (Jpn) initiated",
+        "kind": "phase_start_reported",
+        "observation_id": "b537a815b8ea17daf79f"
+      },
+      "higher": {
+        "working_programme_id": "ING-d13cc041361fb9fc|IND-bad24379fff68ba2",
+        "source_candidate_pair_id": "EV-46-bad24379fff6",
+        "phase": 2,
+        "date_lower": "2018-06-01",
+        "date_upper": "2018-06-30",
+        "source_kind": "vendor",
+        "start_reported": true,
+        "registry_proxy": false,
+        "core_registry": false,
+        "source_event_id": "VDE-52919f5ea60ea5c986b5",
+        "source_comment_id": "ba8754afa3819502ffba",
+        "source_csv_record": 254491,
+        "text": "PII (AURORA 2 extension study) enrolment initiated in pts. w lupus nephritis",
+        "kind": "phase_start_reported",
+        "observation_id": "2ea6646b95d8730fe8ab"
+      }
+    },
+    {
+      "stratum": [
+        "approval_claim",
+        "documented_start"
+      ],
+      "programme": {
+        "working_programme_id": "VENDOR-164|IND-d620de2252ecdf22",
+        "candidate_pair_ids": [
+          "EV-164-d620de2252ec"
+        ],
+        "vendor_product_ids": [
+          "164"
+        ],
+        "names": [
+          "Naglazyme"
+        ],
+        "indications": [
+          "Maroteaux-Lamy disease (Mucopolysaccharidosis VI or MPS VI)"
+        ],
+        "peer_mask": [
+          true,
+          true,
+          true,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "multi_product_family": false,
+        "identity_hold": false,
+        "scope_hold": false,
+        "clinical_screen": true,
+        "status_bucket": "approval_claim",
+        "all_cns": false,
+        "alzheimer": false,
+        "biosimilar_signal": false
+      },
+      "transition": {
+        "transition_id": "f883e8a648c7c83e7d95",
+        "working_programme_id": "VENDOR-164|IND-d620de2252ecdf22",
+        "from_phase": 2,
+        "to_phase": 3,
+        "date_lower": "2003-07-01",
+        "date_upper": "2003-07-31",
+        "evidence_grade": "documented_start",
+        "lower_observation_id": "0b66745fb50d779954d1",
+        "higher_observation_id": "8be0de3522b82519a38f",
+        "distinct_trials": true,
+        "window": "other_or_boundary",
+        "historical_phase_at_start_verified": true
+      },
+      "lower": {
+        "working_programme_id": "VENDOR-164|IND-d620de2252ecdf22",
+        "source_candidate_pair_id": "EV-164-d620de2252ec",
+        "phase": 2,
+        "date_lower": "2002-03-01",
+        "date_upper": "2002-03-31",
+        "source_kind": "vendor",
+        "start_reported": true,
+        "registry_proxy": false,
+        "core_registry": false,
+        "source_event_id": "VDE-30e49be9b62d45a94b64",
+        "source_comment_id": "de49aeb4d9b856663aad",
+        "source_csv_record": 147707,
+        "text": "PII initiated",
+        "kind": "phase_start_reported",
+        "observation_id": "0b66745fb50d779954d1"
+      },
+      "higher": {
+        "working_programme_id": "VENDOR-164|IND-d620de2252ecdf22",
+        "source_candidate_pair_id": "EV-164-d620de2252ec",
+        "phase": 3,
+        "date_lower": "2003-07-01",
+        "date_upper": "2003-07-31",
+        "source_kind": "vendor",
+        "start_reported": true,
+        "registry_proxy": false,
+        "core_registry": false,
+        "source_event_id": "VDE-0869b7b61e9814b50a3f",
+        "source_comment_id": "de49aeb4d9b856663aad",
+        "source_csv_record": 147707,
+        "text": "PIII initiated",
+        "kind": "phase_start_reported",
+        "observation_id": "8be0de3522b82519a38f"
+      }
+    },
+    {
+      "stratum": [
+        "approval_claim",
+        "registry_proxy"
+      ],
+      "programme": {
+        "working_programme_id": "ING-1a6de9286facb366|IND-46b9bb4c0247da8b",
+        "candidate_pair_ids": [
+          "EV-6024-46b9bb4c0247"
+        ],
+        "vendor_product_ids": [
+          "6024"
+        ],
+        "names": [
+          "Agamree"
+        ],
+        "indications": [
+          "Duchenne muscular dystrophy"
+        ],
+        "peer_mask": [
+          true,
+          true,
+          true,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "multi_product_family": false,
+        "identity_hold": false,
+        "scope_hold": false,
+        "clinical_screen": true,
+        "status_bucket": "approval_claim",
+        "all_cns": false,
+        "alzheimer": false,
+        "biosimilar_signal": false
+      },
+      "transition": {
+        "transition_id": "8acae056046b868f22b6",
+        "working_programme_id": "ING-1a6de9286facb366|IND-46b9bb4c0247da8b",
+        "from_phase": 1,
+        "to_phase": 2,
+        "date_lower": "2017-02-02",
+        "date_upper": "2017-02-02",
+        "evidence_grade": "registry_proxy",
+        "lower_observation_id": "b2589f643280a17330db",
+        "higher_observation_id": "2c1d17c851b226126c27",
+        "distinct_trials": true,
+        "window": "2016-2020",
+        "historical_phase_at_start_verified": false
+      },
+      "lower": {
+        "working_programme_id": "ING-1a6de9286facb366|IND-46b9bb4c0247da8b",
+        "source_candidate_pair_id": "EV-6024-46b9bb4c0247",
+        "phase": 1,
+        "date_lower": "2015-02-01",
+        "date_upper": "2015-02-28",
+        "source_kind": "vendor",
+        "start_reported": true,
+        "registry_proxy": false,
+        "core_registry": false,
+        "source_event_id": "VDE-46f51fc54109ae4343f8",
+        "source_comment_id": "8b9f9cf4b63875af868e",
+        "source_csv_record": 128524,
+        "text": "PI initiated",
+        "kind": "phase_start_reported",
+        "observation_id": "b2589f643280a17330db"
+      },
+      "higher": {
+        "working_programme_id": "ING-1a6de9286facb366|IND-46b9bb4c0247da8b",
+        "phase": 2,
+        "date_lower": "2017-02-02",
+        "date_upper": "2017-02-02",
+        "source_kind": "registry",
+        "start_reported": true,
+        "registry_proxy": true,
+        "core_registry": true,
+        "nct_id": "NCT03038399",
+        "source_file": "sources/full_inventory_2026-12-01/registry/page_0189.json.gz",
+        "source_pointer": "/studies/938",
+        "experimental": true,
+        "enrollment": {
+          "count": 46,
+          "type": "ACTUAL"
+        },
+        "overall_status": "COMPLETED",
+        "lead_sponsor": {
+          "class": "INDUSTRY",
+          "name": "ReveraGen BioPharma, Inc."
+        },
+        "matched_aliases": [
+          "vbp15"
+        ],
+        "warning": "Current single phase assigned to actual start as an explicit timing proxy; historical phase-at-start not verified.",
+        "observation_id": "2c1d17c851b226126c27"
+      }
+    },
+    {
+      "stratum": [
+        "approval_claim",
+        "registry_proxy"
+      ],
+      "programme": {
+        "working_programme_id": "VENDOR-7138|IND-7950bf8100a6f2b5",
+        "candidate_pair_ids": [
+          "EV-7138-7950bf8100a6"
+        ],
+        "vendor_product_ids": [
+          "7138"
+        ],
+        "names": [
+          "Abecma"
+        ],
+        "indications": [
+          "Multiple myeloma"
+        ],
+        "peer_mask": [
+          true,
+          true,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "multi_product_family": false,
+        "identity_hold": false,
+        "scope_hold": false,
+        "clinical_screen": true,
+        "status_bucket": "approval_claim",
+        "all_cns": false,
+        "alzheimer": false,
+        "biosimilar_signal": false
+      },
+      "transition": {
+        "transition_id": "0ea905bae3f1aa6afcf1",
+        "working_programme_id": "VENDOR-7138|IND-7950bf8100a6f2b5",
+        "from_phase": 2,
+        "to_phase": 3,
+        "date_lower": "2019-04-16",
+        "date_upper": "2019-04-16",
+        "evidence_grade": "registry_proxy",
+        "lower_observation_id": "aae5df8b1e91d29d3334",
+        "higher_observation_id": "4e45d29f5e3ca60e39a6",
+        "distinct_trials": true,
+        "window": "2016-2020",
+        "historical_phase_at_start_verified": false
+      },
+      "lower": {
+        "working_programme_id": "VENDOR-7138|IND-7950bf8100a6f2b5",
+        "phase": 2,
+        "date_lower": "2017-12-13",
+        "date_upper": "2017-12-13",
+        "source_kind": "registry",
+        "start_reported": true,
+        "registry_proxy": true,
+        "core_registry": true,
+        "nct_id": "NCT03361748",
+        "source_file": "sources/full_inventory_2026-12-01/registry/page_0208.json.gz",
+        "source_pointer": "/studies/774",
+        "experimental": true,
+        "enrollment": {
+          "count": 149,
+          "type": "ACTUAL"
+        },
+        "overall_status": "COMPLETED",
+        "lead_sponsor": {
+          "class": "INDUSTRY",
+          "name": "Celgene"
+        },
+        "matched_aliases": [
+          "bb2121"
+        ],
+        "warning": "Current single phase assigned to actual start as an explicit timing proxy; historical phase-at-start not verified.",
+        "observation_id": "aae5df8b1e91d29d3334"
+      },
+      "higher": {
+        "working_programme_id": "VENDOR-7138|IND-7950bf8100a6f2b5",
+        "phase": 3,
+        "date_lower": "2019-04-16",
+        "date_upper": "2019-04-16",
+        "source_kind": "registry",
+        "start_reported": true,
+        "registry_proxy": true,
+        "core_registry": true,
+        "nct_id": "NCT03651128",
+        "source_file": "sources/full_inventory_2026-12-01/registry/page_0225.json.gz",
+        "source_pointer": "/studies/590",
+        "experimental": true,
+        "enrollment": {
+          "count": 386,
+          "type": "ACTUAL"
+        },
+        "overall_status": "COMPLETED",
+        "lead_sponsor": {
+          "class": "INDUSTRY",
+          "name": "Celgene"
+        },
+        "matched_aliases": [
+          "bb2121"
+        ],
+        "warning": "Current single phase assigned to actual start as an explicit timing proxy; historical phase-at-start not verified.",
+        "observation_id": "4e45d29f5e3ca60e39a6"
+      }
+    },
+    {
+      "stratum": [
+        "approval_claim",
+        "registry_proxy"
+      ],
+      "programme": {
+        "working_programme_id": "ING-a1fee8d2b7e7a15f|IND-6b296cd3570b9db8",
+        "candidate_pair_ids": [
+          "EV-582-6b296cd3570b"
+        ],
+        "vendor_product_ids": [
+          "582"
+        ],
+        "names": [
+          "Zydelig"
+        ],
+        "indications": [
+          "Leukaemia, chronic lymphocytic (CLL)"
+        ],
+        "peer_mask": [
+          true,
+          true,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "multi_product_family": false,
+        "identity_hold": false,
+        "scope_hold": false,
+        "clinical_screen": true,
+        "status_bucket": "approval_claim",
+        "all_cns": false,
+        "alzheimer": false,
+        "biosimilar_signal": false
+      },
+      "transition": {
+        "transition_id": "fbb5e092374c05be9ab7",
+        "working_programme_id": "ING-a1fee8d2b7e7a15f|IND-6b296cd3570b9db8",
+        "from_phase": 2,
+        "to_phase": 3,
+        "date_lower": "2012-10-03",
+        "date_upper": "2012-10-03",
+        "evidence_grade": "registry_proxy",
+        "lower_observation_id": "3afe8a6e699a07f0bb52",
+        "higher_observation_id": "a4e33a16fc6e5c51efe0",
+        "distinct_trials": true,
+        "window": "other_or_boundary",
+        "historical_phase_at_start_verified": false
+      },
+      "lower": {
+        "working_programme_id": "ING-a1fee8d2b7e7a15f|IND-6b296cd3570b9db8",
+        "source_candidate_pair_id": "EV-582-6b296cd3570b",
+        "phase": 2,
+        "date_lower": "2010-08-01",
+        "date_upper": "2010-08-31",
+        "source_kind": "vendor",
+        "start_reported": true,
+        "registry_proxy": false,
+        "core_registry": false,
+        "source_event_id": "VDE-fe83b22ed23f3ec559a6",
+        "source_comment_id": "9f39b340a21b10714f6e",
+        "source_csv_record": 295561,
+        "text": "PII (n=60) initiated in combination with rituximab",
+        "kind": "phase_start_reported",
+        "observation_id": "3afe8a6e699a07f0bb52"
+      },
+      "higher": {
+        "working_programme_id": "ING-a1fee8d2b7e7a15f|IND-6b296cd3570b9db8",
+        "phase": 3,
+        "date_lower": "2012-10-03",
+        "date_upper": "2012-10-03",
+        "source_kind": "registry",
+        "start_reported": true,
+        "registry_proxy": true,
+        "core_registry": true,
+        "nct_id": "NCT01539291",
+        "source_file": "sources/full_inventory_2026-12-01/registry/page_0099.json.gz",
+        "source_pointer": "/studies/483",
+        "experimental": true,
+        "enrollment": {
+          "count": 161,
+          "type": "ACTUAL"
+        },
+        "overall_status": "TERMINATED",
+        "lead_sponsor": {
+          "class": "INDUSTRY",
+          "name": "Gilead Sciences"
+        },
+        "matched_aliases": [
+          "cal101",
+          "gs1101",
+          "idelalisib",
+          "zydelig"
+        ],
+        "warning": "Current single phase assigned to actual start as an explicit timing proxy; historical phase-at-start not verified.",
+        "observation_id": "a4e33a16fc6e5c51efe0"
+      }
+    },
+    {
+      "stratum": [
+        "stop_claim",
+        "documented_start"
+      ],
+      "programme": {
+        "working_programme_id": "ING-da1671767fafa75a|IND-17b012be6d020529",
+        "candidate_pair_ids": [
+          "EV-15712-17b012be6d02"
+        ],
+        "vendor_product_ids": [
+          "15712"
+        ],
+        "names": [
+          "Ushercell"
+        ],
+        "indications": [
+          "Contraception, female"
+        ],
+        "peer_mask": [
+          true,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "multi_product_family": false,
+        "identity_hold": false,
+        "scope_hold": false,
+        "clinical_screen": true,
+        "status_bucket": "stop_claim",
+        "all_cns": false,
+        "alzheimer": false,
+        "biosimilar_signal": false
+      },
+      "transition": {
+        "transition_id": "35c3b32494e38a8fa952",
+        "working_programme_id": "ING-da1671767fafa75a|IND-17b012be6d020529",
+        "from_phase": 1,
+        "to_phase": 2,
+        "date_lower": "2004-03-01",
+        "date_upper": "2004-03-31",
+        "evidence_grade": "documented_start",
+        "lower_observation_id": "1f2cabbdbe41bcfcd572",
+        "higher_observation_id": "871a8d7078a0e6a2d5ef",
+        "distinct_trials": true,
+        "window": "other_or_boundary",
+        "historical_phase_at_start_verified": true
+      },
+      "lower": {
+        "working_programme_id": "ING-da1671767fafa75a|IND-17b012be6d020529",
+        "source_candidate_pair_id": "EV-15712-17b012be6d02",
+        "phase": 1,
+        "date_lower": "2002-03-01",
+        "date_upper": "2002-03-31",
+        "source_kind": "vendor",
+        "start_reported": false,
+        "registry_proxy": false,
+        "core_registry": false,
+        "source_event_id": "VDE-94d249271d60d1400891",
+        "source_comment_id": "54455ab5bad0d0421568",
+        "source_csv_record": 238487,
+        "text": "+ve second & third PI results. 1999: +ve first PI results",
+        "kind": "phase_results_or_completion",
+        "observation_id": "1f2cabbdbe41bcfcd572"
+      },
+      "higher": {
+        "working_programme_id": "ING-da1671767fafa75a|IND-17b012be6d020529",
+        "source_candidate_pair_id": "EV-15712-17b012be6d02",
+        "phase": 2,
+        "date_lower": "2004-03-01",
+        "date_upper": "2004-03-31",
+        "source_kind": "vendor",
+        "start_reported": true,
+        "registry_proxy": false,
+        "core_registry": false,
+        "source_event_id": "VDE-ede24f346ecee2155629",
+        "source_comment_id": "54455ab5bad0d0421568",
+        "source_csv_record": 238487,
+        "text": "PII commenced",
+        "kind": "phase_start_reported",
+        "observation_id": "871a8d7078a0e6a2d5ef"
+      }
+    },
+    {
+      "stratum": [
+        "stop_claim",
+        "documented_start"
+      ],
+      "programme": {
+        "working_programme_id": "VENDOR-51986|IND-aa031c94ba9bcff0",
+        "candidate_pair_ids": [
+          "EV-51986-aa031c94ba9b"
+        ],
+        "vendor_product_ids": [
+          "51986"
+        ],
+        "names": [
+          "SPP635"
+        ],
+        "indications": [
+          "Hypertension (HTN)"
+        ],
+        "peer_mask": [
+          true,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "multi_product_family": false,
+        "identity_hold": false,
+        "scope_hold": false,
+        "clinical_screen": true,
+        "status_bucket": "stop_claim",
+        "all_cns": false,
+        "alzheimer": false,
+        "biosimilar_signal": false
+      },
+      "transition": {
+        "transition_id": "973c37f0b82a3aa28579",
+        "working_programme_id": "VENDOR-51986|IND-aa031c94ba9bcff0",
+        "from_phase": 1,
+        "to_phase": 2,
+        "date_lower": "2007-12-01",
+        "date_upper": "2007-12-31",
+        "evidence_grade": "documented_start",
+        "lower_observation_id": "dcf68b25fb1b2e9a9d3c",
+        "higher_observation_id": "f13a93e47d2ece9f7487",
+        "distinct_trials": true,
+        "window": "other_or_boundary",
+        "historical_phase_at_start_verified": true
+      },
+      "lower": {
+        "working_programme_id": "VENDOR-51986|IND-aa031c94ba9bcff0",
+        "source_candidate_pair_id": "EV-51986-aa031c94ba9b",
+        "phase": 1,
+        "date_lower": "2005-10-01",
+        "date_upper": "2005-10-31",
+        "source_kind": "vendor",
+        "start_reported": true,
+        "registry_proxy": false,
+        "core_registry": false,
+        "source_event_id": "VDE-2cfca7bf9ee2b272dc77",
+        "source_comment_id": "8864303a42d170946814",
+        "source_csv_record": 57596,
+        "text": "PI initiated",
+        "kind": "phase_start_reported",
+        "observation_id": "dcf68b25fb1b2e9a9d3c"
+      },
+      "higher": {
+        "working_programme_id": "VENDOR-51986|IND-aa031c94ba9bcff0",
+        "source_candidate_pair_id": "EV-51986-aa031c94ba9b",
+        "phase": 2,
+        "date_lower": "2007-12-01",
+        "date_upper": "2007-12-31",
+        "source_kind": "vendor",
+        "start_reported": true,
+        "registry_proxy": false,
+        "core_registry": false,
+        "source_event_id": "VDE-6867887bba3cc85d7ec8",
+        "source_comment_id": "8864303a42d170946814",
+        "source_csv_record": 57596,
+        "text": "PIIa (Europe) initiated",
+        "kind": "phase_start_reported",
+        "observation_id": "f13a93e47d2ece9f7487"
+      }
+    },
+    {
+      "stratum": [
+        "stop_claim",
+        "documented_start"
+      ],
+      "programme": {
+        "working_programme_id": "ING-0dd785e9b9c85781|IND-ef20752964ca7dc7",
+        "candidate_pair_ids": [
+          "EV-69274-ef20752964ca"
+        ],
+        "vendor_product_ids": [
+          "69274"
+        ],
+        "names": [
+          "Sunharbo"
+        ],
+        "indications": [
+          "Atrial fibrillation (AF)"
+        ],
+        "peer_mask": [
+          true,
+          null,
+          null,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "multi_product_family": false,
+        "identity_hold": false,
+        "scope_hold": false,
+        "clinical_screen": true,
+        "status_bucket": "stop_claim",
+        "all_cns": false,
+        "alzheimer": false,
+        "biosimilar_signal": false
+      },
+      "transition": {
+        "transition_id": "fa84d05ba5d7df4b5f06",
+        "working_programme_id": "ING-0dd785e9b9c85781|IND-ef20752964ca7dc7",
+        "from_phase": 2,
+        "to_phase": 3,
+        "date_lower": "2023-02-01",
+        "date_upper": "2023-02-28",
+        "evidence_grade": "documented_start",
+        "lower_observation_id": "b28adbd58311b6770e76",
+        "higher_observation_id": "bbb907cb50d9be26eaa1",
+        "distinct_trials": true,
+        "window": "2021-2025",
+        "historical_phase_at_start_verified": true
+      },
+      "lower": {
+        "working_programme_id": "ING-0dd785e9b9c85781|IND-ef20752964ca7dc7",
+        "phase": 2,
+        "date_lower": "2020-01-30",
+        "date_upper": "2020-01-30",
+        "source_kind": "registry",
+        "start_reported": true,
+        "registry_proxy": true,
+        "core_registry": true,
+        "nct_id": "NCT04218266",
+        "source_file": "sources/full_inventory_2026-12-01/registry/page_0258.json.gz",
+        "source_pointer": "/studies/284",
+        "experimental": true,
+        "enrollment": {
+          "count": 755,
+          "type": "ACTUAL"
+        },
+        "overall_status": "COMPLETED",
+        "lead_sponsor": {
+          "class": "INDUSTRY",
+          "name": "Bayer"
+        },
+        "matched_aliases": [
+          "bay2433334"
+        ],
+        "warning": "Current single phase assigned to actual start as an explicit timing proxy; historical phase-at-start not verified.",
+        "observation_id": "b28adbd58311b6770e76"
+      },
+      "higher": {
+        "working_programme_id": "ING-0dd785e9b9c85781|IND-ef20752964ca7dc7",
+        "source_candidate_pair_id": "EV-69274-ef20752964ca",
+        "phase": 3,
+        "date_lower": "2023-02-01",
+        "date_upper": "2023-02-28",
+        "source_kind": "vendor",
+        "start_reported": true,
+        "registry_proxy": false,
+        "core_registry": false,
+        "source_event_id": "VDE-87db77381e02ab160927",
+        "source_comment_id": "47d951b600b5ca760f7b",
+        "source_csv_record": 27592,
+        "text": "PIII (OCEANIC-AF) first patient enrolled for SPAF",
+        "kind": "phase_start_reported",
+        "observation_id": "bbb907cb50d9be26eaa1"
+      }
+    },
+    {
+      "stratum": [
+        "stop_claim",
+        "registry_proxy"
+      ],
+      "programme": {
+        "working_programme_id": "ING-c6c9430c0964b6ff|IND-a5e583e9217a8db2",
+        "candidate_pair_ids": [
+          "EV-10250-a5e583e9217a"
+        ],
+        "vendor_product_ids": [
+          "10250"
+        ],
+        "names": [
+          "Ulotaront"
+        ],
+        "indications": [
+          "Schizophrenia"
+        ],
+        "peer_mask": [
+          true,
+          null,
+          null,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "multi_product_family": false,
+        "identity_hold": false,
+        "scope_hold": false,
+        "clinical_screen": true,
+        "status_bucket": "stop_claim",
+        "all_cns": false,
+        "alzheimer": false,
+        "biosimilar_signal": false
+      },
+      "transition": {
+        "transition_id": "15d62d517239d49b9645",
+        "working_programme_id": "ING-c6c9430c0964b6ff|IND-a5e583e9217a8db2",
+        "from_phase": 2,
+        "to_phase": 3,
+        "date_lower": "2023-03-31",
+        "date_upper": "2023-03-31",
+        "evidence_grade": "registry_proxy",
+        "lower_observation_id": "5139c1e3a1dbb55e831f",
+        "higher_observation_id": "147e88eeffd02ae053f8",
+        "distinct_trials": true,
+        "window": "2021-2025",
+        "historical_phase_at_start_verified": false
+      },
+      "lower": {
+        "working_programme_id": "ING-c6c9430c0964b6ff|IND-a5e583e9217a8db2",
+        "phase": 2,
+        "date_lower": "2016-12-05",
+        "date_upper": "2016-12-05",
+        "source_kind": "registry",
+        "start_reported": true,
+        "registry_proxy": true,
+        "core_registry": true,
+        "nct_id": "NCT02969382",
+        "source_file": "sources/full_inventory_2026-12-01/registry/page_0185.json.gz",
+        "source_pointer": "/studies/868",
+        "experimental": true,
+        "enrollment": {
+          "count": 245,
+          "type": "ACTUAL"
+        },
+        "overall_status": "COMPLETED",
+        "lead_sponsor": {
+          "class": "INDUSTRY",
+          "name": "Otsuka Pharmaceutical Development & Commercialization, Inc."
+        },
+        "matched_aliases": [
+          "sep363856"
+        ],
+        "warning": "Current single phase assigned to actual start as an explicit timing proxy; historical phase-at-start not verified.",
+        "observation_id": "5139c1e3a1dbb55e831f"
+      },
+      "higher": {
+        "working_programme_id": "ING-c6c9430c0964b6ff|IND-a5e583e9217a8db2",
+        "phase": 3,
+        "date_lower": "2023-03-31",
+        "date_upper": "2023-03-31",
+        "source_kind": "registry",
+        "start_reported": true,
+        "registry_proxy": true,
+        "core_registry": true,
+        "nct_id": "NCT05741528",
+        "source_file": "sources/full_inventory_2026-12-01/registry/page_0343.json.gz",
+        "source_pointer": "/studies/62",
+        "experimental": true,
+        "enrollment": {
+          "count": 75,
+          "type": "ACTUAL"
+        },
+        "overall_status": "COMPLETED",
+        "lead_sponsor": {
+          "class": "INDUSTRY",
+          "name": "Otsuka Pharmaceutical Development & Commercialization, Inc."
+        },
+        "matched_aliases": [
+          "sep363856"
+        ],
+        "warning": "Current single phase assigned to actual start as an explicit timing proxy; historical phase-at-start not verified.",
+        "observation_id": "147e88eeffd02ae053f8"
+      }
+    },
+    {
+      "stratum": [
+        "stop_claim",
+        "registry_proxy"
+      ],
+      "programme": {
+        "working_programme_id": "ING-282fe35deb80077f|IND-709ee0fbb3d0bc1d",
+        "candidate_pair_ids": [
+          "EV-204814-709ee0fbb3d0",
+          "EV-5525-709ee0fbb3d0"
+        ],
+        "vendor_product_ids": [
+          "204814",
+          "5525"
+        ],
+        "names": [
+          "Otividex",
+          "SPT-2101"
+        ],
+        "indications": [
+          "Ménière's disease"
+        ],
+        "peer_mask": [
+          true,
+          null,
+          null,
+          null,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "multi_product_family": true,
+        "identity_hold": false,
+        "scope_hold": false,
+        "clinical_screen": true,
+        "status_bucket": "stop_claim",
+        "all_cns": false,
+        "alzheimer": false,
+        "biosimilar_signal": false
+      },
+      "transition": {
+        "transition_id": "6c6b21f4148fce5c6e02",
+        "working_programme_id": "ING-282fe35deb80077f|IND-709ee0fbb3d0bc1d",
+        "from_phase": 2,
+        "to_phase": 3,
+        "date_lower": "2016-08-01",
+        "date_upper": "2016-08-31",
+        "evidence_grade": "registry_proxy",
+        "lower_observation_id": "dfa0db64c51b6644c523",
+        "higher_observation_id": "3ad9562bae5d79d99c23",
+        "distinct_trials": true,
+        "window": "2016-2020",
+        "historical_phase_at_start_verified": false
+      },
+      "lower": {
+        "working_programme_id": "ING-282fe35deb80077f|IND-709ee0fbb3d0bc1d",
+        "phase": 2,
+        "date_lower": "2016-06-01",
+        "date_upper": "2016-06-30",
+        "source_kind": "registry",
+        "start_reported": true,
+        "registry_proxy": true,
+        "core_registry": true,
+        "nct_id": "NCT02740387",
+        "source_file": "sources/full_inventory_2026-12-01/registry/page_0172.json.gz",
+        "source_pointer": "/studies/327",
+        "experimental": true,
+        "enrollment": {
+          "count": 34,
+          "type": "ACTUAL"
+        },
+        "overall_status": "TERMINATED",
+        "lead_sponsor": {
+          "class": "INDUSTRY",
+          "name": "Otonomy, Inc."
+        },
+        "matched_aliases": [
+          "oto104"
+        ],
+        "warning": "Current single phase assigned to actual start as an explicit timing proxy; historical phase-at-start not verified.",
+        "observation_id": "dfa0db64c51b6644c523"
+      },
+      "higher": {
+        "working_programme_id": "ING-282fe35deb80077f|IND-709ee0fbb3d0bc1d",
+        "phase": 3,
+        "date_lower": "2016-08-01",
+        "date_upper": "2016-08-31",
+        "source_kind": "registry",
+        "start_reported": true,
+        "registry_proxy": true,
+        "core_registry": true,
+        "nct_id": "NCT02768662",
+        "source_file": "sources/full_inventory_2026-12-01/registry/page_0174.json.gz",
+        "source_pointer": "/studies/83",
+        "experimental": true,
+        "enrollment": {
+          "count": 142,
+          "type": "ACTUAL"
+        },
+        "overall_status": "TERMINATED",
+        "lead_sponsor": {
+          "class": "INDUSTRY",
+          "name": "Otonomy, Inc."
+        },
+        "matched_aliases": [
+          "oto104"
+        ],
+        "warning": "Current single phase assigned to actual start as an explicit timing proxy; historical phase-at-start not verified.",
+        "observation_id": "3ad9562bae5d79d99c23"
+      }
+    },
+    {
+      "stratum": [
+        "stop_claim",
+        "registry_proxy"
+      ],
+      "programme": {
+        "working_programme_id": "ING-f9fe7b2541f17248|IND-9323d911616aafbf",
+        "candidate_pair_ids": [
+          "EV-59320-9323d911616a"
+        ],
+        "vendor_product_ids": [
+          "59320"
+        ],
+        "names": [
+          "ASP015K Topical"
+        ],
+        "indications": [
+          "Arthritis, rheumatoid"
+        ],
+        "peer_mask": [
+          true,
+          null,
+          null,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "multi_product_family": false,
+        "identity_hold": false,
+        "scope_hold": false,
+        "clinical_screen": true,
+        "status_bucket": "stop_claim",
+        "all_cns": false,
+        "alzheimer": false,
+        "biosimilar_signal": false
+      },
+      "transition": {
+        "transition_id": "6a383fed8675e03223ba",
+        "working_programme_id": "ING-f9fe7b2541f17248|IND-9323d911616aafbf",
+        "from_phase": 2,
+        "to_phase": 3,
+        "date_lower": "2014-08-08",
+        "date_upper": "2014-08-08",
+        "evidence_grade": "registry_proxy",
+        "lower_observation_id": "331d2a8b9e5feb6c37d7",
+        "higher_observation_id": "4d622c73dbc006cf0788",
+        "distinct_trials": true,
+        "window": "other_or_boundary",
+        "historical_phase_at_start_verified": false
+      },
+      "lower": {
+        "working_programme_id": "ING-f9fe7b2541f17248|IND-9323d911616aafbf",
+        "phase": 2,
+        "date_lower": "2012-03-01",
+        "date_upper": "2012-03-01",
+        "source_kind": "registry",
+        "start_reported": true,
+        "registry_proxy": true,
+        "core_registry": true,
+        "nct_id": "NCT01649999",
+        "source_file": "sources/full_inventory_2026-12-01/registry/page_0106.json.gz",
+        "source_pointer": "/studies/13",
+        "experimental": true,
+        "enrollment": {
+          "count": 281,
+          "type": "ACTUAL"
+        },
+        "overall_status": "COMPLETED",
+        "lead_sponsor": {
+          "class": "INDUSTRY",
+          "name": "Astellas Pharma Inc"
+        },
+        "matched_aliases": [
+          "asp015k",
+          "peficitinib"
+        ],
+        "warning": "Current single phase assigned to actual start as an explicit timing proxy; historical phase-at-start not verified.",
+        "observation_id": "331d2a8b9e5feb6c37d7"
+      },
+      "higher": {
+        "working_programme_id": "ING-f9fe7b2541f17248|IND-9323d911616aafbf",
+        "phase": 3,
+        "date_lower": "2014-08-08",
+        "date_upper": "2014-08-08",
+        "source_kind": "registry",
+        "start_reported": true,
+        "registry_proxy": true,
+        "core_registry": true,
+        "nct_id": "NCT02308163",
+        "source_file": "sources/full_inventory_2026-12-01/registry/page_0145.json.gz",
+        "source_pointer": "/studies/977",
+        "experimental": true,
+        "enrollment": {
+          "count": 509,
+          "type": "ACTUAL"
+        },
+        "overall_status": "COMPLETED",
+        "lead_sponsor": {
+          "class": "INDUSTRY",
+          "name": "Astellas Pharma Inc"
+        },
+        "matched_aliases": [
+          "asp015k",
+          "peficitinib"
+        ],
+        "warning": "Current single phase assigned to actual start as an explicit timing proxy; historical phase-at-start not verified.",
+        "observation_id": "4d622c73dbc006cf0788"
+      }
+    },
+    {
+      "stratum": [
+        "excluded_link",
+        "basket_or_ambiguous_disease"
+      ],
+      "programme": {
+        "working_programme_id": "VENDOR-66388|IND-5bde44aaf50c816d",
+        "candidate_pair_ids": [
+          "EV-66388-5bde44aaf50c"
+        ],
+        "vendor_product_ids": [
+          "66388"
+        ],
+        "names": [
+          "SRF617"
+        ],
+        "indications": [
+          "Prostate cancer"
+        ],
+        "peer_mask": [
+          true,
+          null,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "multi_product_family": false,
+        "identity_hold": false,
+        "scope_hold": false,
+        "clinical_screen": true,
+        "status_bucket": "stop_claim",
+        "all_cns": false,
+        "alzheimer": false,
+        "biosimilar_signal": false
+      },
+      "registry_record": {
+        "bioequivalence": false,
+        "comparator_only": false,
+        "current_trial_status_is_programme_outcome": false,
+        "enrollment": {
+          "count": 16,
+          "type": "ACTUAL"
+        },
+        "experimental": true,
+        "family": "VENDOR-66388",
+        "healthy_volunteer_title": false,
+        "inclusive_positive_enrollment_candidate": true,
+        "indication_id": "IND-5bde44aaf50c816d",
+        "industry_lead": true,
+        "intervention": "SRF617",
+        "lead_sponsor": {
+          "class": "INDUSTRY",
+          "name": "Coherus Oncology, Inc."
+        },
+        "matched_aliases": [
+          "srf617"
+        ],
+        "monotherapy_experimental_arm": false,
+        "nct_id": "NCT05177770",
+        "overall_status": "TERMINATED",
+        "phase_number": 2,
+        "phases": [
+          "PHASE2"
+        ],
+        "positive_enrollment_candidate": true,
+        "single_disease_scope": false,
+        "source_file": "sources/full_inventory_2026-12-01/registry/page_0311.json.gz",
+        "source_pointer": "/studies/217",
+        "source_version_pre_cutoff": true,
+        "start": {
+          "date": "2022-01-17",
+          "type": "ACTUAL"
+        },
+        "start_bounds": [
+          "2022-01-17",
+          "2022-01-17"
+        ],
+        "strict_phase_anchor_candidate": false,
+        "unique_family_match": true,
+        "why_stopped": "The study was terminated for strategic reasons, not due to any safety concerns.",
+        "hold_reason": "basket_or_ambiguous_disease"
+      }
+    },
+    {
+      "stratum": [
+        "excluded_link",
+        "no_experimental_role"
+      ],
+      "programme": {
+        "working_programme_id": "VENDOR-1051|IND-51fb019d71781d69",
+        "candidate_pair_ids": [
+          "EV-1051-51fb019d7178"
+        ],
+        "vendor_product_ids": [
+          "1051"
+        ],
+        "names": [
+          "Lantus"
+        ],
+        "indications": [
+          "Diabetes, type 2"
+        ],
+        "peer_mask": [
+          true,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "multi_product_family": false,
+        "identity_hold": false,
+        "scope_hold": false,
+        "clinical_screen": true,
+        "status_bucket": "approval_claim",
+        "all_cns": false,
+        "alzheimer": false,
+        "biosimilar_signal": false
+      },
+      "registry_record": {
+        "bioequivalence": false,
+        "comparator_only": true,
+        "current_trial_status_is_programme_outcome": false,
+        "enrollment": {
+          "count": 200,
+          "type": "ACTUAL"
+        },
+        "experimental": false,
+        "family": "VENDOR-1051",
+        "healthy_volunteer_title": false,
+        "inclusive_positive_enrollment_candidate": true,
+        "indication_id": "IND-51fb019d71781d69",
+        "industry_lead": false,
+        "intervention": "insulin glargine",
+        "lead_sponsor": {
+          "class": "OTHER",
+          "name": "Tehran University of Medical Sciences"
+        },
+        "matched_aliases": [
+          "insulinglargine",
+          "lantus"
+        ],
+        "monotherapy_experimental_arm": false,
+        "nct_id": "NCT01832935",
+        "overall_status": "COMPLETED",
+        "phase_number": 4,
+        "phases": [
+          "PHASE4"
+        ],
+        "positive_enrollment_candidate": false,
+        "single_disease_scope": true,
+        "source_file": "sources/full_inventory_2026-12-01/registry/page_0117.json.gz",
+        "source_pointer": "/studies/103",
+        "source_version_pre_cutoff": true,
+        "start": {
+          "date": "2011-07"
+        },
+        "start_bounds": [
+          "2011-07-01",
+          "2011-07-31"
+        ],
+        "strict_phase_anchor_candidate": false,
+        "unique_family_match": true,
+        "why_stopped": null,
+        "hold_reason": "no_experimental_role"
+      }
+    },
+    {
+      "stratum": [
+        "excluded_link",
+        "basket_or_ambiguous_disease"
+      ],
+      "programme": {
+        "working_programme_id": "ING-cb224dcfd8a5cf88|IND-51fb019d71781d69",
+        "candidate_pair_ids": [
+          "EV-62354-51fb019d7178"
+        ],
+        "vendor_product_ids": [
+          "62354"
+        ],
+        "names": [
+          "Envlo"
+        ],
+        "indications": [
+          "Diabetes, type 2"
+        ],
+        "peer_mask": [
+          true,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "multi_product_family": false,
+        "identity_hold": false,
+        "scope_hold": false,
+        "clinical_screen": true,
+        "status_bucket": "approval_claim",
+        "all_cns": false,
+        "alzheimer": false,
+        "biosimilar_signal": false
+      },
+      "registry_record": {
+        "bioequivalence": false,
+        "comparator_only": false,
+        "current_trial_status_is_programme_outcome": false,
+        "enrollment": {
+          "count": 340,
+          "type": "ACTUAL"
+        },
+        "experimental": true,
+        "family": "ING-cb224dcfd8a5cf88",
+        "healthy_volunteer_title": false,
+        "inclusive_positive_enrollment_candidate": true,
+        "indication_id": "IND-51fb019d71781d69",
+        "industry_lead": true,
+        "intervention": "DWP16001",
+        "lead_sponsor": {
+          "class": "INDUSTRY",
+          "name": "Daewoong Pharmaceutical Co. LTD."
+        },
+        "matched_aliases": [
+          "dwp16001"
+        ],
+        "monotherapy_experimental_arm": false,
+        "nct_id": "NCT05505994",
+        "overall_status": "UNKNOWN",
+        "phase_number": 3,
+        "phases": [
+          "PHASE3"
+        ],
+        "positive_enrollment_candidate": true,
+        "single_disease_scope": false,
+        "source_file": "sources/full_inventory_2026-12-01/registry/page_0329.json.gz",
+        "source_pointer": "/studies/848",
+        "source_version_pre_cutoff": true,
+        "start": {
+          "date": "2022-09-28",
+          "type": "ACTUAL"
+        },
+        "start_bounds": [
+          "2022-09-28",
+          "2022-09-28"
+        ],
+        "strict_phase_anchor_candidate": false,
+        "unique_family_match": true,
+        "why_stopped": null,
+        "hold_reason": "basket_or_ambiguous_disease"
+      }
+    },
+    {
+      "stratum": [
+        "excluded_link",
+        "basket_or_ambiguous_disease"
+      ],
+      "programme": {
+        "working_programme_id": "ING-3aab512cdb15c872|IND-6e7ec145d7fccbd6",
+        "candidate_pair_ids": [
+          "EV-102230-6e7ec145d7fc",
+          "EV-3150-6e7ec145d7fc",
+          "EV-62942-6e7ec145d7fc"
+        ],
+        "vendor_product_ids": [
+          "102230",
+          "3150",
+          "62942"
+        ],
+        "names": [
+          "Cytarabine",
+          "Cytarabine (BHCM)",
+          "Cytosar-U"
+        ],
+        "indications": [
+          "Leukaemia, acute myeloid (AML)"
+        ],
+        "peer_mask": [
+          true,
+          true,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "multi_product_family": true,
+        "identity_hold": false,
+        "scope_hold": false,
+        "clinical_screen": true,
+        "status_bucket": "approval_claim",
+        "all_cns": false,
+        "alzheimer": false,
+        "biosimilar_signal": false
+      },
+      "registry_record": {
+        "bioequivalence": false,
+        "comparator_only": false,
+        "current_trial_status_is_programme_outcome": false,
+        "enrollment": {
+          "count": 122,
+          "type": "ACTUAL"
+        },
+        "experimental": true,
+        "family": "ING-3aab512cdb15c872",
+        "healthy_volunteer_title": false,
+        "inclusive_positive_enrollment_candidate": true,
+        "indication_id": "IND-6e7ec145d7fccbd6",
+        "industry_lead": true,
+        "intervention": "Cytarabine",
+        "lead_sponsor": {
+          "class": "INDUSTRY",
+          "name": "BerGenBio ASA"
+        },
+        "matched_aliases": [
+          "arac",
+          "cytarabine"
+        ],
+        "monotherapy_experimental_arm": false,
+        "nct_id": "NCT02488408",
+        "overall_status": "COMPLETED",
+        "phase_number": null,
+        "phases": [
+          "PHASE1",
+          "PHASE2"
+        ],
+        "positive_enrollment_candidate": true,
+        "single_disease_scope": false,
+        "source_file": "sources/full_inventory_2026-12-01/registry/page_0156.json.gz",
+        "source_pointer": "/studies/898",
+        "source_version_pre_cutoff": true,
+        "start": {
+          "date": "2014-10-22",
+          "type": "ACTUAL"
+        },
+        "start_bounds": [
+          "2014-10-22",
+          "2014-10-22"
+        ],
+        "strict_phase_anchor_candidate": false,
+        "unique_family_match": true,
+        "why_stopped": null,
+        "hold_reason": "basket_or_ambiguous_disease"
+      }
+    },
+    {
+      "stratum": [
+        "excluded_link",
+        "basket_or_ambiguous_disease"
+      ],
+      "programme": {
+        "working_programme_id": "ING-c87b0ea44ecc6b24|IND-77bf5f854dd8808a",
+        "candidate_pair_ids": [
+          "EV-105214-77bf5f854dd8",
+          "EV-217508-77bf5f854dd8",
+          "EV-2268-77bf5f854dd8"
+        ],
+        "vendor_product_ids": [
+          "105214",
+          "217508",
+          "2268"
+        ],
+        "names": [
+          "Acetaminophen IV",
+          "Ofirmev",
+          "Uniflash Paracetamol"
+        ],
+        "indications": [
+          "Pain, acute"
+        ],
+        "peer_mask": [
+          true,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "multi_product_family": true,
+        "identity_hold": false,
+        "scope_hold": false,
+        "clinical_screen": true,
+        "status_bucket": "approval_claim",
+        "all_cns": false,
+        "alzheimer": false,
+        "biosimilar_signal": false
+      },
+      "registry_record": {
+        "bioequivalence": false,
+        "comparator_only": false,
+        "current_trial_status_is_programme_outcome": false,
+        "enrollment": {
+          "count": 1060,
+          "type": "ACTUAL"
+        },
+        "experimental": true,
+        "family": "ING-c87b0ea44ecc6b24",
+        "healthy_volunteer_title": false,
+        "inclusive_positive_enrollment_candidate": true,
+        "indication_id": "IND-77bf5f854dd8808a",
+        "industry_lead": false,
+        "intervention": "Paracetamol",
+        "lead_sponsor": {
+          "class": "OTHER",
+          "name": "Naestved Hospital"
+        },
+        "matched_aliases": [
+          "acetaminophen",
+          "paracetamol"
+        ],
+        "monotherapy_experimental_arm": false,
+        "nct_id": "NCT04123873",
+        "overall_status": "COMPLETED",
+        "phase_number": 4,
+        "phases": [
+          "PHASE4"
+        ],
+        "positive_enrollment_candidate": true,
+        "single_disease_scope": false,
+        "source_file": "sources/full_inventory_2026-12-01/registry/page_0252.json.gz",
+        "source_pointer": "/studies/907",
+        "source_version_pre_cutoff": true,
+        "start": {
+          "date": "2020-03-05",
+          "type": "ACTUAL"
+        },
+        "start_bounds": [
+          "2020-03-05",
+          "2020-03-05"
+        ],
+        "strict_phase_anchor_candidate": false,
+        "unique_family_match": true,
+        "why_stopped": null,
+        "hold_reason": "basket_or_ambiguous_disease"
+      }
+    },
+    {
+      "stratum": [
+        "excluded_link",
+        "basket_or_ambiguous_disease"
+      ],
+      "programme": {
+        "working_programme_id": "ING-3e1103787d0789fa|IND-8cf96463365fbd94",
+        "candidate_pair_ids": [
+          "EV-1135-8cf96463365f"
+        ],
+        "vendor_product_ids": [
+          "1135"
+        ],
+        "names": [
+          "Singulair"
+        ],
+        "indications": [
+          "Bronchopulmonary dysplasia"
+        ],
+        "peer_mask": [
+          true,
+          true,
+          true,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "multi_product_family": false,
+        "identity_hold": false,
+        "scope_hold": false,
+        "clinical_screen": true,
+        "status_bucket": "stop_claim",
+        "all_cns": false,
+        "alzheimer": false,
+        "biosimilar_signal": false
+      },
+      "registry_record": {
+        "bioequivalence": false,
+        "comparator_only": false,
+        "current_trial_status_is_programme_outcome": false,
+        "enrollment": {
+          "count": 72,
+          "type": "ACTUAL"
+        },
+        "experimental": true,
+        "family": "ING-3e1103787d0789fa",
+        "healthy_volunteer_title": false,
+        "inclusive_positive_enrollment_candidate": true,
+        "indication_id": "IND-8cf96463365fbd94",
+        "industry_lead": false,
+        "intervention": "Montelukast",
+        "lead_sponsor": {
+          "class": "OTHER",
+          "name": "Ajou University School of Medicine"
+        },
+        "matched_aliases": [
+          "montelukast",
+          "singulair"
+        ],
+        "monotherapy_experimental_arm": true,
+        "nct_id": "NCT01717625",
+        "overall_status": "COMPLETED",
+        "phase_number": 2,
+        "phases": [
+          "PHASE2"
+        ],
+        "positive_enrollment_candidate": false,
+        "single_disease_scope": false,
+        "source_file": "sources/full_inventory_2026-12-01/registry/page_0110.json.gz",
+        "source_pointer": "/studies/105",
+        "source_version_pre_cutoff": true,
+        "start": {
+          "date": "2011-11"
+        },
+        "start_bounds": [
+          "2011-11-01",
+          "2011-11-30"
+        ],
+        "strict_phase_anchor_candidate": false,
+        "unique_family_match": true,
+        "why_stopped": null,
+        "hold_reason": "basket_or_ambiguous_disease"
+      }
+    }
+  ]
+}
