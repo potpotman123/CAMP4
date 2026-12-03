@@ -1,0 +1,100 @@
+Fuller historical transition coverage — acquisition options, 2 December 2026
+
+Decision
+Request a small structured historical-event sample through the existing Evaluate
+relationship before purchasing access or attempting another broad public-data build.
+Biomedtracker/Pharmapremia-type observed histories are the closest match to the
+inputs described in our BIO/IQVIA methods reviews. Access, scope, price and raw
+export rights have not been established. No outreach, purchase or bulk collection
+was undertaken in this pass. This is an acquisition recommendation, not new data.
+
+Why current evidence is insufficient
+We retain all 199,342 source candidates and already hold 468,712 interventional
+trial records. The latest cached recovery has 1,005 working early advances across
+all dates, but dated advances and regulatory failures are captured asymmetrically.
+Missingness reflects source coverage AND extraction, linkage, timing and eligibility
+rules. It does not prove that the events are absent from the original databases.
+A larger current-status download does not necessarily fix historical coverage.
+
+Source options checked against current primary product descriptions
+1. Evaluate currently lists Biomedtracker, which tracks clinical/regulatory events.
+   Ask specifically about observed drug-indication phase histories, not just future
+   catalysts, modelled PoS or predicted timelines. Evaluate advertises structured
+   CSV/XML feeds and selected APIs; availability varies by dataset. Our December 1
+   account inspection found gated clinical-trial/Omnium modules but did not establish
+   that either upgrade provides the required historical event export.
+2. Citeline Pharmaprojects+ advertises historical annual snapshots since 1995 and
+   coverage of failed/withdrawn assets. Its Informatics Solutions page explicitly
+   lists Drug-Trends (historical yearly snapshots), Drug-Program (drug/company/
+   disease/country relationships), Drug and Trial APIs. It also describes scheduled
+   file exports. Programme mapping helps avoid treating sponsor/geography rows as
+   independent drug-indication observations. These are concrete access leads, not
+   verified entitlements or proof of exact event-date coverage.
+3. Free public reconstruction: reuse our current registry cache, supplement with
+   selected AACT historical snapshots, and check ambiguous events against dated
+   company/regulator disclosures. AACT supplies structured ClinicalTrials.gov data
+   and historical snapshots. This can recover changed phase labels and older record
+   states without OCR. It does not independently establish whole-programme failure,
+   complete unregistered development, or molecule/indication identity.
+
+Required sample/export specification
+Unit: stable molecule-indication programme, retaining sponsor and geography as
+attributes. Include approved, discontinued/suspended and active programmes, lead
+and nonlead indications, former sponsors, and older programmes with events within
+2016-2025. Do not limit to first clinical entrants during that window. Keep 2026
+partial-year observations separate and respect the study's November 16 cutoff.
+Fields: stable IDs and aliases; exact indication/population; prior/next phase and
+event type; event date/precision separately from disclosure/database-update dates;
+observed versus inferred status; programme versus trial discontinuation; last
+confirmed activity; restart links; geography/FDA scope; trial IDs/source citations.
+CSV is sufficient: an API is useful for refreshes but not necessary for this study.
+
+Small diagnostic acceptance check
+Proposed 30 programmes balanced across approved, discontinued and active outcomes,
+including hard CNS/ASO cases and more ordinary development histories. This is a
+purposive coverage/format check, not a PoS sample or unbiased completeness estimate.
+Compare with existing independently sourced events; inspect both missing advances
+and missing stops. Verify that failed drugs retain earlier successful transitions,
+that a trial stop is not automatically a programme failure, and that regulatory
+setbacks distinguish delay/resubmission from eventual abandonment. Reconcile alias,
+indication, route, sponsor-transfer and restart conflicts. Record dates as intervals
+where necessary; first database appearance is not necessarily the event date.
+Do not require complete biographies when the phase outcomes used are sufficiently
+supported. If the sample cannot recover balanced event histories, do not scale or
+purchase on the assumption that more rows will solve the bias.
+
+Public fallback and limits
+Annual snapshots can bound a phase change but miss short phases, phase skipping,
+or stop/restart episodes. Current registry phase/start fields can reflect amended
+records and are not automatically original phase-entry dates. Historical archives
+are large; approve a bounded subset before bulk acquisition. Automated matching
+should retain uncertain cases, not silently discard them or call them failures.
+If broad coverage remains unattainable, use a prespecified probability sample with
+known selection weights (oversampling relevant strata if useful), or explicitly
+narrow the target to registry-observable programmes. A convenience sample cannot
+support all-drug population claims. Published broad BIO/IQVIA benchmarks plus our
+closer peer histories remain a usable valuation input, but do not fulfil the
+original goal of an independently estimated full nested funnel.
+
+Sources checked 2026-12-02 (primary descriptions, not access demonstrations)
+https://www.evaluate.com/solutions/biomedtracker/
+  Observed claim: tracking clinical/regulatory events; raw historical export unproven.
+https://www.evaluate.com/solutions/data-feeds/pharma-data-delivery/
+  Observed claim: CSV/XML feeds and selected APIs; dataset-dependent availability.
+https://www.evaluate.com/solutions/evaluate-omnium/
+  Observed claim: predictive PTRS/timeline analytics; not proof of raw event histories.
+https://citeline.com/products-services/pharmaprojects/
+  Observed claim: annual historical snapshots since 1995, failed/withdrawn coverage.
+https://citeline.com/solutions/informatics-solutions/
+  Observed claim: Drug-Trends, Drug-Program and related APIs; scheduled file delivery.
+https://aact.ctti-clinicaltrials.org/landing
+  Observed claim: structured public registry data, daily refreshes and past snapshots.
+
+Existing evidence references
+reports/bio_cleaning_findings_2026-12-01.txt
+reports/iqvia_2026_pos_methods_review.txt
+reports/evaluate_history_access_and_cleaning_2026-12-01.txt
+reports/cached_timeline_recovery_and_funnel_2026-12-02.txt
+
+Next step: obtain sample/field dictionary or establish existing entitlement; no
+upgrade, vendor outreach, paid access or substantial collection authorized here.
