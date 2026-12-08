@@ -1,0 +1,73 @@
+Programme-history acquisition and gap ledger — 8 December 2026
+
+Completed
+The manual download was XLSX (New Report[1].xlsx). Original preserved under
+sources/history_access_test_2026-12-08/evaluate_eventanalyzer_30_candidate_test.xlsx.
+Reproducible extraction reconciles 285 rows, 34 product NAMES, 51 distinct dated
+event IDs, seven product names with events and five source links. Product record
+IDs are listing-level: 109 IDs correspond to 34 names; do not equate ID count with
+molecule count. Original cells, dates and workbook relationships are retained.
+See data/history_access_test_2026-12-08/download_reconciliation.json for hash and
+row provenance. This validates capture, not event accuracy or programme scope.
+
+Access test
+Biomedtracker's public site shows Login and Subscribers Only. Existing Evaluate
+session did not establish authenticated access; entitlement remains unknown.
+Evaluate portal led to a profile page, not evidence of historical-data entitlement.
+No login credentials submitted to Biomedtracker; no purchase or vendor outreach.
+Public primary references:
+https://www.evaluate.com/product-logins/
+https://www.biomedtracker.com/
+https://rdrr.io/cran/ctrdata/src/R/ctrLoadQueryIntoDbCtgov2.R
+The ctrdata client identifies a structured historical-version endpoint. A single
+request for existing sample trial NCT04442295 returned HTTP403. Stopped there;
+no workaround or bulk request. Saved request/result metadata. Current v2 API cache
+is different and remains usable. AACT historical snapshots remain an alternative,
+but multi-gigabyte bulk acquisition has not been started or authorized here.
+
+Full-inventory gap ledger (cheap local pass; no new cohort exclusions)
+All 182,820 working groups /199,342 source candidates remain represented.
+Of 86,769 groups passing the existing clinical screen:
+- 52,176 lack cached phase observations (19,788 stop-claim,19,387 approval-claim,
+  13,001 active/other-claim). These are not 52,176 failed programmes.
+- 53,444 have no working phase outcome.
+- 18,322 have at least one inactivity-based presumed-stop outcome.
+- 5,889 have combined-stage evidence requiring explicit pathway handling.
+Counts overlap. Vendor claim labels are provisional. All clinical groups retain
+canonical eligibility unfinished: this is an existing certification flag, not a
+new claim that every record is unusable. No flagged gap does not certify complete
+history. Output JSONL preserves names, indication, IDs, peer mask and source links
+through candidate IDs; suitable for a structured history export join.
+
+The data we actually need
+One row per observed drug-indication event, not one current product listing:
+programme/drug ID; molecule and aliases; indication ID and label; geography;
+previous phase; new phase/status; event date; date precision; actual/forecast flag;
+event type; supporting source/date; last observed activity; cessation reason;
+restart date; regulatory authority and application/resubmission identifiers.
+Include inactive, discontinued, archived, acquired and renamed programmes, not
+only currently active or approved assets. Preserve combined I/II and II/III stages.
+Request all prior history for context; primary analysis window2016-2025 and existing
+Nov16,2026 outcome cutoff stay distinct. No use of post-cutoff outcome information.
+
+Next execution order
+1. Establish Biomedtracker/observed-history or Citeline historical-snapshot access.
+   Test the SAME fixed30 diagnostic groups before accepting a full export. We need
+   raw observed events, not vendor PTRS scores or forecast catalyst dates. The
+   correct entitlement/export still needs confirmation; no purchase recommended
+   merely because the provider advertises history.
+2. Join the event file to the preserved gap ledger; deduplicate molecule/indication,
+   retain source/date precision and separate trial stop from programme cessation.
+   Verify sparse and stopped cases as well as successes. Compare incremental
+   usable histories and discrepancies against the cached baseline.
+3. If no structured history access, scope a historical-snapshot extraction before
+   bulk retrieval. It can restore trial chronology, but cannot alone certify
+   global programme cessation, unregistered studies or regulatory failures.
+   Do not imply a registry-only cohort represents every drug in the inventory.
+4. Rerun phase-transition funnel only once ascertainment is assessed, with reported
+   versus presumed-stop sensitivities, stage-skip handling, calendar windows and
+   molecule-clustered uncertainty. Published rates remain external checks.
+
+No new adjudicated outcomes, transition probabilities or final population PoS
+were created this turn. The broad analysis is not complete. The bottleneck is
+observed historical-event coverage and scope, not computation or OCR capacity.
