@@ -1,0 +1,68 @@
+Evaluate EventAnalyzer coverage test — 8 December 2026
+
+Result: login restored; accessible EventAnalyzer tested for all 30 fixed programme
+candidates (34 catalogue names including family members). All names were individually
+matched and selected, all dates/event types/indications/companies retained. Batch
+import did not apply; individual name searches succeeded. The final table returned
+all 34 selected names. No subscription purchase, outreach or bulk extraction.
+
+285 data rows; 51 distinct dated event IDs; 234 rows without a dated event.
+Events appeared for 7/34 products, corresponding to 7/30 working groups at PRODUCT
+scope. Only 3/15 groups previously lacking phase evidence returned any product event.
+These are coverage diagnostics, not approval rates or verified programme histories.
+Product event counts: Korlym23, Zilretta10, Injectafer9, zorevunersen4, Otarmeni3,
+esuberaprost1, GTX-1021. Other selected products returned no dated events.
+No returned event is not evidence of failure, or proof that history is unavailable
+in other Evaluate products. No population-wide coverage percentage is inferred.
+
+Critical definitions observed in the UI
+EventAnalyzer Note summarizes news believed to explain share-price movements.
+Closing Price Date dates the share-price observation, not necessarily the clinical
+event. Story (EA) Source Link supplies supporting press-release links where available;
+the definition says no links before January 2024. Only 5/51 returned events had links.
+This is a selectively curated market-news source, not a complete transition ledger.
+
+Concrete scope/timing checks against visible notes
+- Korlym February21,2012 row has adjacent indication Obesity, but note describes
+  Cushing's approval on February17. Indication columns cannot be assumed joined to
+  event notes; market date is not necessarily event date.
+- Zilretta July30,2015 is typed Phase III Trial Initiation, but the note describes
+  enrollment completion on July29. Do not use that label/date as Phase III entry.
+- Otarmeni January25,2023 is typed Phase I Trial Initiation, but describes UK
+  permission to start a Phase I/II study. Authorization is not first dosing.
+- Otarmeni April23,2026 note describes accelerated approval while its event type is
+  FDA Advisory Committee. This remains a vendor lead, not a newly verified approval.
+- Esuberaprost April8,2019 describes failed PAH trial and discontinued development;
+  sampled indication is spinal stenosis. Do not inherit that outcome automatically.
+- Zilretta May8,2020 broker-downgrade note also describes stopping a Phase II study
+  in shoulder osteoarthritis/adhesive capsulitis: relevant cessation lead, but trial
+  cessation requires programme-scope review.
+- Zorevunersen returns four readout events (2022-2024), not a full development path.
+  GTX-102 returns one April2024 safety event. Rugonersen and obudanersen return none.
+25/51 events have blank adjacent indication cells. Several nonblank ones disagree
+with the narrative. Records may be displayed side-by-side from different one-to-many
+relations; this is an export-scope warning, not a claim the underlying database
+assigned those diseases to the news stories.
+
+Decision for OUR analysis
+The accessible event report adds targeted leads (including regulatory setbacks) but
+fails this test as a stand-alone historical-transition backbone. We retain our
+independent full nested-funnel objective. The 30-case comparison does not estimate
+population PoS. Do not replace missing histories with failure or count market news
+as phase transitions. No new PoS numerator/denominator events were accepted here.
+Next data route: an observed programme-history export/entitlement through
+Biomedtracker/Pharmapremia or historical pipeline snapshots; targeted public
+reconstruction remains available. Published rates stay cross-checks, not substitutes.
+
+Preservation
+Coverage is transcribed from the visible report and saved per candidate in
+../data/history_access_test_2026-12-08/eventanalyzer_coverage_results.json.
+Automated CSV download timed out; user asked to download manually. Raw export
+preservation and file-based reconciliation remain pending. Do not call the export
+captured until the file is actually present. Existing frozen sample is unchanged.
+
+Selection correction before final counts: the initial run split the semicolon-named
+alogliptin/metformin combination into two ingredient-only products. Removed both,
+added the exact combination, reran and verified all 34 intended catalogue names.
+Initial 472-row/53-event commentary is superseded by 285 rows/51 events above.
+No metformin recall events are attributed to the sampled combination programme.

@@ -15,6 +15,8 @@
 
 ## Start here
 
+- **[Accessible EventAnalyzer test results — 8 December](reports/eventanalyzer_coverage_test_2026-12-08.txt)**: authenticated test of all 30 fixed candidates / 34 catalogue names returned **285 rows but only 51 dated events across seven products**; only **3/15** previously phase-evidence-poor groups had any product event. Indication alignment, event typing and market-date problems prevent direct transition counting. Accessible market-news events are a supplement, not a complete history source. Raw CSV download pending; **no new PoS**. [Per-candidate coverage](data/history_access_test_2026-12-08/eventanalyzer_coverage_results.json).
+
 - **[Historical-event access test — 8 December](reports/history_access_test_2026-12-08.txt)**: user reaffirmed independently estimating the full nested funnel; published benchmarks remain cross-checks. Prepared 30 diagnostic candidates across provisional status buckets, half without cached phase evidence, including all four closest peers. **Vendor comparison awaits Evaluate sign-in; no new PoS.** [Frozen comparison packets](data/history_access_test_2026-12-08/sample_and_comparison_packets.json).
 
 - **[Fuller historical transition coverage: acquisition options — 2 December](reports/historical_transition_coverage_options_2026-12-02.txt)**: current primary sources identify Biomedtracker/event-export enquiries through Evaluate, Citeline's historical Drug-Trends and programme APIs, and AACT snapshots as a public supplement. Defines a small sample check before purchase or bulk collection. **No new data acquired or PoS estimated; raw-history access remains unverified.**
