@@ -15,6 +15,8 @@
 
 ## Start here
 
+- **[Historical snapshot feasibility — 8 December](reports/snapshot_feasibility_2026-12-08.txt)**: no bulk downloads. Local audit finds 46,395 of 52,176 phase-evidence-poor clinical groups first lack a drug/indication trial link. Snapshots may repair chronology and old aliases, but do not replace programme linkage or regulatory outcomes. Defined two-archive pilot and resource caps, pending approval. [Audit data](data/snapshot_feasibility_2026-12-08/local_addressability.json).
+
 - **[Programme-history acquisition and full gap ledger — 8 December](reports/programme_history_acquisition_2026-12-08.txt)**: manual XLSX captured; 182,820 working groups inventoried for missing history. Among 86,769 clinical-screen groups, 52,176 have no cached phase observations; this is missing evidence, not failure. Biomedtracker access remains unconfirmed; one public historical-version request returned HTTP403. Exact export specification and next acquisition route recorded. **No new population PoS.**
 
 - **[Accessible EventAnalyzer test results — 8 December](reports/eventanalyzer_coverage_test_2026-12-08.txt)**: authenticated test of all 30 fixed candidates / 34 catalogue names returned **285 rows but only 51 dated events across seven products**; only **3/15** previously phase-evidence-poor groups had any product event. Indication alignment, event typing and market-date problems prevent direct transition counting. Accessible market-news events are a supplement, not a complete history source. Raw XLSX captured and reconciled; **no new PoS**. [Per-candidate coverage](data/history_access_test_2026-12-08/eventanalyzer_coverage_results.json).

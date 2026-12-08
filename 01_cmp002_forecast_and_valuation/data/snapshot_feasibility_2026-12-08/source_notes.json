@@ -1,0 +1,31 @@
+{
+  "review_date": "2026-12-08",
+  "sources": [
+    {
+      "url": "https://aact.ctti-clinicaltrials.org/landing",
+      "finding": "Current official landing page advertises account-based snapshot downloads and live SQL; daily registry refresh, 40+ linked tables. Does not establish historical server-side query access."
+    },
+    {
+      "url": "https://aact.ctti-clinicaltrials.org/downloads/snapshots?type=flatfiles&year=2023",
+      "finding": "Search-indexed official catalogue lists monthly2017-2026; 2023 sizes1.50-2.98GB and recent2026 about2.34-2.35GB. Direct web open failed; sizes are catalogue observations, not downloaded bytes or confirmed current signed links."
+    },
+    {
+      "url": "https://ctti-clinicaltrials.org/topics/quality/analysis-of-clinicaltrials-gov/upgraded-aact-database-offers-improved-functionality-for-analyzing-clinicaltrials-gov-data/",
+      "finding": "2017 announcement: formerly twice-yearly updates, then nightly; historical datasets retained. Earlier biannual archive availability today unverified."
+    },
+    {
+      "url": "https://www.clinicaltrials.gov/study-basics/how-to-read-study-record",
+      "finding": "Record-history tab contains earlier record versions; these differ from periodic whole-database snapshots."
+    },
+    {
+      "url": "https://www.nlm.nih.gov/pubs/techbull/so17/so17_clinicaltrials.html",
+      "finding": "Last update posted is publication date, distinguished from submission date; not necessarily clinical event date."
+    },
+    {
+      "url": "https://github.com/ctti-clinicaltrials/aact-proj/blob/master/db/structure.sql",
+      "finding": "Official project SQL references NCT ID, phase, start date/type, overall status, enrollment and why_stopped. Exact archived field schema must be validated per downloaded vintage."
+    }
+  ],
+  "bulk_downloads": 0,
+  "new_histories": 0
+}

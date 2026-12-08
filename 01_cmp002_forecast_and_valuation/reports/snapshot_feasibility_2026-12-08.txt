@@ -1,0 +1,109 @@
+Historical ClinicalTrials.gov snapshots: feasibility and fit — 8 December 2026
+
+Decision
+Use AACT historical snapshots as a targeted chronology/alias supplement, subject
+to a small controlled test. Do NOT download a decade of monthly archives yet.
+We have not demonstrated incremental recovery from snapshots: this assessment
+uses official documentation plus a full local join audit. No historical archives,
+new subscriptions, accounts, bulk scraping, agents or fitting initiated.
+
+Critical distinction
+AACT snapshots show trial records as of particular dates. They are not all versions
+of each trial and not a programme transition ledger. A programme commonly advances
+by opening a NEW NCT trial; current ClinicalTrials.gov retains completed and stopped
+older trials. Our current468712-trial cache already supports much of that chain.
+Finding cross-trial drug/indication links is often more valuable than repeating
+historical downloads. Single-record phase amendments need not be genuine programme
+advances; snapshot absence is not programme failure. Registration/posted dates and
+actual clinical dates remain distinct. Retrospective corrections must not be
+silently treated as information known at the earlier cutoff.
+
+Local evidence: all86769 clinical-screen working groups, no new exclusions
+Of52176 groups without cached phase observations:
+21940 (42.1%) have no current product-trial hit;
+24455 (46.9%) have product hits but no candidate indication link;
+5781 (11.1%) have candidate indication links but no retained phase observations.
+Percentages rounded. These are current algorithm categories, not verified absence
+from the registry. Thus46395/52176=88.9% first lack a programme-to-trial link;
+historical snapshots may recover old aliases/conditions but do not automatically
+solve this. 5781 is NOT a maximum recoverable population or a projected yield.
+
+1755 clinical groups have at least one candidate-linked trial whose current record
+version is after Nov16,2026, across758 distinct trials;719 of these groups have no
+cached phase evidence. A historical version on/before the cutoff can potentially
+remove that source-date exclusion, subject to phase, entry and indication checks.
+486 programme-trial candidate pairs additionally pass current unique-alias,
+experimental-role and single-disease checks; saved as a targeted repair queue,
+not486 new eligible programmes or completed repairs. Flags overlap across trials.
+Other frequent gaps include missing actual-start labels, ambiguous indications,
+experimental-versus-comparator role and healthy-volunteer indication intent.
+
+What snapshots can and cannot contribute
+Potentially useful: prior registered phase; renamed interventions/aliases; earlier
+condition descriptions; historical enrollment/status/stop reasons; old source
+versions at our cutoff; temporary suspension/restart signals when sampled dates
+catch them. Programme restarts require the cross-trial chain, not one trial alone.
+Cannot alone establish: unregistered development; which disease a healthy-volunteer
+study served; whole-programme abandonment; clinical success from study completion;
+FDA indication approval, application refusal or CRL history; all intermediate
+changes between snapshots; exact transition dates from first snapshot appearance.
+A database diff supplies an observation interval, not a precise clinical event.
+
+Access and resources
+Official AACT landing currently says create account for downloads/cloud access.
+No account created here. Current SQL query access is not evidence that all past
+snapshots are remotely queryable. Public indexed catalogue exposes monthly2017+
+and historical biannual datasets existed earlier; current access to pre2017
+archives must be checked if retaining2016 analysis windows. A2017 snapshot can
+contain older trials but cannot recover their complete earlier version history.
+The indexed2023 ZIPs range1.50-2.98GB; recent2026 entries about2.35GB. Two archives
+could therefore be roughly3-6GB compressed, with substantially more expanded data.
+This is an illustrative planning range, not a measured pilot cost or runtime quote.
+120 full monthly files at1.5-3GB each would be180-360GB transferred; real earlier
+sizes vary. This scale is unnecessary before a yield test. No OCR/LLM-per-row needed.
+
+Proposed bounded pilot — requires approval before archive download
+A. Establish free AACT access; inspect actual filenames, sizes and table schemas.
+   Prefer flat text ZIP over full PostgreSQL restore. If signed URLs/server support
+   documented byte-range access, inspect ZIP index and retrieve only needed members;
+   do not assume selective transfer works or bypass authentication. Extracting a
+   subset locally does not itself reduce the bytes downloaded. Stop if caps unmet.
+B. Retain fixed30 programme diagnostic sample including15 evidence-poor records.
+   Add12 deterministic programme-distinct cutoff-repair targets from the saved
+   queue, removing overlap with30. This targeted lane measures technical repair,
+   not population coverage. Select recent archive on/beforeNov16,2026 (e.g.Nov1,
+   if available) plus one earlier archive chosen from sample activity dates.
+   Earliest-date selection rule fixed before examining historical outcome contents.
+C. Approval cap: at most TWO archives,6GB compressed transferred,30GB temporary
+   workspace; no further download if listed sizes/disk requirements exceed cap.
+   Disk/runtime measurements recorded. No promise about elapsed time before sizes,
+   machine throughput and schemas are inspected. Larger jobs require new approval.
+D. Stream only studies, interventions, intervention_other_names, conditions,
+   sponsors, and arm/group/role tables as available; brief summaries only if needed.
+   Retain checksums/schema/date, filter by known NCTs AND frozen aliases for sample
+   no-hit cases. Preserve source rows. Normalize fields across vintages, diff by NCT,
+   then join trials to our working molecule-indication keys. Store only changed
+   relevant fields plus provenance; never pool repeat snapshots as new samples.
+E. Compare to CURRENT baseline: newly mapped programmes, previously absent phases,
+   corrected start/phase dates, cutoff exclusions removed, stop/restart contradictions,
+   false links and still-unresolved reasons. Separate true new evidence from mere
+   duplication of existing trials. Review every proposed outcome-changing repair.
+   Tabulate by baseline gap and provisional approval/stop/active status; tiny purposive
+   sample cannot estimate a full-universe recovery percentage.
+F. Expand only if the pilot adds validated missing progression evidence (especially
+   sparse/stopped cases) at reasonable measured cost. If it only improves dates for
+   familiar programmes, use snapshots just for cutoff repair and redirect work to
+   alias/indication linkage. Do not buy hundreds of gigabytes for a low-yield task.
+   Even a useful pilot does not justify population PoS without regulatory outcomes,
+   denominator eligibility and missingness sensitivities.
+
+Near-term recommendation
+First obtain free AACT access and inspect the catalogue. Then approve only this
+bounded test, not a decade-wide acquisition. In parallel the cheaper independent
+work is improving drug/indication links in the data already held, with ambiguous
+cases retained and comparator/combination/formulation safeguards. Our full nested
+PoS objective remains; no published benchmark substituted and no new PoS claimed.
+
+Reproduction/data: scripts/assess_snapshot_gap_fit.py;
+data/snapshot_feasibility_2026-12-08/{local_addressability.json,
+cutoff_repair_candidate_trials.json,source_notes.json}.

@@ -1,0 +1,45 @@
+{
+  "clinical_groups": 86769,
+  "no_cached_phase_groups": 52176,
+  "missing_phase_partition": {
+    "no_product_trial_hit": 21940,
+    "product_hit_but_no_indication_link": 24455,
+    "has_candidate_indication_link": 5781
+  },
+  "clinical_groups_with_product_hits": 58294,
+  "clinical_groups_with_indication_links": 16134,
+  "post_cutoff_version_candidate_groups": 1755,
+  "post_cutoff_version_candidate_trials": 758,
+  "missing_phase_groups_with_post_cutoff_version": 719,
+  "flags_overlapping_on_candidate_trial_links": {
+    "start_not_labelled_actual": {
+      "clinical_groups": 9188,
+      "missing_phase_groups": 3710
+    },
+    "ambiguous_drug_alias": {
+      "clinical_groups": 5606,
+      "missing_phase_groups": 2889
+    },
+    "experimental_role_not_established": {
+      "clinical_groups": 5732,
+      "missing_phase_groups": 2710
+    },
+    "multiple_or_ambiguous_conditions": {
+      "clinical_groups": 9883,
+      "missing_phase_groups": 4243
+    },
+    "no_positive_entry_signal": {
+      "clinical_groups": 3678,
+      "missing_phase_groups": 1669
+    },
+    "post_cutoff_record_version": {
+      "clinical_groups": 1755,
+      "missing_phase_groups": 719
+    },
+    "healthy_volunteer_indication_intent": {
+      "clinical_groups": 1317,
+      "missing_phase_groups": 509
+    }
+  },
+  "warning": "Candidate links and triage flags are not adjudicated identity or causal explanations. Historical files not downloaded; incremental recovery unmeasured. A group may have multiple trials, so a flag can coexist with usable evidence."
+}
